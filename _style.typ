@@ -234,8 +234,10 @@
   let stamp(body, angle: -6deg, size: 9pt) = rotate(angle, reflow: true, box(
     stroke: 1.4pt + p.accent,
     inset: 1.6pt,
-    box(stroke: 0.5pt + p.accent, inset: (x: 0.55em, y: 0.3em),
-      text(font: typed-font, size: size, fill: p.accent, tracking: 2pt)[#upper(body)]),
+    box(stroke: 0.5pt + p.accent,
+      inset: (left: 0.75em, right: 0.75em, top: 0.74em, bottom: 0.46em),
+      text(font: typed-font, size: size, fill: p.accent, tracking: 2pt,
+        top-edge: "cap-height", bottom-edge: "baseline")[#upper(body)]),
   ))
 
   // Index card for a case node (person, place, object): icon + name in a
