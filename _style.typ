@@ -7,7 +7,7 @@
 //   #let palette = make-palette(accent: rgb("4d3a5c"), dark-accent: rgb("352840"))
 //   #show: page-setup.with(palette)
 //   #let (hrule, section-head, note-item, rule-item, panelled) = kit(palette)
-//   #trifold(outside: (back, middle, cover), inside: (left, centre, right))
+//   #trifold(flap: f, back: b, cover: c, inside: (left, centre, right))
 
 // ── Fonts ─────────────────────────────────────────────────────────────────────
 // Linux Libertine ships under two family names: "Linux Libertine" (macOS /
@@ -19,12 +19,10 @@
 #let display-font = ("Linux Libertine Display", "Linux Libertine Display O")
 
 // ── Geometry ──────────────────────────────────────────────────────────────────
-// A4 landscape, 10 mm top/bottom margins → 190 mm usable panel height.
+// Paper, panel geometry (panel-h, panel-w, col-gap) and trifold() live in
+// _print.typ, one place for every print format.
 
-#let page-margin = (x: 8mm, y: 10mm)
-#let panel-h     = 190mm
-#let col-gap     = 6mm
-#let panel-w     = (297mm - 2 * page-margin.x - 2 * col-gap) / 3
+#import "_print.typ": *
 
 // ── Palette ───────────────────────────────────────────────────────────────────
 
@@ -49,7 +47,7 @@
 // ── Document defaults ─────────────────────────────────────────────────────────
 
 #let page-setup(palette, body) = {
-  set page(paper: "a4", flipped: true, margin: page-margin, fill: palette.bg)
+  set page(..page-args, fill: palette.bg)
   set text(font: body-font, fill: palette.text-col, size: 9.15pt, lang: "en")
   set par(leading: 0.58em, justify: true)
   body
@@ -180,21 +178,4 @@
     cover-title: cover-title,
     back-cover-verses: back-cover-verses,
   )
-}
-
-// ── Trifold render ────────────────────────────────────────────────────────────
-// outside: (back cover, hidden middle, front cover) — page 1, left → right.
-// inside:  (inside left, inside centre, inside right) — page 2, left → right.
-
-#let trifold(outside: (), inside: ()) = {
-  let row(panels) = grid(
-    columns: (1fr, 1fr, 1fr),
-    gutter: col-gap,
-    rows: (panel-h,),
-    align: top,
-    ..panels,
-  )
-  row(outside)
-  pagebreak()
-  row(inside)
 }

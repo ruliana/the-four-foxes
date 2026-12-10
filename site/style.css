@@ -301,8 +301,20 @@ main {
   line-height: 1.45;
 }
 
+.file__get {
+  margin: 0 0 .5rem;
+  font: .82rem/1.2 var(--typed);
+}
+.file__formats, .brief__formats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+.brief__get { margin-bottom: 0; }
+.brief__formats .button--all { margin-top: .5rem; }
 .file .button {
-  align-self: flex-start;
+  font-size: .85rem;
+  padding: .45em .75em .4em;
   color: var(--lamp);
   background: var(--ink);
   box-shadow: none;
@@ -313,8 +325,14 @@ main {
 
 .folding { margin-top: clamp(4rem, 9vw, 6.5rem); max-width: 38rem; }
 
+.folding__lede { margin: 1.4rem 0 0; }
+.folding__kind {
+  margin: 1.8rem 0 0;
+  font: 400 var(--step-1)/1.2 var(--deco);
+  color: var(--gilt);
+}
 .folding__steps {
-  margin: 1.4rem 0 0;
+  margin: .9rem 0 0;
   padding: 0;
   list-style: none;
   counter-reset: fold;

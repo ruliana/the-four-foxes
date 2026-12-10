@@ -2,22 +2,18 @@
 //
 // Shared fonts, geometry and helpers live in _style.typ.
 //
-// PRINT INSTRUCTIONS
-// ──────────────────
-// 1. Print page 1 on one side of an A4 sheet (landscape).
-// 2. Print page 2 on the reverse side (flip along the long edge).
-// 3. Fold: right third folds in first, then left third folds over it.
+// Print formats, print/fold instructions and which panel is which:
+// see _print.typ.
 //
 // Page 1 — outside faces (left → right when sheet is flat):
 //
 //   ┌───────────────┬──────────────────────────┬───────────────┐
-//   │  BACK COVER   │  RULES: Snapping +       │  COVER        │
-//   │  agency blurb │  Playing Diceless        │  name + image │
-//   │               │                          │  + motto +    │
-//   │               │                          │  description  │
+//   │  FLAP         │  BACK COVER              │  COVER        │
+//   │  RULES:       │  agency blurb            │  name + image │
+//   │  Player +     │                          │  + motto +    │
+//   │  Diceless     │                          │  description  │
 //   └───────────────┴──────────────────────────┴───────────────┘
-//    ← back of      ← hidden (opens from back)   ← front face
-//      leaflet                                      when folded
+//    ← inner flap   ← back of the folded leaflet   ← front face
 //
 // Page 2 — inside faces (left → right when sheet is flat):
 //
@@ -130,7 +126,7 @@
     [The Four Foxes Detective Agency],
   )
 
-  // Page 1 · left column ─── BACK COVER
+  // Page 1 · centre column ─── BACK COVER
   let panel-back-cover = panelled(
     back-cover-verses("The Four Foxes", (
       [_...is a private detective agency_\
@@ -143,7 +139,7 @@
     [Diceless Roleplaying · 1926],
   )
 
-  // Page 1 · centre column ─── RULES: Player/Character + Playing Diceless
+  // Page 1 · left column ─── FLAP: RULES: Player/Character + Playing Diceless
   let panel-rules-playing = panelled(
     {
       section-head("Player and Character")
@@ -245,8 +241,10 @@
   // ── Render ────────────────────────────────────────────────────────────────
 
   trifold(
-    outside: (panel-back-cover, panel-rules-playing, panel-cover),
-    inside:  (panel-play-guide, panel-particulars, panel-rules-system),
+    flap:   panel-rules-playing,
+    back:   panel-back-cover,
+    cover:  panel-cover,
+    inside: (panel-play-guide, panel-particulars, panel-rules-system),
   )
 
   body

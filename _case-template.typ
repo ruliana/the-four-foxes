@@ -3,18 +3,15 @@
 // A case file only supplies data (palette, cover text, seeds, nodes); this
 // template owns the layout.
 //
-// PRINT INSTRUCTIONS
-// ──────────────────
-// 1. Print page 1 on one side of an A4 sheet (landscape).
-// 2. Print page 2 on the reverse side (flip along the long edge).
-// 3. Fold: right third folds in first, then left third folds over it.
+// Print formats, print/fold instructions and which panel is which:
+// see _print.typ.
 //
 // Page 1 — outside faces (left → right when sheet is flat):
 //
 //   ┌───────────────┬──────────────────────────┬───────────────┐
-//   │  BACK COVER   │  CASE PREMISE            │  COVER        │
-//   │  other seeds  │  tone · events · powers  │  title +      │
-//   │               │                          │  case hook    │
+//   │  FLAP         │  BACK COVER              │  COVER        │
+//   │  other seeds  │  case premise            │  title +      │
+//   │               │  tone · events · powers  │  case hook    │
 //   └───────────────┴──────────────────────────┴───────────────┘
 //
 // Page 2 — inside faces (left → right when sheet is flat):
@@ -115,8 +112,8 @@
     [Case Leaflet · The Four Foxes],
   )
 
-  // Page 1 · left column ─── BACK COVER
-  let panel-back-cover = panelled(
+  // Page 1 · left column ─── FLAP: OTHER SEEDS
+  let panel-seeds = panelled(
     {
       section-head("Other Seeds")
       seeds-intro
@@ -126,7 +123,7 @@
     [Other Seeds · Same Material · Different Cases],
   )
 
-  // Page 1 · centre column ─── CASE FRAME
+  // Page 1 · centre column ─── BACK COVER: CASE PREMISE
   let panel-premise = panelled(
     {
       section-head("Case Premise")
@@ -159,8 +156,10 @@
   )
 
   trifold(
-    outside: (panel-back-cover, panel-premise, panel-cover),
-    inside:  (panel-people, panel-places, panel-objects),
+    flap:   panel-seeds,
+    back:   panel-premise,
+    cover:  panel-cover,
+    inside: (panel-people, panel-places, panel-objects),
   )
 
   body

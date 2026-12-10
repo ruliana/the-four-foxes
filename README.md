@@ -10,7 +10,7 @@ This repository is organized around **content ownership** rather than a fixed li
 
 ## At a glance
 
-- **Format:** 2-page A4 landscape trifolds
+- **Format:** trifolds in 4 print formats: A4 or US Letter, double-sided or single-sided (folded in half). See `_print.typ`.
 - **Tooling:** [Typst](https://typst.app/)
 - **Theme:** 1920s detective / pulp adventure / occult mystery
 - **System style:** diceless, fiction-first, character-driven
@@ -27,7 +27,7 @@ The project currently supports three main kinds of material:
 Around those, the repository also keeps:
 
 - **assets** — portraits, preview images, and other art
-- **shared Typst infrastructure** at the repository root — `_style.typ` (fonts, geometry, palette, drawing helpers) plus one template per leaflet kind
+- **shared Typst infrastructure** at the repository root — `_style.typ` (fonts, palette, drawing helpers), `_print.typ` (print formats and geometry) plus one template per leaflet kind
 - **project docs and agent guidance** under `.agents/` — workflow notes, references, QA guidance, and helper scripts
 
 ## Repository organization
@@ -38,7 +38,8 @@ Around those, the repository also keeps:
 ├── game-master/   # GM-facing procedure, play guidance, and reference leaflets
 ├── cases/         # case-specific mysteries and scenario material
 ├── assets/        # portraits, preview images, and other artwork
-├── _style.typ               # shared fonts, page geometry, palette, helpers
+├── _print.typ               # print formats, page geometry, trifold(), print instructions
+├── _style.typ               # shared fonts, palette, helpers
 ├── _character-template.typ  # layout for character leaflets
 ├── _case-template.typ       # layout for case leaflets
 ├── site/                    # GitHub Pages download site (HTML, CSS, fonts)
@@ -134,6 +135,10 @@ typst fonts | grep -i "Linux Libertine"
 
 ```bash
 typst compile --root . ./characters/<leaflet>.typ ./characters/<leaflet>.pdf
+
+# another print format: a4-double-sided (default), letter-double-sided,
+# a4-single-sided, letter-single-sided
+typst compile --root . --input format=letter-single-sided ./characters/<leaflet>.typ
 ```
 
 Use the same pattern for files in `game-master/` or `cases/`.
