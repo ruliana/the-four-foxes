@@ -192,24 +192,28 @@
     content,
   ))
 
+  // Boxed typed label sitting centred on a box's top border.
+  let label-tab(label) = place(top + left, dx: 0.6em, dy: -7pt, box(
+    fill: white,
+    stroke: 0.8pt + p.accent,
+    inset: (left: 5pt, right: 4.1pt, y: 4.6pt),
+    text(font: typed-font, size: 6.6pt, fill: p.dark-accent, tracking: 0.9pt,
+      top-edge: "cap-height", bottom-edge: "baseline")[#upper(label)],
+  ))
+
   // Framed box: manila wash, accent border, optional typed label in a notch.
   let callout(label: none, fill: manila, body) = {
-    block(width: 100%, breakable: false, above: if label != none { 1.75em } else { 0.9em }, below: 0.9em, {
+    block(width: 100%, breakable: false, above: if label != none { 2.1em } else { 0.9em }, below: 0.9em, {
       block(
         width: 100%,
         fill: fill,
         stroke: (paint: p.accent, thickness: 0.8pt),
-        inset: (x: 0.75em, top: if label != none { 0.85em } else { 0.6em }, bottom: 0.6em),
+        inset: (x: 0.75em, top: if label != none { 1.15em } else { 0.6em }, bottom: 0.6em),
         radius: 1.5pt,
         body,
       )
       if label != none {
-        place(top + left, dx: 0.6em, dy: -0.62em, box(
-          fill: white,
-          stroke: 0.8pt + p.accent,
-          inset: (x: 0.45em, y: 0.24em),
-          text(font: typed-font, size: 6.6pt, fill: p.dark-accent, tracking: 0.9pt)[#upper(label)],
-        ))
+        label-tab(label)
       }
     })
   }
@@ -262,7 +266,7 @@
       layout(size => {
         let h = calc.max(size.height, min-height)
         block(width: 100%, height: h, stroke: 0.8pt + p.accent, radius: 1.5pt,
-          inset: (x: 0.75em, top: 0.9em, bottom: 0.4em), {
+          inset: (x: 0.75em, top: 1.2em, bottom: 0.4em), {
             if hint != none { text(size: 7.2pt, fill: p.dim, style: "italic", hint) }
             layout(inner => {
               let n = calc.floor((inner.height - pitch * 0.4) / pitch)
@@ -272,10 +276,7 @@
               }
             })
           })
-        place(top + left, dx: 0.6em, dy: -0.62em, box(
-          fill: white, stroke: 0.8pt + p.accent, inset: (x: 0.45em, y: 0.24em),
-          text(font: typed-font, size: 6.6pt, fill: p.dark-accent, tracking: 0.9pt)[#upper(label)],
-        ))
+        label-tab(label)
       })
     })
   }

@@ -49,7 +49,7 @@
   // ── Panel definitions ─────────────────────────────────────────────────────
 
   // Page 1 · right column ─── COVER
-  let photo-h = 64mm
+  let photo-h = 61mm
   let panel-cover = cover-frame(panelled(
     {
       align(center)[
@@ -60,7 +60,7 @@
         #v(0.5em)
       ]
       // Photo: double frame with a typed caption strip.
-      block(width: 100%, stroke: 1.2pt + accent, inset: 1.3mm, {
+      block(width: 100%, stroke: 1.2pt + accent, inset: (x: 1.3mm, top: 1.3mm, bottom: 2.2mm), {
         block(width: 100%, height: photo-h, clip: true, stroke: 0.4pt + accent, fill: manila, {
           if portrait != none {
             align(center + horizon, image(portrait, height: 100%))
@@ -68,14 +68,14 @@
             align(center + horizon, typed([PRESS PLATE], size: 7pt))
           }
         })
-        v(1.1mm, weak: true)
-        grid(
+        v(2.2mm, weak: true)
+        pad(x: 1mm, grid(
           columns: (1fr, auto),
           typed([FILE PHOTO · #upper(name)], size: 5.8pt, fill: dark-accent),
           typed([1926], size: 5.8pt, fill: dark-accent),
-        )
+        ))
       })
-      v(0.8em)
+      v(1.3em)
       // Motto as a pull quote.
       align(center, block(width: 92%, {
         place(top + left, dx: -1.2em, dy: -0.55em, text(font: deco-font, size: 26pt, fill: accent.lighten(55%))[“])
