@@ -12,7 +12,7 @@
 //   ┌───────────────┬──────────────────────────┬───────────────┐
 //   │  BACK COVER   │  RUNNING A CASE          │  COVER        │
 //   │  nobody wrote │  seed · dig · push back  │  title +      │
-//   │  the ending   │  solve · carry · strings │  the board    │
+//   │  the ending   │  settle · solve · close  │  the board    │
 //   └───────────────┴──────────────────────────┴───────────────┘
 //
 // Page 2 — inside faces (left → right when sheet is flat):
@@ -52,7 +52,7 @@
       #v(0.4em)
       #hrule(length: 72%, weight: 0.5pt)
       #v(0.55em)
-      #text(size: 8.15pt, fill: dim, style: "italic")["Pins, string, and nothing up our sleeves."]
+      #text(size: 8.15pt, fill: dim, style: "italic")["Pins, string, and one secret."]
       #v(0.55em)
       #hrule(length: 40%, weight: 0.4pt)
     ]
@@ -67,8 +67,8 @@
       #v(0.45em)
 
       Nobody knows the answer when play begins — not the players, not the
-      GM. The truth emerges from the strings. When only one story fits the
-      board, the foxes have found it.
+      GM. As the strings pile up, the board starts to point somewhere. Then
+      the GM settles the truth in secret, and the foxes have to find it.
 
       #v(0.45em)
 
@@ -85,8 +85,8 @@
     [_Nobody wrote the ending._],
     [_Every string is a fact._\
         _Every fact rules something out._\
-        _Follow the threads_\
-        _until only one story fits._],
+        _The truth is found in the strings_\
+        _before anyone knows it is there._],
     [_The board remembers what you found._\
         _The case does not wait for you._],
   )),
@@ -98,7 +98,7 @@
   {
     section-head("Running a Case")
 
-    step-item("1. Seed.")[Pin three — a seed from a case leaflet, or your own. String two of them; the third is the first loose end.]
+    step-item("1. Seed.")[Pin three things — a seed from a case leaflet, or your own. String two of them; the third is the first loose end.]
 
     v(0.1em)
     step-item("2. Dig.")[The foxes investigate in the story. Every lead they follow pins something new or strings two pins together.]
@@ -107,10 +107,13 @@
     step-item("3. Push back.")[When the foxes pay a cost or the scene stalls, the case moves without them: pin an event — a theft, a death, a warning — and string it to the board.]
 
     v(0.1em)
-    step-item("4. Solve.")[When the players think they know, they say it: who, what, and why, pointing at the board. If their story fits every string, it is the truth. If one string contradicts it, point at that string. That is the only answer they get.]
+    step-item("4. Settle.")[Once the board points somewhere — often at the first crossroads — decide the truth in secret: who, what, and why. It must fit every string. From then on, new strings lead toward it.]
 
     v(0.1em)
-    step-item("5. Close.")[The foxes act on the truth: confront, expose, prevent. Pins that still have weight — a Power, a survivor, a loose end — seed the next case.]
+    step-item("5. Solve.")[When the players name who, what, and why and it matches the truth, the case is solved. A wrong accusation is a cost: the real culprit gets a move.]
+
+    v(0.1em)
+    step-item("6. Close.")[The foxes act on the truth: confront, expose, prevent. Pins that still have weight — a Power, a survivor, a loose end — seed the next case.]
 
     section-head("Strings Are Facts")
     [Label every string with how two pins relate: _hired_, _fears_, _owns_, _witnessed_, _is hiding from_. Once pinned, a string is true and stays true. Nobody removes one. Anything you invent later must fit every string already on the board.]
@@ -277,10 +280,10 @@
 #let panel-using = panelled(
   {
     section-head("Reading the Board")
-    [Before every new string, look at the board and ask what it could mean. Early on, choose strings that keep many stories possible. Later, choose strings that rule stories out. The truth narrows on its own.]
+    [Before every new string, look at the board and ask what it could mean. Before you settle the truth, choose strings that keep many stories possible. After, choose strings that lead to it and rule the others out.]
     v(0.32em)
     rule-item[*Prefer old pins.* When two threads land on the same pin, the case feels plotted. It was not — it was strung.]
-    rule-item[*A crossroads matters.* A pin with three strings is where the board points. Make it pay off.]
+    rule-item[*A crossroads matters.* A pin with three strings is where the board points — a good moment to settle the truth.]
 
     section-head("Powers")
     [Powers — cults, foreign interests, ancient forces, conspiracies that span decades — persist across every case. A Power's plan does not end because one of its members was caught.]

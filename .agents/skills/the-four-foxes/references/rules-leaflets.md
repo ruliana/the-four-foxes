@@ -33,13 +33,13 @@ Avoid filling a general-purpose rules trifold with long node catalogs unless the
 Terms: the graph is the **Case Board**; nodes are **pins**; connections are **strings**. Never refer to any other game as its inspiration.
 
 - the board is **visible to the players** throughout play
-- **nobody plans the truth**, not even the GM; it emerges from the strings
+- **nobody plans the truth up front**, not even the GM; once the board points somewhere (often the first crossroads), the GM **settles the truth in secret**; it must fit every string, and later strings lead toward it
 - seed: three pins, **two strung**, one loose end; any pin type can seed, Powers included
 - the board grows three ways: **investigation** in the story, **Particulars** (always yield a string), and **pressure** (paid costs and stalled scenes pin events)
 - **strings are facts**: once pinned, true forever; anything invented later must fit every string
-- **solving**: players state who, what, why; if it fits every string, it is true; if a string contradicts it, the GM points at that string
+- **solving**: players name who, what, why; if it matches the settled truth, the case is solved; a wrong accusation is a cost (the real culprit gets a move)
 - limits: **0–2 loose ends**; **1–2 strings per pin**; **3 = a crossroads**; **4 never**; when pins are full, pin a new loose end
-- GM craft: early strings keep many stories possible, later strings rule stories out; prefer stringing to existing pins
+- GM craft: before settling, strings keep many stories possible; after, strings lead to the truth and rule the others out; prefer stringing to existing pins
 
 ## Settled rules decisions
 

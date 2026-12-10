@@ -112,7 +112,7 @@ The leaflets are built around a few recurring ideas:
 - **The story is the clock**: how long things take and how long damage lasts come from the fiction and its pace, not a scale.
 - The real pressure is usually **time, exposure, position, or damage**.
 - Damage becomes quirks (hindrances) or perks (damage that also opens something strange), and fades with story time and care.
-- Nobody plans the truth of a case: it emerges from the **case board**, a visible web of pins and strings that grows as the foxes investigate.
+- Nobody plans the truth of a case up front: the **case board**, a visible web of pins and strings, grows as the foxes investigate, and the GM settles the truth in secret once the board points somewhere.
 
 In other words: this is a game of strong fictional positioning, specific capabilities, and costs that matter because everyone can see them coming.
 
