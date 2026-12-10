@@ -49,7 +49,7 @@
   // ── Panel definitions ─────────────────────────────────────────────────────
 
   // Page 1 · right column ─── COVER
-  let photo-h = 61mm
+  let photo-h = 59mm
   let panel-cover = cover-frame(panelled(
     {
       align(center)[
@@ -68,7 +68,7 @@
             align(center + horizon, typed([PRESS PLATE], size: 7pt))
           }
         })
-        v(2.2mm, weak: true)
+        v(4.4mm, weak: true)
         pad(x: 1mm, grid(
           columns: (1fr, auto),
           typed([FILE PHOTO · #upper(name)], size: 5.8pt, fill: dark-accent),
