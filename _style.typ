@@ -196,7 +196,7 @@
   let label-tab(label) = place(top + left, dx: 0.6em, dy: -7pt, box(
     fill: white,
     stroke: 0.8pt + p.accent,
-    inset: (left: 5pt, right: 4.1pt, y: 4.6pt),
+    inset: (left: 4.6pt, right: 5.5pt, top: 6.1pt, bottom: 3.1pt),
     text(font: typed-font, size: 6.6pt, fill: p.dark-accent, tracking: 0.9pt,
       top-edge: "cap-height", bottom-edge: "baseline")[#upper(label)],
   ))
