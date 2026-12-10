@@ -6,7 +6,7 @@
 // Print formats, fold instructions and panel geometry live in _print.typ.
 //
 // Page 1 — outside:  FLAP: other seeds | BACK: premise · events · powers | COVER: title, hook, tone
-// Page 2 — inside:   PEOPLE | PLACES | OBJECTS
+// Page 2 — inside:   PEOPLE | PLACES | OBJECTS (five cards each, no write-in space)
 
 // DATA SHAPES
 // ───────────
@@ -14,9 +14,17 @@
 // title-size:       auto (fit to panel width) or a length to force a size
 // tone:             array of content
 // seeds, events,
-// powers:           array of ("Name", [text]) pairs → "*Name* — text"
+// powers,
+// crossovers:       array of ("Name", [text]) pairs → "*Name* — text"
 // people, places,
 // objects:          array of ("Name", [text]) pairs → node headings
+//
+// CONTENT SHAPE (all five cases)
+// ──────────────
+// events:  five.  powers: three. The first power is the case's home power;
+// the other two are the home powers of the two cases it is joined to on the
+// power pentagram (see .agents/skills/the-four-foxes/references/case-design.md).
+// people, places, objects: five each, about 50–70 words per card.
 
 #import "_style.typ": *
 
@@ -40,6 +48,7 @@
   // ── Back cover ────────────────────────────────────────────────────────────
   seeds-intro: [],
   seeds:       (),
+  crossovers:  (),
 
   // ── Premise ───────────────────────────────────────────────────────────────
   premise: [],
@@ -65,13 +74,12 @@
   show: page-setup.with(palette)
   let (
     hrule, deco-rule, section-head, note-item, node-item, callout, typed, stamp,
-    panelled, cover-kicker, cover-title, cover-frame, agency-mark, write-area,
+    panelled, cover-kicker, cover-title, cover-frame, agency-mark,
   ) = kit(palette)
 
   // Case leaflets use a slightly tighter bullet gap than rules leaflets.
   let case-note(content) = note-item(content, gap: 0.22em)
   let named-notes(pairs) = for (name, text) in pairs { case-note[*#name* — #text] }
-  let nodes(pairs, icon-name) = for (name, text) in pairs { node-item(name, text, icon-name: icon-name) }
 
   // Page 1 · right column ─── COVER
   let panel-cover = cover-frame(panelled(
@@ -119,6 +127,12 @@
           body
         })
       }
+      if crossovers.len() > 0 {
+        section-head("Powers Elsewhere", icon-name: "power")
+        [The Powers outlive any one case. Each of these also works in two other case files:]
+        v(0.2em)
+        named-notes(crossovers)
+      }
       v(1fr)
       align(center)[
         #agency-mark(size: 11mm)
@@ -133,7 +147,7 @@
   // Page 1 · centre column ─── BACK: CASE PREMISE
   let panel-premise = panelled(
     {
-      set text(size: 8.6pt)
+      set text(size: 8.9pt)
       section-head("Case Premise")
       premise
 
@@ -147,19 +161,24 @@
   )
 
   // Page 2 ─── PEOPLE · PLACES · OBJECTS
+  // No write-in space: the cards fill each panel, spread evenly.
   let board-hint = typed([TICK A CARD WHEN ITS PIN GOES ON THE BOARD], size: 5.6pt, tracking: 0.8pt)
-  let panel-people = panelled(
-    { section-head("People", icon-name: "person"); board-hint; nodes(people, "person"); write-area("New faces in play", hint: [People who join the board during play.]) },
-    [People · Faces in the Case],
+  let node-panel(heading, pairs, icon-name, footer) = panelled(
+    {
+      section-head(heading, icon-name: icon-name)
+      board-hint
+      v(0.2em)
+      for (i, (name, text)) in pairs.enumerate() {
+        if i > 0 { v(1fr) }
+        node-item(name, text, icon-name: icon-name)
+      }
+      v(0.4em)
+    },
+    footer,
   )
-  let panel-places = panelled(
-    { section-head("Places", icon-name: "place"); board-hint; nodes(places, "place"); write-area("New places in play", hint: [Places that join the board during play.]) },
-    [Places · Tones and Atmosphere],
-  )
-  let panel-objects = panelled(
-    { section-head("Objects", icon-name: "object"); board-hint; nodes(objects, "object"); write-area("New objects in play", hint: [Objects that join the board during play.]) },
-    [Objects · Relics and Evidence],
-  )
+  let panel-people  = node-panel("People",  people,  "person", [People · Faces in the Case])
+  let panel-places  = node-panel("Places",  places,  "place",  [Places · Tones and Atmosphere])
+  let panel-objects = node-panel("Objects", objects, "object", [Objects · Relics and Evidence])
 
   trifold(
     flap:   panel-seeds,

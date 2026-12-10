@@ -301,6 +301,14 @@ main {
   line-height: 1.45;
 }
 
+.file__from {
+  margin: -.4rem 0 1rem;
+  font-size: .9rem;
+  font-style: italic;
+  opacity: .75;
+}
+.file__from i { font-style: normal; }
+
 .file__get {
   margin: 0 0 .5rem;
   font: .82rem/1.2 var(--typed);

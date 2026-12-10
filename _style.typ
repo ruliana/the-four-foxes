@@ -253,8 +253,8 @@
         box(width: 0.85em, height: 0.85em, stroke: 0.6pt + p.accent, fill: white),
       ))
       line(length: 100%, stroke: 0.6pt + p.accent)
-      block(width: 100%, inset: (x: 0.6em, top: 0.45em, bottom: 0.55em), above: 0pt,
-        text(size: 8.4pt)[#content])
+      block(width: 100%, inset: (x: 0.6em, top: 0.5em, bottom: 0.6em), above: 0pt,
+        text(size: 9.2pt)[#content])
     },
   )
 
