@@ -23,80 +23,23 @@
 //   │                   │  constraints         │  powers · carry fwd  │
 //   └───────────────────┴──────────────────────┴──────────────────────┘
 
+#import "../_style.typ": *
+
 // ── Palette ──────────────────────────────────────────────────────────────────
 
-#let accent      = rgb("375c58")
-#let dark-accent = rgb("253e3b")
-#let dim         = rgb("6a6157")
-#let footer-dim  = rgb("70675d")
-#let text-col    = rgb("241d19")
-#let bg          = white
-
-// ── Document defaults ─────────────────────────────────────────────────────────
-
-#set page(
-  paper:   "a4",
-  flipped: true,
-  margin:  (x: 8mm, y: 10mm),
-  fill:    bg,
+#let palette = make-palette(
+  accent:      rgb("375c58"),
+  dark-accent: rgb("253e3b"),
+  dim:         rgb("6a6157"),
+  footer-dim:  rgb("70675d"),
+  text-col:    rgb("241d19"),
 )
-#set text(
-  font: "Linux Libertine O",
-  fill: text-col,
-  size: 9.15pt,
-  lang: "en",
-)
-#set par(
-  leading:  0.58em,
-  justify:  true,
-)
+#let (accent, dark-accent, dim, footer-dim, text-col, ..) = palette
 
-// ── Dimensions ────────────────────────────────────────────────────────────────
-
-#let panel-h = 190mm
-#let col-gap  = 6mm
-
-// ── Primitive helpers ─────────────────────────────────────────────────────────
-
-#let hrule(color: accent, length: 100%, weight: 0.65pt) = {
-  line(length: length, stroke: weight + color)
-}
-
-#let section-head(title) = {
-  v(0.58em)
-  align(center)[
-    #hrule(length: 100%, weight: 0.55pt)
-    #v(0.18em)
-    #text(font: "Linux Libertine Display O", size: 7.7pt, fill: dark-accent, tracking: 2.45pt)[#upper(title)]
-    #v(0.12em)
-    #hrule(length: 34%, weight: 0.4pt)
-  ]
-  v(0.3em)
-}
-
-#let rule-item(content) = pad(left: 0.45em, bottom: 0.2em)[
-  #text(fill: accent)[§] #h(0.28em) #content
-]
-
-#let note-item(content) = pad(left: 0.45em, bottom: 0.22em)[
-  #text(fill: accent)[—] #h(0.35em) #content
-]
-
-#let step-item(label, content) = pad(left: 0.45em, bottom: 0.26em)[
-  #text(fill: dark-accent, weight: "bold")[#label] #h(0.3em) #content
-]
-
-#let panelled(main-content, footer-text) = grid(
-  rows: (1fr, auto),
-  main-content,
-  {
-    hrule(color: accent, weight: 0.72pt)
-    v(0.22em)
-    align(center)[
-      #text(size: 6pt, fill: footer-dim, tracking: 1.8pt)[#upper(footer-text)]
-    ]
-  },
-)
+#show: page-setup.with(palette)
+#let (hrule, section-head, note-item, rule-item, step-item, panelled, cover-kicker, cover-title, back-cover-verses) = kit(palette)
+// The plot leaflet uses the tighter case-style bullet gap.
+#let note-item = note-item.with(gap: 0.22em)
 
 // ── Panel definitions ─────────────────────────────────────────────────────────
 
@@ -104,14 +47,8 @@
 #let panel-cover = panelled(
   {
     align(center)[
-      #v(0.65em)
-      #text(size: 7.05pt, fill: dim, tracking: 4.9pt)[THE FOUR FOXES · 1926]
-      #v(0.26em)
-      #hrule(length: 72%, weight: 0.5pt)
-      #v(0.74em)
-      #text(font: "Linux Libertine Display O", size: 17pt, fill: text-col, tracking: 0.65pt)[#upper[Building the]]
-      #v(0.1em)
-      #text(font: "Linux Libertine Display O", size: 17pt, fill: text-col, tracking: 0.65pt)[#upper[Narrative]]
+      #cover-kicker()
+      #cover-title(("Building the", "Narrative"), size: 17pt, gap: 0.1em)
       #v(0.4em)
       #hrule(length: 72%, weight: 0.5pt)
       #v(0.55em)
@@ -143,27 +80,15 @@
 
 // Page 1 · left column ─── BACK COVER
 #let panel-back-cover = panelled(
-  {
-    v(1fr)
-    align(center)[
-      #text(font: "Linux Libertine Display O", size: 7.6pt, fill: dark-accent, tracking: 3.7pt)[THE FOUR FOXES]
-      #v(0.24em)
-      #hrule(length: 58%, weight: 0.48pt)
-      #v(0.7em)
-      #text(size: 8.95pt, fill: text-col, style: "italic")[_Player attention makes things real._]
-      #v(0.45em)
-      #text(size: 8.95pt, fill: text-col, style: "italic")[_If they decide an NPC is suspicious,_\
+  back-cover-verses("The Four Foxes", (
+    [_Player attention makes things real._],
+    [_If they decide an NPC is suspicious,_\
         _add that person to the graph._\
         _If they pursue a lead you improvised,_\
-        _give it a real connection._]
-      #v(0.45em)
-      #text(size: 8.95pt, fill: text-col, style: "italic")[_Their choices determine what matters._\
-        _The graph follows where they look._]
-      #v(0.55em)
-      #hrule(length: 58%, weight: 0.48pt)
-    ]
-    v(1fr)
-  },
+        _give it a real connection._],
+    [_Their choices determine what matters._\
+        _The graph follows where they look._],
+  )),
   [Diceless Roleplaying · 1926],
 )
 
@@ -369,26 +294,7 @@
 
 // ── Render ────────────────────────────────────────────────────────────────────
 
-// Page 1 — outside: [BACK COVER | PROCESS | COVER]
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter:  col-gap,
-  rows:    (panel-h,),
-  align:   top,
-  panel-back-cover,
-  panel-process,
-  panel-cover,
-)
-
-#pagebreak()
-
-// Page 2 — inside: [NODE TYPES | QUICK DRAW | USING THE GRAPH]
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter:  col-gap,
-  rows:    (panel-h,),
-  align:   top,
-  panel-nodes,
-  panel-lists,
-  panel-using,
+#trifold(
+  outside: (panel-back-cover, panel-process, panel-cover),
+  inside:  (panel-nodes, panel-lists, panel-using),
 )

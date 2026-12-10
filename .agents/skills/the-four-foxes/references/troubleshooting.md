@@ -34,6 +34,14 @@ If missing on macOS:
 brew install --cask font-linux-libertine
 ```
 
+On Debian/Ubuntu:
+
+```bash
+sudo apt install fonts-linuxlibertine
+```
+
+`_style.typ` lists both family names (`Linux Libertine` and `Linux Libertine O`), so Typst always warns about the one you don't have. That single pair of warnings is expected. Worry only if `typst fonts` shows neither name.
+
 ## Output is not printer-friendly
 
 Prefer these characteristics:

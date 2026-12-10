@@ -27,19 +27,22 @@ The project currently supports three main kinds of material:
 Around those, the repository also keeps:
 
 - **assets** — portraits, preview images, and other art
-- **a shared leaflet template** at the repository root — used by character leaflets and any other content that benefits from a common trifold structure
+- **shared Typst infrastructure** at the repository root — `_style.typ` (fonts, geometry, palette, drawing helpers) plus one template per leaflet kind
 - **project docs and agent guidance** under `.agents/` — workflow notes, references, QA guidance, and helper scripts
 
 ## Repository organization
 
 ```text
 .
-├── characters/    # playable character leaflets and their compiled PDFs
+├── characters/    # playable character leaflets
 ├── game-master/   # GM-facing procedure, play guidance, and reference leaflets
-├── cases/         # case-specific mysteries, scenario material, and compiled PDFs
+├── cases/         # case-specific mysteries and scenario material
 ├── assets/        # portraits, preview images, and other artwork
-├── _leaflet-template.typ
-└── .agents/       # project workflow docs, references, and helper scripts
+├── _style.typ               # shared fonts, page geometry, palette, helpers
+├── _character-template.typ  # layout for character leaflets
+├── _case-template.typ       # layout for case leaflets
+├── .github/workflows/       # CI: compiles every leaflet, publishes PDFs on tags
+└── .agents/                 # project workflow docs, references, and helper scripts
 ```
 
 ## Why it is organized this way
@@ -62,11 +65,11 @@ This prevents overlap and helps keep each leaflet focused.
 
 ### 3. Separate shared structure from authored content
 
-The shared template stays at the root because it is infrastructure, not content. Character and scenario files can depend on it, while still keeping authored material grouped by purpose.
+The templates stay at the root because they are infrastructure, not content. Character and case files are pure data — palette, text, and lists — passed to their template. Fonts, spacing, and helpers are defined once in `_style.typ`, so a style change is one edit, not one per leaflet. The GM leaflets have bespoke layouts but still draw with the same helpers.
 
-### 4. Keep source and output close together
+### 4. Source in the repo, output from CI
 
-Compiled PDFs live next to the source files they come from. That makes it easy to browse a folder and immediately see both the editable source and the printable output.
+Only Typst sources live in git. PDFs are build output: CI compiles them on every push, so they can never drift out of sync with their source, and the repo stays light. Local builds still land next to their source file for easy previewing, but git ignores them.
 
 ### 5. Let the README stay stable as the project grows
 
@@ -115,8 +118,8 @@ In other words: this is a game of strong fictional positioning, specific capabil
 ### Requirements
 
 - `typst` installed and available in `PATH`
-- the **Linux Libertine** font family installed
-- optional: `qlmanage` on macOS for quick preview generation
+- the **Linux Libertine** font family installed — either family name works (`Linux Libertine` or `Linux Libertine O`; Debian/Ubuntu: `apt install fonts-linuxlibertine`). Typst prints an "unknown font family" warning for whichever of the two names is missing; that warning is harmless.
+- optional: `pdftoppm` (Poppler) to preview a PDF without its source
 
 Check that the font is available:
 
@@ -134,7 +137,11 @@ Use the same pattern for files in `game-master/` or `cases/`.
 
 ### Batch compile and preview
 
-The project also includes helper scripts for compiling all leaflets and rendering PDF previews. Those live with the project workflow docs under `.agents/`.
+The project also includes helper scripts for compiling all leaflets and rendering PNG previews of a leaflet. Those live with the project workflow docs under `.agents/`.
+
+### Continuous integration
+
+Every push and pull request compiles all leaflets on GitHub Actions and attaches the PDFs as a workflow artifact. Each push to `master` also refreshes a **latest** pre-release with the current PDFs, and pushing a tag such as `v1.0` publishes a versioned release.
 
 ## Adding new material
 
@@ -146,9 +153,9 @@ When adding something new, choose its folder by **what role it plays at the tabl
 
 A few house rules help keep the structure clean:
 
-- keep compiled PDFs beside their source files
+- don't commit compiled PDFs; CI builds them (local builds land beside the source and are git-ignored)
 - keep artwork in `assets/`
-- reuse the shared template when a new leaflet wants the standard trifold format
+- new characters and cases should use `_character-template.typ` / `_case-template.typ`; a bespoke leaflet should still import `_style.typ` and use its helpers
 - keep documents narrow in purpose rather than trying to make one leaflet do everything
 
 ## Project docs
@@ -168,9 +175,9 @@ That area contains reference docs for:
 
 ## Notes on assets
 
-The repository is configured to treat generated PDFs and image assets as binary files via Git LFS rules in `.gitattributes`.
+Image assets are stored in Git LFS (rules in `.gitattributes`). If you clone the repo and want the portrait art locally, make sure your Git LFS setup is working.
 
-If you clone the repo and want the compiled PDFs and portrait art locally, make sure your Git LFS setup is working.
+Compiled PDFs are not committed. Download them from the latest GitHub release or workflow run, or build them locally with the compile script.
 
 ---
 

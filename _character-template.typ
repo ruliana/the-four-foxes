@@ -1,4 +1,6 @@
-// Trifold A4-landscape leaflet template for The Four Foxes RPG.
+// Trifold A4-landscape character leaflet template for The Four Foxes RPG.
+//
+// Shared fonts, geometry and helpers live in _style.typ.
 //
 // PRINT INSTRUCTIONS
 // ──────────────────
@@ -25,6 +27,8 @@
 //   └───────────────────┴──────────────────────┴──────────────────────┘
 //    ← inside left        ← inside centre         ← inside right
 
+#import "_style.typ": *
+
 #let leaflet(
   // ── Colour palette (override per character) ─────────────────────────────
   accent:      rgb("6a5637"),
@@ -48,80 +52,32 @@
   body,
 ) = {
 
-  // ── Document defaults ────────────────────────────────────────────────────
-
-  set page(
-    paper: "a4",
-    flipped: true,
-    margin: (x: 8mm, y: 10mm),
-    fill: bg,
+  let palette = make-palette(
+    accent: accent,
+    dim: dim,
+    dark-accent: dark-accent,
+    footer-dim: footer-dim,
+    bg: bg,
+    text-col: text-col,
+    motto-col: motto-col,
   )
-  set text(
-    font: "Linux Libertine",
-    fill: text-col,
-    size: 9.15pt,
-    lang: "en",
-  )
-  set par(
-    leading: 0.58em,
-    justify: true,
-  )
+  show: page-setup.with(palette)
+  let (hrule, section-head, note-item, rule-item, panelled, cover-kicker, cover-title, back-cover-verses) = kit(palette)
 
-  // Panel dimensions: A4 landscape (210 mm tall) minus top+bottom margins (20 mm).
-  let panel-h = 190mm
-  let col-gap = 6mm
+  // ── Leaflet-specific helpers ─────────────────────────────────────────────
 
-  // ── Primitive helpers ────────────────────────────────────────────────────
-
-  let hrule(color: accent, length: 100%, weight: 0.65pt) = {
-    line(length: length, stroke: weight + color)
-  }
-
-  let section-head(title) = {
-    v(0.58em)
-    align(center)[
-      #hrule(length: 100%, weight: 0.55pt)
-      #v(0.18em)
-      #text(font: "Linux Libertine Display", size: 7.7pt, fill: dark-accent, tracking: 2.45pt)[#upper(title)]
-      #v(0.12em)
-      #hrule(length: 34%, weight: 0.4pt)
-    ]
-    v(0.3em)
-  }
-
-  let particular-item(content) = pad(left: 0.45em, bottom: 0.24em)[
-    #text(fill: accent)[—] #h(0.35em) #content
-  ]
-  let rule-item(content) = pad(left: 0.45em, bottom: 0.2em)[
-    #text(fill: accent)[§] #h(0.28em) #content
-  ]
-  let play-item(content) = pad(left: 0.45em, bottom: 0.24em)[
-    #text(fill: accent)[—] #h(0.35em) #content
-  ]
+  let particular-item(content) = note-item(content)
+  let play-item(content) = note-item(content)
 
   let motto-block(motto-text) = align(center)[
     #hrule(length: 100%, weight: 0.55pt)
     #v(0.42em)
-    #text(font: "Linux Libertine Display", size: 10.7pt, style: "italic", fill: motto-col)[“#motto-text”]
+    #text(font: display-font, size: 10.7pt, style: "italic", fill: motto-col)[“#motto-text”]
     #v(0.28em)
     #text(size: 6.15pt, fill: dim, tracking: 2.05pt)[— #upper(name)]
     #v(0.42em)
     #hrule(length: 100%, weight: 0.55pt)
   ]
-
-  // Wraps panel content so the footer always sits at the bottom of the cell.
-  // Relies on the outer grid row being a fixed height (panel-h).
-  let panelled(main-content, footer-text) = grid(
-    rows: (1fr, auto),
-    main-content,
-    {
-      hrule(color: accent, weight: 0.72pt)
-      v(0.22em)
-      align(center)[
-        #text(size: 6pt, fill: footer-dim, tracking: 1.8pt)[#upper(footer-text)]
-      ]
-    },
-  )
 
   // ── Panel definitions ─────────────────────────────────────────────────────
 
@@ -129,12 +85,8 @@
   let panel-cover = panelled(
     {
       align(center)[
-        #v(0.65em)
-        #text(size: 7.05pt, fill: dim, tracking: 4.9pt)[THE FOUR FOXES · 1926]
-        #v(0.26em)
-        #hrule(length: 72%, weight: 0.5pt)
-        #v(0.74em)
-        #text(font: "Linux Libertine Display", size: 21.4pt, fill: text-col, tracking: 0.85pt)[#upper(name)]
+        #cover-kicker()
+        #cover-title(name, size: 21.4pt, tracking: 0.85pt)
         #v(0.18em)
         #text(size: 8.9pt, fill: dim, style: "italic")[“#nickname”]
         #v(0.62em)
@@ -180,26 +132,14 @@
 
   // Page 1 · left column ─── BACK COVER
   let panel-back-cover = panelled(
-    {
-      v(1fr)
-      align(center)[
-        #text(font: "Linux Libertine Display", size: 7.6pt, fill: dark-accent, tracking: 3.7pt)[THE FOUR FOXES]
-        #v(0.24em)
-        #hrule(length: 58%, weight: 0.48pt)
-        #v(0.7em)
-        #text(size: 8.95pt, fill: text-col, style: "italic")[_...is a private detective agency_\
-          _that ran from 1923 through 1951._]
-        #v(0.45em)
-        #text(size: 8.95pt, fill: text-col, style: "italic")[_Four brothers, sons of a renowned_\
-          _explorer, ran the agency during_\
-          _its whole existence._]
-        #v(0.45em)
-        #text(size: 8.95pt, fill: text-col, style: "italic")[_Every case was an extraordinary one._]
-        #v(0.55em)
-        #hrule(length: 58%, weight: 0.48pt)
-      ]
-      v(1fr)
-    },
+    back-cover-verses("The Four Foxes", (
+      [_...is a private detective agency_\
+        _that ran from 1923 through 1951._],
+      [_Four brothers, sons of a renowned_\
+        _explorer, ran the agency during_\
+        _its whole existence._],
+      [_Every case was an extraordinary one._],
+    )),
     [Diceless Roleplaying · 1926],
   )
 
@@ -286,28 +226,9 @@
 
   // ── Render ────────────────────────────────────────────────────────────────
 
-  // Page 1 — outside: [BACK COVER | RULES: playing | COVER]
-  grid(
-    columns: (1fr, 1fr, 1fr),
-    gutter: col-gap,
-    rows: (panel-h,),
-    align: top,
-    panel-back-cover,
-    panel-rules-playing,
-    panel-cover,
-  )
-
-  pagebreak()
-
-  // Page 2 — inside: [HOW TO PLAY | PERSONAL PARTICULARS | RULES: damage]
-  grid(
-    columns: (1fr, 1fr, 1fr),
-    gutter: col-gap,
-    rows: (panel-h,),
-    align: top,
-    panel-play-guide,
-    panel-particulars,
-    panel-rules-system,
+  trifold(
+    outside: (panel-back-cover, panel-rules-playing, panel-cover),
+    inside:  (panel-play-guide, panel-particulars, panel-rules-system),
   )
 
   body
