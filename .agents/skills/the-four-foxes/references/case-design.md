@@ -10,6 +10,35 @@ It is not the case board itself.
 Do **not** explain how the nodes connect unless the user explicitly asks for that.
 The leaflet should give the GM evocative material to connect during play.
 
+## Fixed shape of the five cases
+
+Every case file has: 3 seeds, 5 events, 3 powers, 5 people, 5 places, 5 objects, and a "Powers Elsewhere" list on the flap.
+
+### The power pentagram
+
+The five cases share five Powers. Each case has one home Power and hosts the home Powers of the two cases it is joined to on a five-pointed star. Every Power appears in exactly three cases. List the home Power first.
+
+| Case | Home Power | Hosts |
+|---|---|---|
+| Thunder Over Pell Street | The Storm Court | The Deep Choir, The Black Reef Syndicate |
+| The Ark Beneath the Sand | The Foreign Occult Bureau | The Black Reef Syndicate, The Mnemonic Market |
+| The Glass Men of Bleak Arcade | The Mnemonic Market | The Foreign Occult Bureau, The Deep Choir |
+| The Engine Beneath the Black Tide | The Deep Choir | The Storm Court, The Mnemonic Market |
+| The Tournament at Black Reef | The Black Reef Syndicate | The Storm Court, The Foreign Occult Bureau |
+
+A power entry gives its goal everywhere (same sentence in all three cases), then "Here:" and what it wants in this case. A new case must join the star without breaking the three-cases-per-power rule.
+
+### Card standard
+
+About 50–70 words per card. A card never maps connections to other cards; the board does that. Every card must carry something the GM can use:
+
+- **Person** — a name and trade; one concrete look (not a list); how they talk or move; what they want right now; one thing they will not say.
+- **Place** — what is happening there when the foxes arrive; who is around; one strong sense; one thing to find or notice.
+- **Object** — what it is, size and material; one traceable mark (maker, inscription, owner, damage); what people say about it, as rumour.
+- **Event** — a full-sentence snapshot: who, where, what went wrong, what is left behind. No causes or chronology.
+
+Avoid the "four nouns, then three adjectives" formula ("Narrow, public, and perfect for…"). If a card would still work after swapping its case's setting words, it is too generic.
+
 ## Default jobs of case content
 
 Case material in this project should usually provide:
@@ -108,6 +137,7 @@ Avoid:
 
 When adapting a film, novel, comic, myth, or other source:
 
+- never name the source film, novel, or work in the leaflet itself; inspirations go on the site only
 - omit original character names unless the user explicitly wants them
 - capture the **case energy**, not the exact plot
 - keep what is useful for play: motives, locations, objects, tensions, event types, and mood
