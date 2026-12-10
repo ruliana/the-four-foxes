@@ -12,19 +12,19 @@ typst compile --root . ./characters/larry-fox.typ ./characters/larry-fox.pdf
 
 Replace `larry` as needed, or compile files in `./game-master/` or `./cases/` the same way.
 
-### Compile all non-template leaflets
+### Compile all leaflets
 
 ```bash
 ./.agents/skills/the-four-foxes/scripts/compile-all.sh
 ```
 
-### Render a preview image from a PDF on macOS
+### Render preview images of a leaflet
 
 ```bash
-./.agents/skills/the-four-foxes/scripts/preview-pdf.sh ./characters/larry-fox.pdf
+./.agents/skills/the-four-foxes/scripts/preview-pdf.sh ./characters/larry-fox.typ
 ```
 
-This prints the preview file path. Read that image to inspect the rendered layout.
+Renders both pages from source with Typst (any OS) and prints the PNG paths. A `.pdf` path also works: it uses the `.typ` beside it, or falls back to `pdftoppm` / `qlmanage`. Read that image to inspect the rendered layout.
 
 ### Export PDF pages as separate PNGs for closer inspection
 
@@ -152,7 +152,7 @@ Avoid:
 
 ### Template-change checklist
 
-When `_leaflet-template.typ` changes:
+When `_style.typ`, `_character-template.typ`, or `_case-template.typ` changes:
 
 - compile all `.typ` files in `characters/`, `game-master/`, and `cases/`
 - if you add or remove a named template argument, update every `#show: leaflet.with(...)` call site
@@ -164,11 +164,20 @@ When `_leaflet-template.typ` changes:
 - verify page margins and `panel-h` still agree
 - verify print friendliness on a white background
 
+### Case-file checklist
+
+When editing a `cases/*.typ` file:
+
+- edit data only; layout belongs in `_case-template.typ`
+- `seeds`, `events`, `powers`, `people`, `places`, and `objects` are `("Name", [text])` pairs
+- if a long title looks too small, split it into more lines rather than forcing `title-size`
+- compile and preview the case; check that the People/Places/Objects panels still fit
+
 ### Character-file checklist
 
 When editing a specific `*-fox.typ` file:
 
-- confirm the import still points to `../_leaflet-template.typ`
+- confirm the import still points to `../_character-template.typ`
 - confirm `#show: leaflet.with(...)` remains valid
 - keep the palette consistent and print-friendly
 - if using art, confirm the `portrait` asset path is correct and the image belongs in `assets/`

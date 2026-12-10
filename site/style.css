@@ -1,0 +1,347 @@
+/* The Four Foxes — leaflet site.
+   Concept: you stand at the agency's office door (frosted glass, gilt
+   signwriting, dark varnished wood) and the leaflets wait in manila
+   folders inside. The door is the one loud thing; everything else is
+   quiet paper and wood. */
+
+@font-face {
+  font-family: "Limelight";
+  src: url("fonts/limelight-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-latin-400-italic.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Libertinus Serif";
+  src: url("fonts/libertinus-serif-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Special Elite";
+  src: url("fonts/special-elite-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  --walnut: #2a1912;      /* varnished door and desk */
+  --walnut-lit: #43291c;  /* wood catching light */
+  --glass: #b7c3bb;       /* frosted pebble glass */
+  --gilt: #d1a948;        /* gold-leaf lettering */
+  --gilt-deep: #7a5718;   /* gilt shading */
+  --manila: #d4ba80;      /* folder stock */
+  --ink: #1b1410;         /* typewriter and print ink */
+  --lamp: #eadfc8;        /* text under a desk lamp */
+
+  --serif: "Libertinus Serif", "Linux Libertine", Georgia, serif;
+  --deco: "Limelight", "Libertinus Serif", serif;
+  --typed: "Special Elite", "Courier New", monospace;
+
+  --step-0: 1.125rem;
+  --step-1: 1.35rem;
+  --step-2: 1.9rem;
+  --step-3: clamp(2.6rem, 8.5vw, 6.2rem);
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--walnut); }
+
+body {
+  margin: 0;
+  color: var(--lamp);
+  font: var(--step-0)/1.6 var(--serif);
+  /* Long, faint wood grain. */
+  background:
+    repeating-linear-gradient(92deg, rgb(255 255 255 / .018) 0 2px, transparent 2px 11px),
+    repeating-linear-gradient(88deg, rgb(0 0 0 / .08) 0 1px, transparent 1px 23px),
+    linear-gradient(180deg, var(--walnut-lit), var(--walnut) 38rem);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--gilt); text-underline-offset: .18em; }
+a:focus-visible, .button:focus-visible {
+  outline: 3px solid var(--gilt);
+  outline-offset: 3px;
+}
+
+/* ── The door ─────────────────────────────────────────────────────────── */
+
+.door {
+  padding: clamp(1rem, 4vw, 3rem) clamp(.75rem, 4vw, 3rem) 0;
+}
+
+.door__frame {
+  position: relative;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: clamp(.9rem, 2.4vw, 1.6rem);
+  background:
+    repeating-linear-gradient(90deg, rgb(255 255 255 / .03) 0 1px, transparent 1px 7px),
+    linear-gradient(180deg, #4b2e20, #2f1c13);
+  border-radius: 4px 4px 0 0;
+  box-shadow:
+    inset 0 0 0 3px #1d110b,
+    inset 0 0 0 5px #5a3a28,
+    0 30px 60px -30px #000;
+}
+
+.door__glass {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.5rem, 9vw, 6.5rem) clamp(1rem, 4vw, 3rem) clamp(3rem, 10vw, 7rem);
+  text-align: center;
+  /* Pebbled glass: two noisy dot fields over a cool grey-green, lit from above. */
+  background:
+    radial-gradient(circle at 30% 20%, rgb(255 255 255 / .5), transparent 55%),
+    radial-gradient(rgb(255 255 255 / .22) 1px, transparent 1.4px) 0 0 / 5px 5px,
+    radial-gradient(rgb(40 60 50 / .14) 1px, transparent 1.6px) 2px 3px / 7px 7px,
+    linear-gradient(180deg, #cfd8d1, var(--glass) 60%, #9eaba3);
+  box-shadow: inset 0 0 0 2px #1d110b, inset 0 10px 30px rgb(0 0 0 / .25);
+}
+
+/* One orchestrated moment: a slow sweep of light across the glass on load. */
+.door__glass::after {
+  content: "";
+  position: absolute;
+  inset: -20% auto -20% -40%;
+  width: 30%;
+  background: linear-gradient(100deg, transparent, rgb(255 255 255 / .45), transparent);
+  transform: skewX(-14deg);
+  animation: sweep 2.6s .5s cubic-bezier(.3, .1, .2, 1) both;
+  pointer-events: none;
+}
+@keyframes sweep {
+  from { left: -40%; }
+  to   { left: 120%; }
+}
+
+/* Gold-leaf signwriting: gilt face, dark outline, painted drop shade. */
+.door__name,
+.door__trade {
+  margin: 0;
+  font-family: var(--deco);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--gilt);
+  background: linear-gradient(180deg, #f2d98a 0%, var(--gilt) 45%, #b48a2e 55%, #e8c86a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter:
+    drop-shadow(1px 0 0 var(--ink)) drop-shadow(-1px 0 0 var(--ink))
+    drop-shadow(0 1px 0 var(--ink)) drop-shadow(0 -1px 0 var(--ink))
+    drop-shadow(3px 4px 0 rgb(27 20 16 / .55));
+}
+
+.door__name {
+  font-size: var(--step-3);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.door__trade {
+  margin-top: .45em;
+  font-size: clamp(1.35rem, 3.6vw, 2.5rem);
+  letter-spacing: .06em;
+}
+
+.door__terms {
+  margin: 1.6rem auto 0;
+  max-width: 24em;
+  padding-top: 1.1rem;
+  border-top: 2px solid rgb(27 20 16 / .55);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+  color: var(--ink);
+}
+
+.door__plate {
+  width: fit-content;
+  margin: clamp(.9rem, 2.4vw, 1.6rem) auto 0;
+  padding: .35rem 1.2rem .3rem;
+  font: .95rem/1 var(--deco);
+  letter-spacing: .08em;
+  color: #2b1d08;
+  background: linear-gradient(180deg, #e9cf7c, #a9842f);
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px #6a4c14, 0 2px 0 #1d110b;
+}
+
+/* ── Content ─────────────────────────────────────────────────────────── */
+
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 3rem) 4rem;
+}
+
+.brief {
+  max-width: 38rem;
+  margin: clamp(3rem, 8vw, 5.5rem) auto clamp(3.5rem, 8vw, 6rem);
+}
+.brief p { margin: 0 0 1em; }
+.brief__lede {
+  font-size: var(--step-1);
+  line-height: 1.45;
+}
+
+.button {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .6em;
+  padding: .55em 1.05em .5em;
+  font: 1rem/1.2 var(--typed);
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--lamp);
+  border-radius: 2px;
+  box-shadow: 0 2px 0 rgb(0 0 0 / .45);
+}
+.button:hover { background: #fff7e6; }
+.button:active { transform: translateY(1px); box-shadow: 0 1px 0 rgb(0 0 0 / .45); }
+.button--all {
+  margin-top: .8rem;
+  font-size: 1.1rem;
+  color: #2b1d08;
+  background: linear-gradient(180deg, #ecd486, #c39b3e);
+}
+.button--all:hover { background: linear-gradient(180deg, #f5df98, #cfa847); }
+.button__note { font-size: .8em; opacity: .75; }
+
+/* ── Drawers of folders ──────────────────────────────────────────────── */
+
+.drawer { margin-top: clamp(3.5rem, 8vw, 6rem); }
+
+.drawer__title {
+  margin: 0;
+  font: 400 var(--step-2)/1.1 var(--deco);
+  letter-spacing: .03em;
+  color: var(--gilt);
+}
+
+.drawer__note {
+  max-width: 38rem;
+  margin: .6rem 0 2.2rem;
+  font-style: italic;
+  color: rgb(234 223 200 / .78);
+}
+
+.files {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  gap: 3.2rem 1.6rem;
+}
+
+/* A manila folder: a tab sticking up on the left, the leaflet's cover
+   peeking out of the pocket, a typed line, and the download. */
+.file {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 1.1rem 1.2rem;
+  color: var(--ink);
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / .12), transparent 30%),
+    var(--manila);
+  border-radius: 0 3px 3px 3px;
+  box-shadow: 0 1px 0 #a88c52, 0 14px 24px -14px rgb(0 0 0 / .8);
+}
+
+.file__tab {
+  position: absolute;
+  left: 0;
+  bottom: 100%;
+  max-width: 88%;
+  padding: .4rem .85rem .25rem;
+  overflow: hidden;
+  font: .82rem/1.2 var(--typed);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: var(--manila);
+  border-radius: 4px 9px 0 0;
+}
+
+.file__sheet {
+  position: relative;
+  aspect-ratio: 99 / 210;   /* one panel of an A4 landscape trifold */
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / .12), 2px 3px 0 rgb(0 0 0 / .12);
+  transform: rotate(-.8deg);
+}
+.file:nth-child(even) .file__sheet { transform: rotate(.7deg); }
+
+/* The PNG is the whole outside page; show only its right third, the cover. */
+.file__sheet img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: auto;
+}
+
+.file__line {
+  flex: 1;
+  margin: 1rem 0 1.1rem;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.file .button {
+  align-self: flex-start;
+  color: var(--lamp);
+  background: var(--ink);
+  box-shadow: none;
+}
+.file .button:hover { background: #3a2a1f; }
+
+/* ── Printing ───────────────────────────────────────────────────────── */
+
+.folding { margin-top: clamp(4rem, 9vw, 6.5rem); max-width: 38rem; }
+
+.folding__steps {
+  margin: 1.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: fold;
+}
+.folding__steps li {
+  counter-increment: fold;
+  position: relative;
+  padding: 0 0 1rem 2.6rem;
+}
+.folding__steps li::before {
+  content: counter(fold);
+  position: absolute;
+  left: 0;
+  top: -.1em;
+  font: 1.6rem/1 var(--deco);
+  color: var(--gilt);
+}
+
+.footer {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2rem clamp(1rem, 4vw, 3rem) 3rem;
+  font-size: .95rem;
+  color: rgb(234 223 200 / .6);
+  border-top: 1px solid rgb(234 223 200 / .12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .door__glass::after { animation: none; display: none; }
+}

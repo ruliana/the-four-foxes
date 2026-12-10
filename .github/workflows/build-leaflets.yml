@@ -1,0 +1,75 @@
+# Builds every leaflet and the GitHub Pages site on each push and pull request,
+# so a broken template fails fast.
+# - Every run keeps the PDFs as a downloadable workflow artifact.
+# - Each push to master publishes the site to GitHub Pages and refreshes a
+#   rolling "latest" pre-release with the PDFs.
+# - Pushing a tag like v1.2 publishes a versioned release.
+name: Build leaflets
+
+on:
+  push:
+    branches: [master]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: leaflets-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true # portraits are stored in Git LFS
+
+      - name: Install Linux Libertine
+        run: sudo apt-get update && sudo apt-get install -y fonts-linuxlibertine
+
+      - uses: typst-community/setup-typst@v4
+
+      - name: Build leaflets and site
+        run: bash .agents/skills/the-four-foxes/scripts/build-site.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-foxes-leaflets
+          path: _site/pdf/*.pdf
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/master'
+        with:
+          path: _site
+
+      - name: Publish versioned release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" _site/pdf/*.pdf --generate-notes
+
+      - name: Refresh "latest" pre-release
+        if: github.ref == 'refs/heads/master'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest _site/pdf/*.pdf \
+            --prerelease --title "Latest leaflets" --notes "Built from ${GITHUB_SHA::7}." --target "$GITHUB_SHA"
+
+  deploy:
+    if: github.ref == 'refs/heads/master'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,7 +1,7 @@
 ---
 name: the-four-foxes
 description: Support work on The Four Foxes game in this repository. Use when creating or revising characters, cases, game-master materials, rules text, image prompts, Typst leaflets or templates, assets, printer-friendly layout, or when compiling and previewing PDFs for this project.
-compatibility: macOS with `typst`, `qlmanage`, and the `Linux Libertine` font installed.
+compatibility: macOS or Linux with `typst` and the `Linux Libertine` font installed (`Linux Libertine` or `Linux Libertine O`).
 ---
 
 # The Four Foxes Skill
@@ -13,7 +13,7 @@ This skill now routes specialized work into smaller reference documents. Read th
 ## Use this skill when
 
 - working on anything related to The Four Foxes game in this repository
-- editing `_leaflet-template.typ`
+- editing `_style.typ`, `_character-template.typ`, or `_case-template.typ`
 - editing any `characters/*-fox.typ` sheet
 - editing `game-master/gm-leaflet.typ` or `game-master/plot-leaflet.typ`
 - creating or revising cases, clues, suspects, twists, node lists, or GM-facing material
@@ -36,14 +36,17 @@ This skill now routes specialized work into smaller reference documents. Read th
 
 ## Repository entry points
 
-- `_leaflet-template.typ` — shared trifold A4 landscape template
+- `_style.typ` — shared fonts, geometry, palette, helper kit, and `trifold()` render
+- `_character-template.typ` — character trifold template (`leaflet`)
+- `_case-template.typ` — case trifold template (`case-leaflet`); case files are data only
 - `characters/*-fox.typ` — character-specific sheets using the template
 - `game-master/gm-leaflet.typ` — GM-facing leaflet about diceless play and scene framing
 - `game-master/plot-leaflet.typ` — plot/case leaflet about nodes, connections, graph growth, and continuity
+- `cases/*.typ` — case data passed to `case-leaflet`
 - `assets/` — generated portraits and other sheet-ready images
 - `references/` — this skill's guidance documents
-- `scripts/compile-all.sh` — compile all non-template leaflets
-- `scripts/preview-pdf.sh` — render a PNG preview from a PDF on macOS
+- `scripts/compile-all.sh` — compile all leaflets (skips `_*.typ` partials)
+- `scripts/preview-pdf.sh` — render PNG previews of both pages of a leaflet
 
 ## Read these references for the matching task
 
@@ -85,7 +88,7 @@ Read:
 - The layout uses a **3-column grid** on each page.
 - `panel-h` is **190mm**, matching A4 height minus `10mm` top and bottom margins.
 - There is normally exactly one `pagebreak()` between the outside and inside pages.
-- The project uses **Linux Libertine**.
+- The project uses **Linux Libertine**; font names live only in `_style.typ` (`body-font`, `display-font`).
 - Preferred output is **printer-friendly**: white background, dark text, muted accents.
 - Character sheets use **Personal Particulars** as a single mixed list under `particulars-items`.
 - The cover portrait slot is short and horizontal, so art must survive small printed size.

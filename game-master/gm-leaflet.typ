@@ -22,76 +22,21 @@
 //   │                   │  costs               │  scene design        │
 //   └───────────────────┴──────────────────────┴──────────────────────┘
 
+#import "../_style.typ": *
+
 // ── Palette ──────────────────────────────────────────────────────────────────
 
-#let accent      = rgb("4d3a5c")
-#let dark-accent = rgb("352840")
-#let dim         = rgb("6a6157")
-#let footer-dim  = rgb("70675d")
-#let text-col    = rgb("241d19")
-#let bg          = white
-
-// ── Document defaults ─────────────────────────────────────────────────────────
-
-#set page(
-  paper:   "a4",
-  flipped: true,
-  margin:  (x: 8mm, y: 10mm),
-  fill:    bg,
+#let palette = make-palette(
+  accent:      rgb("4d3a5c"),
+  dark-accent: rgb("352840"),
+  dim:         rgb("6a6157"),
+  footer-dim:  rgb("70675d"),
+  text-col:    rgb("241d19"),
 )
-#set text(
-  font: "Linux Libertine O",
-  fill: text-col,
-  size: 9.15pt,
-  lang: "en",
-)
-#set par(
-  leading:  0.58em,
-  justify:  true,
-)
+#let (accent, dark-accent, dim, footer-dim, text-col, ..) = palette
 
-// ── Dimensions ────────────────────────────────────────────────────────────────
-
-#let panel-h = 190mm
-#let col-gap  = 6mm
-
-// ── Primitive helpers ─────────────────────────────────────────────────────────
-
-#let hrule(color: accent, length: 100%, weight: 0.65pt) = {
-  line(length: length, stroke: weight + color)
-}
-
-#let section-head(title) = {
-  v(0.58em)
-  align(center)[
-    #hrule(length: 100%, weight: 0.55pt)
-    #v(0.18em)
-    #text(font: "Linux Libertine Display O", size: 7.7pt, fill: dark-accent, tracking: 2.45pt)[#upper(title)]
-    #v(0.12em)
-    #hrule(length: 34%, weight: 0.4pt)
-  ]
-  v(0.3em)
-}
-
-#let rule-item(content) = pad(left: 0.45em, bottom: 0.2em)[
-  #text(fill: accent)[§] #h(0.28em) #content
-]
-
-#let note-item(content) = pad(left: 0.45em, bottom: 0.24em)[
-  #text(fill: accent)[—] #h(0.35em) #content
-]
-
-#let panelled(main-content, footer-text) = grid(
-  rows: (1fr, auto),
-  main-content,
-  {
-    hrule(color: accent, weight: 0.72pt)
-    v(0.22em)
-    align(center)[
-      #text(size: 6pt, fill: footer-dim, tracking: 1.8pt)[#upper(footer-text)]
-    ]
-  },
-)
+#show: page-setup.with(palette)
+#let (hrule, section-head, note-item, rule-item, panelled, cover-kicker, cover-title, back-cover-verses) = kit(palette)
 
 // ── Panel definitions ─────────────────────────────────────────────────────────
 
@@ -99,12 +44,8 @@
 #let panel-cover = panelled(
   {
     align(center)[
-      #v(0.65em)
-      #text(size: 7.05pt, fill: dim, tracking: 4.9pt)[THE FOUR FOXES · 1926]
-      #v(0.26em)
-      #hrule(length: 72%, weight: 0.5pt)
-      #v(0.74em)
-      #text(font: "Linux Libertine Display O", size: 21.4pt, fill: text-col, tracking: 0.85pt)[#upper[Game Master]]
+      #cover-kicker()
+      #cover-title("Game Master", size: 21.4pt, tracking: 0.85pt)
       #v(0.4em)
       #hrule(length: 72%, weight: 0.5pt)
       #v(0.55em)
@@ -132,30 +73,18 @@
 
 // Page 1 · left column ─── BACK COVER
 #let panel-back-cover = panelled(
-  {
-    v(1fr)
-    align(center)[
-      #text(font: "Linux Libertine Display O", size: 7.6pt, fill: dark-accent, tracking: 3.7pt)[THE FOUR FOXES]
-      #v(0.24em)
-      #hrule(length: 58%, weight: 0.48pt)
-      #v(0.7em)
-      #text(size: 8.95pt, fill: text-col, style: "italic")[_This is a diceless game._]
-      #v(0.45em)
-      #text(size: 8.95pt, fill: text-col, style: "italic")[_There are no rolls to hide behind._\
+  back-cover-verses("The Four Foxes", (
+    [_This is a diceless game._],
+    [_There are no rolls to hide behind._\
         _Every consequence is a choice —_\
         _made in the open, at the table,_\
-        _with everyone watching._]
-      #v(0.45em)
-      #text(size: 8.95pt, fill: text-col, style: "italic")[_You do not plan what happens._\
+        _with everyone watching._],
+    [_You do not plan what happens._\
         _You plan what is at stake._\
         _The players drive._\
         _Your job is to follow_\
-        _and make every choice matter._]
-      #v(0.55em)
-      #hrule(length: 58%, weight: 0.48pt)
-    ]
-    v(1fr)
-  },
+        _and make every choice matter._],
+  )),
   [Diceless Roleplaying · 1926],
 )
 
@@ -248,26 +177,7 @@
 
 // ── Render ────────────────────────────────────────────────────────────────────
 
-// Page 1 — outside: [BACK COVER | PRINCIPLES | COVER]
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter:  col-gap,
-  rows:    (panel-h,),
-  align:   top,
-  panel-back-cover,
-  panel-principles,
-  panel-cover,
-)
-
-#pagebreak()
-
-// Page 2 — inside: [TELEGRAPHING | MOVES | TOOLS]
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter:  col-gap,
-  rows:    (panel-h,),
-  align:   top,
-  panel-telegraphing,
-  panel-moves,
-  panel-tools,
+#trifold(
+  outside: (panel-back-cover, panel-principles, panel-cover),
+  inside:  (panel-telegraphing, panel-moves, panel-tools),
 )

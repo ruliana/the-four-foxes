@@ -1,1 +1,5 @@
 context.md
+
+# Compiled leaflets are built by CI (see .github/workflows)
+*.pdf
+_site/
