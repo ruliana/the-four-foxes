@@ -14,8 +14,8 @@ mkdir -p "$out/pdf" "$out/covers"
 find characters game-master cases -name '*.typ' ! -name '_*' | sort | while IFS= read -r src; do
   name="$(basename "${src%.typ}")"
   echo "Building $name"
-  typst compile --root . "$src" "$out/pdf/$name.pdf"
-  typst compile --root . --format png --pages 1 --ppi 110 "$src" "$out/covers/$name.png"
+  typst compile --root . --font-path fonts "$src" "$out/pdf/$name.pdf"
+  typst compile --root . --font-path fonts --format png --pages 1 --ppi 110 "$src" "$out/covers/$name.png"
 done
 
 (cd "$out/pdf" && zip -q -9 ../four-foxes-leaflets.zip ./*.pdf)

@@ -26,7 +26,7 @@ name="$(basename "${src%.*}")"
 
 if [[ "$src" == *.typ ]]; then
   rm -f "$outdir/$name"-[0-9]*.png
-  typst compile --root "$root" --format png --ppi 144 "$src" "$outdir/$name-{p}.png"
+  typst compile --root "$root" --font-path "$root/fonts" --format png --ppi 144 "$src" "$outdir/$name-{p}.png"
   ls "$outdir/$name"-[0-9]*.png
 elif command -v pdftoppm >/dev/null 2>&1; then
   pdftoppm -png -r 144 "$src" "$outdir/$name"

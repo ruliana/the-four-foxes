@@ -1,26 +1,9 @@
 // GM Leaflet — The Four Foxes, 1926
 //
-// PRINT INSTRUCTIONS
-// ──────────────────
-// 1. Print page 1 on one side of an A4 sheet (landscape).
-// 2. Print page 2 on the reverse side (flip along the long edge).
-// 3. Fold: right third folds in first, then left third folds over it.
+// Print/fold instructions and panel geometry live in ../_style.typ (`trifold`).
 //
-// Page 1 — outside faces (left → right when sheet is flat):
-//
-//   ┌───────────────┬──────────────────────────┬───────────────┐
-//   │  BACK COVER   │  THE PRINCIPLES          │  COVER        │
-//   │  diceless     │  distilled list          │  title +      │
-//   │  philosophy   │                          │  philosophy   │
-//   └───────────────┴──────────────────────────┴───────────────┘
-//
-// Page 2 — inside faces (left → right when sheet is flat):
-//
-//   ┌───────────────────┬──────────────────────┬──────────────────────┐
-//   │  TELEGRAPHING     │  THE GM'S MOVES      │  GM TOOLS            │
-//   │  & PERCEPTION     │  yes · stakes ·      │  particulars ·       │
-//   │                   │  costs               │  scene design        │
-//   └───────────────────┴──────────────────────┴──────────────────────┘
+// Page 1 — outside:  FLAP: the principles | BACK: agency mark + verses | COVER: title + philosophy
+// Page 2 — inside:   TELEGRAPHING & PERCEPTION | THE GM'S MOVES | GM TOOLS
 
 #import "../_style.typ": *
 
@@ -36,42 +19,49 @@
 #let (accent, dark-accent, dim, footer-dim, text-col, ..) = palette
 
 #show: page-setup.with(palette)
-#let (hrule, section-head, note-item, rule-item, panelled, cover-kicker, cover-title, back-cover-verses) = kit(palette)
+#let (
+  hrule, deco-rule, section-head, note-item, rule-item, numbered-item, callout, icon-row,
+  typed, write-area, panelled, cover-kicker, cover-title, back-cover-verses, cover-frame,
+) = kit(palette)
 
 // ── Panel definitions ─────────────────────────────────────────────────────────
 
 // Page 1 · right column ─── COVER
-#let panel-cover = panelled(
+#let panel-cover = cover-frame(panelled(
   {
     align(center)[
       #cover-kicker()
-      #cover-title("Game Master", size: 21.4pt, tracking: 0.85pt)
-      #v(0.4em)
-      #hrule(length: 72%, weight: 0.5pt)
-      #v(0.55em)
-      #text(size: 8.15pt, fill: dim, style: "italic")["Fit the story to the players."]
-      #v(0.55em)
-      #hrule(length: 40%, weight: 0.4pt)
+      #v(0.6em)
+      #cover-title("Game Master", max-size: 24pt, tracking: 1pt)
+      #v(0.5em)
+      #deco-rule(length: 60%)
+      #v(0.5em)
+      #text(font: display-font, size: 11pt, fill: dim, style: "italic")["Fit the story to the players."]
+      #v(1.4em)
+      #box(width: 22mm, height: 22mm, {
+        place(center + horizon, circle(radius: 11mm, stroke: 1.2pt + accent))
+        place(center + horizon, circle(radius: 9.6mm, stroke: 0.4pt + accent))
+        place(center + horizon, icon("lens", accent, size: 10mm))
+      })
+      #v(1.2em)
     ]
-    v(0.9em)
     [
-      #set text(size: 8.25pt)
-      #set par(leading: 0.5em, justify: true)
+      #set text(size: 8.6pt)
+      #set par(leading: 0.52em, justify: true)
       You plan neither the truth nor the path. You settle the truth when the case reveals it — then you steer. No dice, no randomness — only decisions and their costs.
 
-      #v(0.45em)
+      #v(0.3em)
 
       The players make choices. Your job is to make every choice feel real: present what is at stake, follow where they go, and let the consequences land.
-
-      #v(0.45em)
-
-      Every tool in this leaflet exists to serve that craft.
     ]
+    v(1fr)
+    align(center, typed([EVERY TOOL IN THIS LEAFLET SERVES THAT CRAFT], size: 6.2pt, tracking: 1pt))
+    v(0.4em)
   },
   [The Four Foxes Detective Agency · 1926],
-)
+))
 
-// Page 1 · left column ─── BACK COVER
+// Page 1 · centre column ─── BACK
 #let panel-back-cover = panelled(
   back-cover-verses("The Four Foxes", (
     [_This is a diceless game._],
@@ -88,20 +78,21 @@
   [Diceless Roleplaying · 1926],
 )
 
-// Page 1 · centre column ─── THE PRINCIPLES
+// Page 1 · left column ─── FLAP: THE PRINCIPLES
 #let panel-principles = panelled(
   {
     section-head("The Principles")
-    rule-item[*No dice means no luck buffer.* Uninformed consequences feel unfair. Telegraphing and stating stakes are not optional.]
-    rule-item[*Telegraph everything.* Sensory cues, direct warnings, vague unease. No true ambushes. Foxes who sense danger hear it first.]
-    rule-item[*Yes to the goal, never to a cannot.* Particulars are absolute. State the cost of the other route, then let the player commit.]
-    rule-item[*Stakes are ugly choices.* The lesser of two evils is the most interesting decision. Set stakes that force a real choice.]
-    rule-item[*Control perception, not decisions.* What characters see, hear, and know is your territory. What players decide is not.]
-    rule-item[*Combine Particulars like puzzle mechanics.* Design the scene; let players surprise you with how they solve it.]
-    rule-item[*Every cost opens a new complication.* Pressure builds until the core tension resolves. The story snowballs.]
-    rule-item[*The story is the clock.* How long things take and how long damage lasts come from the fiction, not a scale.]
-    rule-item[*The occult finds the brothers.* You do not introduce it — it arrives. NPCs are surprised. The brothers are not.]
-    rule-item[*Everything else is a guideline.* Particulars and telegraphing hold. Beyond them, fun is the only rule.]
+    set text(size: 8.7pt)
+    numbered-item(1, [*No dice means no luck buffer.* Uninformed consequences feel unfair. Telegraphing and stating stakes are not optional.], gap: 0.12em)
+    numbered-item(2, [*Telegraph everything.* Sensory cues, direct warnings, vague unease. No true ambushes. Foxes who sense danger hear it first.], gap: 0.12em)
+    numbered-item(3, [*Yes to the goal, never to a cannot.* Particulars are absolute. State the cost of the other route, then let the player commit.], gap: 0.12em)
+    numbered-item(4, [*Stakes are ugly choices.* The lesser of two evils is the most interesting decision. Set stakes that force a real choice.], gap: 0.12em)
+    numbered-item(5, [*Control perception, not decisions.* What characters see, hear, and know is your territory. What players decide is not.], gap: 0.12em)
+    numbered-item(6, [*Combine Particulars like puzzle mechanics.* Design the scene; let players surprise you with how they solve it.], gap: 0.12em)
+    numbered-item(7, [*Every cost opens a new complication.* Pressure builds until the core tension resolves. The story snowballs.], gap: 0.12em)
+    numbered-item(8, [*The story is the clock.* How long things take and how long damage lasts come from the fiction, not a scale.], gap: 0.12em)
+    numbered-item(9, [*The occult finds the brothers.* You do not introduce it — it arrives. NPCs are surprised. The brothers are not.], gap: 0.12em)
+    numbered-item(10, [*Everything else is a guideline.* Particulars and telegraphing hold. Beyond them, fun is the only rule.], gap: 0.12em)
   },
   [Game Master Reference · The Four Foxes],
 )
@@ -111,12 +102,13 @@
   {
     section-head("Telegraphing")
     [Signal before things turn dangerous. Use sensory cues:]
-    v(0.28em)
-    note-item[_You heard something._]
-    note-item[_Something moved at the corner of your eye._]
-    note-item[_The air feels wrong here._]
-    note-item[_You don't feel the situation is right._]
-    v(0.1em)
+    callout(label: "Say it like this", {
+      set text(style: "italic", size: 8.8pt)
+      note-item[You heard something.]
+      note-item[Something moved at the corner of your eye.]
+      note-item[The air feels wrong here.]
+      note-item[You don't feel the situation is right.]
+    })
     [For physical danger, be direct but not certain: "this will hurt badly — it might break something." Give them the worst case. Let them decide.]
     v(0.32em)
     [There are no true ambushes. If something appears in the story, it has a reason. Everything is Chekhov's gun: place it deliberately, pay it off.]
@@ -126,7 +118,11 @@
     section-head("Perception & Mind Damage")
     [You control what characters see, hear, and know — not what players decide. Keep those distinct.]
     v(0.32em)
-    [For mind damage, narrate perceptions that may or may not be real. You can tell the player: *"some of what I am describing are hallucinations."* The tension is that they never know which ones.]
+    [For mind damage, narrate perceptions that may or may not be real. You can tell the player:]
+    callout({
+      align(center, text(font: display-font, size: 10pt, style: "italic", fill: dark-accent)["Some of what I am describing are hallucinations."])
+    })
+    [The tension is that they never know which ones.]
     v(0.32em)
     [In a world where the occult is real, the line between hallucination and supernatural truth is exactly where the horror lives. Use it.]
   },
@@ -147,7 +143,15 @@
     [Set stakes clearly before commitment. Vague consequences feel arbitrary. Concrete ones feel fair, even when they hurt.]
 
     section-head("Costs & Snowball")
-    [Every action has a cost. *Time:* the clock runs, others act first. *Exposure:* they are seen or remembered. *Position:* they lose ground. *Damage:* a quirk or perk. When a cost is paid, a new complication opens immediately. Never let the pressure fully drop until the core tension resolves.]
+    [Every action has a cost:]
+    v(0.2em)
+    grid(columns: (1fr, 1fr), column-gutter: 0.6em, row-gutter: 0.3em,
+      icon-row("time", "Time", [The clock runs.], size: 1.6em),
+      icon-row("exposure", "Exposure", [Seen, remembered.], size: 1.6em),
+      icon-row("position", "Position", [They lose ground.], size: 1.6em),
+      icon-row("damage", "Damage", [A quirk or perk.], size: 1.6em),
+    )
+    [When a cost is paid, a new complication opens immediately. Never let the pressure fully drop until the core tension resolves.]
     v(0.32em)
     [The story is the clock. A broken arm lasts through scenes close together and is gone if the next scene is a year later. Say how long a thing will take as part of its cost.]
     v(0.32em)
@@ -161,7 +165,7 @@
 // Page 2 · right column ─── GM TOOLS
 #let panel-tools = panelled(
   {
-    section-head("Particulars as Scene Design")
+    section-head("Particulars as Scenes", icon-name: "scene")
     [Pick two or more Particulars — from the same character or different ones — and ask: *what scene makes this combination interesting?*]
     v(0.32em)
     [Like combining mechanics in a puzzle game, the interaction creates possibility. You design the space; players surprise you with how they move through it.]
@@ -176,6 +180,7 @@
     [When a scene goes somewhere you did not expect, that is the game working. Follow it. Your job is not to redirect the players toward what you planned — it is to make what they choose feel real.]
     v(0.32em)
     [Cut when the decisive moment is over. Move to the consequence immediately. Do not linger.]
+    write-area("Scene prep", hint: [Particulars to combine next session, and what is at stake.])
   },
   [Particulars · Scene Design · Building Scenes],
 )
@@ -183,6 +188,8 @@
 // ── Render ────────────────────────────────────────────────────────────────────
 
 #trifold(
-  outside: (panel-back-cover, panel-principles, panel-cover),
-  inside:  (panel-telegraphing, panel-moves, panel-tools),
+  flap: panel-principles,
+  back: panel-back-cover,
+  cover: panel-cover,
+  inside: (panel-telegraphing, panel-moves, panel-tools),
 )

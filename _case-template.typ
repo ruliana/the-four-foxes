@@ -3,27 +3,11 @@
 // A case file only supplies data (palette, cover text, seeds, nodes); this
 // template owns the layout.
 //
-// PRINT INSTRUCTIONS
-// ──────────────────
-// 1. Print page 1 on one side of an A4 sheet (landscape).
-// 2. Print page 2 on the reverse side (flip along the long edge).
-// 3. Fold: right third folds in first, then left third folds over it.
+// Print/fold instructions and panel geometry live in _style.typ (`trifold`).
 //
-// Page 1 — outside faces (left → right when sheet is flat):
-//
-//   ┌───────────────┬──────────────────────────┬───────────────┐
-//   │  BACK COVER   │  CASE PREMISE            │  COVER        │
-//   │  other seeds  │  tone · events · powers  │  title +      │
-//   │               │                          │  case hook    │
-//   └───────────────┴──────────────────────────┴───────────────┘
-//
-// Page 2 — inside faces (left → right when sheet is flat):
-//
-//   ┌───────────────────┬──────────────────────┬──────────────────────┐
-//   │  PEOPLE           │  PLACES              │  OBJECTS             │
-//   │  faces and roles  │  tone and mood       │  descriptions only   │
-//   └───────────────────┴──────────────────────┴──────────────────────┘
-//
+// Page 1 — outside:  FLAP: premise · events · powers | BACK: other seeds | COVER: title, hook, tone
+// Page 2 — inside:   PEOPLE | PLACES | OBJECTS
+
 // DATA SHAPES
 // ───────────
 // title:            a string, or an array of strings (one per cover line)
@@ -79,88 +63,109 @@
     bg: bg,
   )
   show: page-setup.with(palette)
-  let (hrule, section-head, note-item, node-item, panelled, cover-kicker, cover-title) = kit(palette)
+  let (
+    hrule, deco-rule, section-head, note-item, node-item, callout, typed, stamp,
+    panelled, cover-kicker, cover-title, cover-frame, agency-mark, write-area,
+  ) = kit(palette)
 
   // Case leaflets use a slightly tighter bullet gap than rules leaflets.
   let case-note(content) = note-item(content, gap: 0.22em)
   let named-notes(pairs) = for (name, text) in pairs { case-note[*#name* — #text] }
-  let nodes(pairs) = for (name, text) in pairs { node-item(name, text) }
+  let nodes(pairs, icon-name) = for (name, text) in pairs { node-item(name, text, icon-name: icon-name) }
 
   // Page 1 · right column ─── COVER
-  let panel-cover = panelled(
+  let panel-cover = cover-frame(panelled(
     {
       align(center)[
         #cover-kicker()
+        #stamp([Case File], size: 10pt)
+        #v(0.7em)
         #cover-title(title, size: title-size, tracking: title-tracking)
-        #v(0.4em)
-        #hrule(length: 72%, weight: 0.5pt)
+        #v(0.5em)
+        #deco-rule(length: 60%)
         #if tagline != none [
-          #v(0.55em)
-          #text(size: 8.1pt, fill: dim, style: "italic")[#tagline]
+          #v(0.5em)
+          #block(width: 90%, text(size: 8.6pt, fill: dim, style: "italic")[#tagline])
         ]
-        #v(0.55em)
-        #hrule(length: 40%, weight: 0.4pt)
       ]
-      v(1.05em)
+      v(0.7em)
       [
-        #set text(size: 8.2pt)
+        #set text(size: 8.3pt)
         #set par(leading: 0.5em, justify: true)
         #summary
 
-        #v(0.45em)
+        #v(0.3em)
 
         #use-when
       ]
+      v(1fr)
+      callout(label: "Tone", {
+        set text(size: 8pt)
+        for t in tone { case-note(t) }
+      })
     },
     [Case Leaflet · The Four Foxes],
-  )
+  ))
 
-  // Page 1 · left column ─── BACK COVER
-  let panel-back-cover = panelled(
+  // Page 1 · centre column ─── BACK
+  let panel-back = panelled(
     {
-      section-head("Other Seeds")
+      section-head("Other Seeds", icon-name: "pin")
       seeds-intro
-      v(0.22em)
-      named-notes(seeds)
+      v(0.3em)
+      for (name, body) in seeds {
+        callout(label: name, {
+          set text(size: 8.4pt)
+          body
+        })
+      }
+      v(1fr)
+      align(center)[
+        #agency-mark(size: 11mm)
+        #v(0.2em)
+        #typed([FROM THE FILES OF THE FOUR FOXES], size: 6.4pt, tracking: 1.4pt)
+      ]
+      v(0.6em)
     },
     [Other Seeds · Same Material · Different Cases],
   )
 
-  // Page 1 · centre column ─── CASE FRAME
+  // Page 1 · left column ─── FLAP: CASE FRAME
   let panel-premise = panelled(
     {
+      set text(size: 8.6pt)
       section-head("Case Premise")
       premise
 
-      section-head("Tone")
-      for t in tone { case-note(t) }
-
-      section-head("Events")
+      section-head("Events", icon-name: "event")
       named-notes(events)
 
-      section-head("Powers")
+      section-head("Powers", icon-name: "power")
       named-notes(powers)
     },
     [Premise · Events · Powers],
   )
 
   // Page 2 ─── PEOPLE · PLACES · OBJECTS
+  let board-hint = typed([TICK A CARD WHEN ITS PIN GOES ON THE BOARD], size: 5.6pt, tracking: 0.8pt)
   let panel-people = panelled(
-    { section-head("People"); nodes(people) },
+    { section-head("People", icon-name: "person"); board-hint; nodes(people, "person"); write-area("New faces in play", hint: [People who join the board during play.]) },
     [People · Faces in the Case],
   )
   let panel-places = panelled(
-    { section-head("Places"); nodes(places) },
+    { section-head("Places", icon-name: "place"); board-hint; nodes(places, "place"); write-area("New places in play", hint: [Places that join the board during play.]) },
     [Places · Tones and Atmosphere],
   )
   let panel-objects = panelled(
-    { section-head("Objects"); nodes(objects) },
+    { section-head("Objects", icon-name: "object"); board-hint; nodes(objects, "object"); write-area("New objects in play", hint: [Objects that join the board during play.]) },
     [Objects · Relics and Evidence],
   )
 
   trifold(
-    outside: (panel-back-cover, panel-premise, panel-cover),
-    inside:  (panel-people, panel-places, panel-objects),
+    flap: panel-premise,
+    back: panel-back,
+    cover: panel-cover,
+    inside: (panel-people, panel-places, panel-objects),
   )
 
   body
