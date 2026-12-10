@@ -223,8 +223,8 @@
       [Damage can be physical or psychological. *Fear is mind damage.* Each
       time you take damage, add a *quirk* — a limp, a weak grip, dizziness, a
       fixation, a compulsion — or a *perk*: damage that also opens something
-      strange, like a whisper that is sometimes true or movement at the edge
-      of your vision that is sometimes really there.]
+      strange, like a whisper that is sometimes true, or a shadow at the edge
+      of your vision that is really there.]
       v(0.2em)
       [Damage is not a number to track, and there is no limit to how much you
       can carry. Some of it passes within the scene — a daze, a fright. The

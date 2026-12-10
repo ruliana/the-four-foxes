@@ -67,7 +67,7 @@
 
       #v(0.45em)
 
-      Only the truth at its centre was planned. That is the trick.
+      It was not — only the truth was. That is the trick.
 
       #v(0.45em)
 
@@ -115,7 +115,7 @@
     [Connections between nodes are freeform labeled relationships. Write how two nodes relate: _hired_, _fears_, _owns_, _witnessed_, _is looking for_, _is hiding from_. No taxonomy — just the truth of the relationship.]
 
     section-head("Particulars and the Core")
-    [A Particular always delivers what it says. When Sam reads a room or Lester gets someone talking, connect nodes — the result is never in doubt. But each person, place, or object holds only its own piece. No single node contains the truth: the players still have to name it.]
+    [A Particular always delivers what it says. When a fox reads a room or talks a witness round, connect nodes — the result is never in doubt. But each person, place, or object holds only its own piece. No single node contains the truth: the players still have to name it.]
   },
   [Case Structure · Particulars · The Four Foxes],
 )

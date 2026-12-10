@@ -80,7 +80,7 @@
         _made in the open, at the table,_\
         _with everyone watching._],
     [_You do not plan what happens._\
-        _You plan what is true,_\
+        _You plan the truth,_\
         _and what is at stake._\
         _The players drive._\
         _Your job is to follow_\
@@ -102,7 +102,7 @@
     rule-item[*Every cost opens a new complication.* Pressure builds until the core tension resolves. The story snowballs.]
     rule-item[*The story is the clock.* How long things take and how long damage lasts come from the fiction, not a scale.]
     rule-item[*The occult finds the brothers.* You do not introduce it — it arrives. NPCs are surprised. The brothers are not.]
-    rule-item[*The rest is guidance.* Particulars and telegraphing hold; everything else bends to your players and your table.]
+    rule-item[*Everything else is a guideline.* Particulars and telegraphing hold. Beyond them, fun is the only rule.]
   },
   [Game Master Reference · The Four Foxes],
 )
@@ -138,7 +138,7 @@
 #let panel-moves = panelled(
   {
     section-head("Yes to the Goal")
-    [Say yes to what the player wants, never to what a Particular forbids. A *"cannot"* is absolute: Lester will not win the fight. But there is always another way toward the goal — another route, another brother, a worse outcome. State what it will cost before the player commits — then let them decide.]
+    [Say yes to what the player wants, never to what a Particular forbids. A *"cannot"* is absolute: a fox who cannot win a fight never wins one. But there is always another way toward the goal — another route, another brother, a worse outcome. State what it will cost before the player commits — then let them decide.]
     v(0.32em)
     [Informed failure is good play. When everyone at the table knows the attempt is going to go badly, that shared anticipation is part of the fun. The player chose it knowing the cost.]
 
