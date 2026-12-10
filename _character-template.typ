@@ -1,27 +1,10 @@
 // Trifold A4-landscape character leaflet template for The Four Foxes RPG.
 //
-// Shared fonts, geometry and helpers live in _style.typ.
+// Shared fonts and helpers live in _style.typ; print formats, fold
+// instructions and panel geometry in _print.typ.
 //
-// Print formats, print/fold instructions and which panel is which:
-// see _print.typ.
-//
-// Page 1 — outside faces (left → right when sheet is flat):
-//
-//   ┌───────────────┬──────────────────────────┬───────────────┐
-//   │  FLAP         │  BACK COVER              │  COVER        │
-//   │  RULES:       │  agency blurb            │  name + image │
-//   │  Player +     │                          │  + motto +    │
-//   │  Diceless     │                          │  description  │
-//   └───────────────┴──────────────────────────┴───────────────┘
-//    ← inner flap   ← back of the folded leaflet   ← front face
-//
-// Page 2 — inside faces (left → right when sheet is flat):
-//
-//   ┌───────────────────┬──────────────────────┬──────────────────────┐
-//   │  HOW TO PLAY      │  PERSONAL            │  RULES: System       │
-//   │  + quick ref      │  PARTICULARS         │  damage + quirks     │
-//   └───────────────────┴──────────────────────┴──────────────────────┘
-//    ← inside left        ← inside centre         ← inside right
+// Page 1 — outside:  FLAP: player rules  | BACK: agency mark + verses | COVER: name, photo, motto
+// Page 2 — inside:   HOW TO PLAY + quick ref | PERSONAL PARTICULARS + quirks & perks | RULES: particulars + damage
 
 #import "_style.typ": *
 
@@ -58,65 +41,51 @@
     motto-col: motto-col,
   )
   show: page-setup.with(palette)
-  let (hrule, section-head, note-item, rule-item, panelled, cover-kicker, cover-title, back-cover-verses) = kit(palette)
-
-  // ── Leaflet-specific helpers ─────────────────────────────────────────────
-
-  let particular-item(content) = note-item(content)
-  let play-item(content) = note-item(content)
-
-  let motto-block(motto-text) = align(center)[
-    #hrule(length: 100%, weight: 0.55pt)
-    #v(0.42em)
-    #text(font: display-font, size: 10.7pt, style: "italic", fill: motto-col)[“#motto-text”]
-    #v(0.28em)
-    #text(size: 6.15pt, fill: dim, tracking: 2.05pt)[— #upper(name)]
-    #v(0.42em)
-    #hrule(length: 100%, weight: 0.55pt)
-  ]
+  let (
+    hrule, deco-rule, section-head, note-item, rule-item, numbered-item, callout,
+    icon-row, typed, write-area, panelled, cover-kicker, cover-title, back-cover-verses, cover-frame,
+  ) = kit(palette)
 
   // ── Panel definitions ─────────────────────────────────────────────────────
 
   // Page 1 · right column ─── COVER
-  let panel-cover = panelled(
+  let photo-h = 59mm
+  let panel-cover = cover-frame(panelled(
     {
       align(center)[
         #cover-kicker()
-        #cover-title(name, size: 21.4pt, tracking: 0.85pt)
-        #v(0.18em)
-        #text(size: 8.9pt, fill: dim, style: "italic")[“#nickname”]
-        #v(0.62em)
-        #hrule(length: 72%, weight: 0.5pt)
+        #cover-title(name, max-size: 24pt, tracking: 1pt)
+        #v(0.15em)
+        #text(size: 9.4pt, fill: dim, style: "italic")[“#nickname”]
+        #v(0.5em)
       ]
-      v(0.55em)
-      if portrait != none {
-        block(
-          width: 100%,
-          height: 68mm,
-          clip: true,
-          stroke: 0.75pt + accent,
-          fill: white,
-          inset: 0pt,
-        )[
-          #align(center + horizon)[
-            #image(portrait, height: 100%)
-          ]
-        ]
-      } else {
-        rect(
-          width: 100%,
-          height: 68mm,
-          stroke: 0.75pt + accent,
-          fill: white,
-        )[
-          #align(center + horizon)[
-            #text(size: 6.9pt, fill: dim, tracking: 2.2pt)[PRESS PLATE]
-          ]
-        ]
-      }
-      v(0.7em)
-      motto-block(motto)
-      v(0.65em)
+      // Photo: double frame with a typed caption strip.
+      block(width: 100%, stroke: 1.2pt + accent, inset: (x: 1.3mm, top: 1.3mm, bottom: 2.2mm), {
+        block(width: 100%, height: photo-h, clip: true, stroke: 0.4pt + accent, fill: manila, {
+          if portrait != none {
+            align(center + horizon, image(portrait, height: 100%))
+          } else {
+            align(center + horizon, typed([PRESS PLATE], size: 7pt))
+          }
+        })
+        v(4.4mm, weak: true)
+        pad(x: 1mm, grid(
+          columns: (1fr, auto),
+          typed([FILE PHOTO · #upper(name)], size: 5.8pt, fill: dark-accent),
+          typed([1926], size: 5.8pt, fill: dark-accent),
+        ))
+      })
+      v(1.3em)
+      // Motto as a pull quote.
+      align(center, block(width: 92%, {
+        place(top + left, dx: -1.2em, dy: -0.55em, text(font: deco-font, size: 26pt, fill: accent.lighten(55%))[“])
+        text(font: display-font, size: 11pt, style: "italic", fill: motto-col)[#motto]
+        v(0.2em)
+        typed([— #upper(name)], size: 6.2pt)
+      }))
+      v(0.5em)
+      deco-rule(length: 60%)
+      v(0.5em)
       [
         #set text(size: 8.25pt)
         #set par(leading: 0.5em, justify: true)
@@ -124,10 +93,10 @@
       ]
     },
     [The Four Foxes Detective Agency],
-  )
+  ))
 
-  // Page 1 · centre column ─── BACK COVER
-  let panel-back-cover = panelled(
+  // Page 1 · centre column ─── BACK
+  let panel-back = panelled(
     back-cover-verses("The Four Foxes", (
       [_...is a private detective agency_\
         _that ran from 1923 through 1951._],
@@ -139,42 +108,42 @@
     [Diceless Roleplaying · 1926],
   )
 
-  // Page 1 · left column ─── FLAP: RULES: Player/Character + Playing Diceless
+  // Page 1 · left column ─── FLAP: Player/Character + Playing Diceless
   let panel-rules-playing = panelled(
     {
+      set text(size: 8.75pt)
       section-head("Player and Character")
       [When the rules say *you*, they mean *the player* deciding for the
-      character. The player and the character are not the same person: the
-      player chooses and asks questions, while the character may know, notice,
-      or understand things the player doesn't.]
-      v(0.32em)
-      [When that matters, ask the GM directly: "what would my character know
-      here?", "what do they notice?", or "does my character think this is a bad
-      idea?" The GM answers honestly from the character's skills, instincts,
-      and experience.]
+      character. The player chooses and asks questions; the character may know,
+      notice, or understand things the player doesn't.]
+      v(0.25em)
+      [When that matters, ask the GM: "what would my character know here?",
+      "what do they notice?", "does my character think this is a bad idea?"
+      The GM answers honestly from the character's skills, instincts, and
+      experience.]
 
       section-head("Playing Diceless")
       [There are no dice or hidden target numbers. Say what your character does
-      and ask what they think, notice, or expect. If they're a trained
-      brawler, ask "do I think we can handle him?" If they're an investigator,
-      ask "what stands out to me?" Then choose what to risk.]
-      v(0.32em)
+      and ask what they think, notice, or expect. A trained brawler asks "do I
+      think we can handle him?" An investigator asks "what stands out to me?"
+      Then choose what to risk.]
+      v(0.25em)
       [The tension is not whether the attempt counts — it is what it costs, how
       long it takes, and what damage it invites if you keep pushing.]
 
       section-head("The Four Costs")
-      rule-item[*Time* — the clock runs. Others act first; a lead goes cold.]
-      rule-item[*Exposure* — you are seen, remembered, or talked about.]
-      rule-item[*Position* — you lose ground: cornered, separated, disarmed.]
-      rule-item[*Damage* — a quirk or perk that changes how you play.]
+      icon-row("time", "Time", [The clock runs. Others act first; a lead goes cold.])
+      icon-row("exposure", "Exposure", [You are seen, remembered, or talked about.])
+      icon-row("position", "Position", [You lose ground: cornered, separated, disarmed.])
+      icon-row("damage", "Damage", [A quirk or perk that changes how you play.])
 
       section-head("The Story Is the Clock")
       [No rounds, durations, or healing rates: time is read from the story.
-      "Given enough time" means what the situation allows. A broken arm lasts
-      through scenes close together and is gone if the next scene is a year
-      later. The GM says how long a thing takes as part of its cost.]
+      A broken arm lasts through scenes close together and is gone if the next
+      scene is a year later. The GM says how long a thing takes as part of its
+      cost.]
     },
-    [The Four Foxes Detective Agency · Diceless RPG],
+    [Player Rules · Diceless Play · Costs],
   )
 
   // Page 2 · left column ─── HOW TO PLAY + QUICK REFERENCE
@@ -182,68 +151,75 @@
     {
       section-head("How to Play This Fox")
       [Useful angles to lean on — *not* marching orders. Follow them when they help; ignore them when the moment asks for something stranger.]
-      v(0.28em)
-      for item in play-notes { play-item(item) }
+      v(0.3em)
+      for item in play-notes { note-item(item) }
 
-      section-head("Quick Reference")
-      rule-item[Ask what your character would know, notice, or expect before you commit.]
-      rule-item[If a listed Personal Particular applies, it holds. A *cannot* is never forced: find another route, another outcome, or a brother who can.]
-      rule-item[The real risk is usually *time, exposure, position,* or *damage*. Ask which one you're about to pay.]
-      rule-item[Danger is signaled before it turns disastrous. Pay attention, then decide whether to keep pushing.]
-      rule-item[Damage becomes quirks or perks. It fades with story time and care; if ignored, it deepens and starts shaping your choices.]
+      v(0.4em)
+      callout(label: "Quick Reference", {
+        set text(size: 8.5pt)
+        rule-item[Ask what your character would know, notice, or expect before you commit.]
+        rule-item[If a listed Personal Particular applies, it holds. A *cannot* is never forced: find another route, another outcome, or a brother who can.]
+        rule-item[The real risk is usually *time, exposure, position,* or *damage*. Ask which one you're about to pay.]
+        rule-item[Danger is signaled before it turns disastrous. Pay attention, then decide whether to keep pushing.]
+        rule-item[Damage becomes quirks or perks. It fades with story time and care; if ignored, it deepens and starts shaping your choices.]
+      })
+      write-area("Case notes", hint: [Names, leads, and what you owe whom.])
     },
-    [Play Advice + Quick System Reference],
+    [Play Advice · Quick Reference],
   )
 
-  // Page 2 · centre column ─── PERSONAL PARTICULARS
+  // Page 2 · centre column ─── PERSONAL PARTICULARS + QUIRKS & PERKS
   let panel-particulars = panelled(
     {
       section-head("Personal Particulars")
-      for item in particulars-items { particular-item(item) }
+      for (i, item) in particulars-items.enumerate() { numbered-item(i + 1, item) }
+      write-area("Quirks & Perks · in pencil", hint: [Write each damage you take. Rub it out when it fades.])
     },
-    [See Rules Panels for the Full System],
+    [Your Particulars · Your Damage],
   )
 
   // Page 2 · right column ─── RULES: Personal Particulars + Damage
   let panel-rules-system = panelled(
     {
+      set text(size: 8.75pt)
       section-head("Personal Particulars")
       [You have no attributes or dice. Everything beyond an average human is on
       your list: exceptional capabilities, hard limits, and the conditions that
-      change what your fox can do. *Personal Particulars are absolute.* If one
-      applies, it holds. If one says you cannot, nobody can force it — not you,
-      not the GM, not at any price. No danger kills suddenly — the GM always
-      signals how things are going. *Pay close attention.*]
+      change what your fox can do.]
+      callout(label: "Absolute", {
+        set text(size: 8.6pt)
+        [If a Particular applies, it holds. If one says you *cannot*, nobody can
+        force it — not you, not the GM, not at any price.]
+      })
+      [No danger kills suddenly — the GM always signals how things are going.
+      *Pay close attention.*]
 
       section-head("Damage")
       [Damage can be physical or psychological. *Fear is mind damage.* Each
       time you take damage, add a *quirk* — a limp, a weak grip, dizziness, a
       fixation, a compulsion — or a *perk*: damage that also opens something
-      strange, like a whisper that is sometimes true, or a shadow at the edge
-      of your vision that is really there.]
+      strange, like a whisper that is sometimes true.]
       v(0.2em)
-      [Damage is not a number to track, and there is no limit to how much you
-      can carry. Some of it passes within the scene — a daze, a fright. The
-      rest fades with story time and care: rest, a doctor, a quiet week. If
-      you ignore it and keep pushing, it snowballs. The limp gets worse, the
-      whisper gets louder, the compulsion gets harder to resist.]
+      [Damage is not a number, and there is no limit to how much you can
+      carry. Some passes within the scene — a daze, a fright. The rest fades
+      with story time and care. Ignore it and keep pushing, and it snowballs:
+      the limp gets worse, the whisper louder.]
       v(0.2em)
       [Nothing takes your fox out of the case without warning. That only
       happens if you keep pushing after the GM has said it is the price.]
-      v(0.22em)
+      v(0.2em)
       rule-item[Let damage reshape how you act and what you dare.]
-      rule-item[Ask the GM to sharpen or escalate ignored damage when the scene demands it.]
       rule-item[Choose damage that fits the fiction; repeated pressure can deepen the same wound instead of adding a neat new one.]
     },
-    [Player Guidance on Back],
+    [Player Rules · Particulars · Damage],
   )
 
   // ── Render ────────────────────────────────────────────────────────────────
 
   trifold(
-    flap:   panel-rules-playing,
-    back:   panel-back-cover,
-    cover:  panel-cover,
+    flap: panel-rules-playing,
+    back: panel-back,
+    cover: panel-cover,
     inside: (panel-play-guide, panel-particulars, panel-rules-system),
   )
 

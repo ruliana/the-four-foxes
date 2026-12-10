@@ -38,6 +38,7 @@ Around those, the repository also keeps:
 ├── game-master/   # GM-facing procedure, play guidance, and reference leaflets
 ├── cases/         # case-specific mysteries and scenario material
 ├── assets/        # portraits, preview images, and other artwork
+├── fonts/         # vendored display fonts (Limelight, Special Elite) + licenses
 ├── _print.typ               # print formats, page geometry, trifold(), print instructions
 ├── _style.typ               # shared fonts, palette, helpers
 ├── _character-template.typ  # layout for character leaflets
@@ -123,6 +124,7 @@ In other words: this is a game of strong fictional positioning, specific capabil
 
 - `typst` installed and available in `PATH`
 - the **Linux Libertine** font family installed — either family name works (`Linux Libertine` or `Linux Libertine O`; Debian/Ubuntu: `apt install fonts-linuxlibertine`). Typst prints an "unknown font family" warning for whichever of the two names is missing; that warning is harmless.
+- the display fonts **Limelight** and **Special Elite** are vendored in `fonts/` (OFL / Apache 2.0); pass `--font-path fonts` to every `typst compile` (the scripts do)
 - optional: `pdftoppm` (Poppler) to preview a PDF without its source
 
 Check that the font is available:
@@ -134,11 +136,11 @@ typst fonts | grep -i "Linux Libertine"
 ### Compile one leaflet
 
 ```bash
-typst compile --root . ./characters/<leaflet>.typ ./characters/<leaflet>.pdf
+typst compile --root . --font-path fonts ./characters/<leaflet>.typ ./characters/<leaflet>.pdf
 
 # another print format: a4-double-sided (default), letter-double-sided,
 # a4-single-sided, letter-single-sided
-typst compile --root . --input format=letter-single-sided ./characters/<leaflet>.typ
+typst compile --root . --font-path fonts --input format=letter-single-sided ./characters/<leaflet>.typ
 ```
 
 Use the same pattern for files in `game-master/` or `cases/`.

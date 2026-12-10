@@ -7,7 +7,7 @@ Use this reference when editing Typst files, changing the shared template, compi
 ### Compile one leaflet
 
 ```bash
-typst compile --root . ./characters/larry-fox.typ ./characters/larry-fox.pdf
+typst compile --root . --font-path fonts ./characters/larry-fox.typ ./characters/larry-fox.pdf
 ```
 
 Replace `larry` as needed, or compile files in `./game-master/` or `./cases/` the same way.
