@@ -1,6 +1,6 @@
 // GM Leaflet — The Four Foxes, 1926
 //
-// Print/fold instructions and panel geometry live in ../_style.typ (`trifold`).
+// Print formats, fold instructions and panel geometry live in ../_print.typ.
 //
 // Page 1 — outside:  FLAP: the principles | BACK: agency mark + verses | COVER: title + philosophy
 // Page 2 — inside:   TELEGRAPHING & PERCEPTION | THE GM'S MOVES | GM TOOLS

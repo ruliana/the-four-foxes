@@ -3,9 +3,9 @@
 // A case file only supplies data (palette, cover text, seeds, nodes); this
 // template owns the layout.
 //
-// Print/fold instructions and panel geometry live in _style.typ (`trifold`).
+// Print formats, fold instructions and panel geometry live in _print.typ.
 //
-// Page 1 — outside:  FLAP: premise · events · powers | BACK: other seeds | COVER: title, hook, tone
+// Page 1 — outside:  FLAP: other seeds | BACK: premise · events · powers | COVER: title, hook, tone
 // Page 2 — inside:   PEOPLE | PLACES | OBJECTS
 
 // DATA SHAPES
@@ -107,8 +107,8 @@
     [Case Leaflet · The Four Foxes],
   ))
 
-  // Page 1 · centre column ─── BACK
-  let panel-back = panelled(
+  // Page 1 · left column ─── FLAP: OTHER SEEDS
+  let panel-seeds = panelled(
     {
       section-head("Other Seeds", icon-name: "pin")
       seeds-intro
@@ -130,7 +130,7 @@
     [Other Seeds · Same Material · Different Cases],
   )
 
-  // Page 1 · left column ─── FLAP: CASE FRAME
+  // Page 1 · centre column ─── BACK: CASE PREMISE
   let panel-premise = panelled(
     {
       set text(size: 8.6pt)
@@ -162,9 +162,9 @@
   )
 
   trifold(
-    flap: panel-premise,
-    back: panel-back,
-    cover: panel-cover,
+    flap:   panel-seeds,
+    back:   panel-premise,
+    cover:  panel-cover,
     inside: (panel-people, panel-places, panel-objects),
   )
 

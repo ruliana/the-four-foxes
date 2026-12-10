@@ -1,7 +1,7 @@
 // Trifold A4-landscape character leaflet template for The Four Foxes RPG.
 //
-// Shared fonts, geometry, helpers and the print/fold instructions live in
-// _style.typ (see `trifold`).
+// Shared fonts and helpers live in _style.typ; print formats, fold
+// instructions and panel geometry in _print.typ.
 //
 // Page 1 — outside:  FLAP: player rules  | BACK: agency mark + verses | COVER: name, photo, motto
 // Page 2 — inside:   HOW TO PLAY + quick ref | PERSONAL PARTICULARS + quirks & perks | RULES: particulars + damage

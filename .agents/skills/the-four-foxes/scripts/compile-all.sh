@@ -1,14 +1,26 @@
 #!/bin/bash
-# Compile every leaflet in characters/, game-master/ and cases/ to a PDF next to its source.
+# Compile every leaflet in characters/, game-master/ and cases/ to PDFs next
+# to its source, one per print format (see _print.typ):
+#   <leaflet>-<format>.pdf
+# Pass formats as arguments to build only those, e.g.
+#   compile-all.sh a4-double-sided
 # Files whose name starts with "_" are treated as partials and skipped.
 set -euo pipefail
 
 cd "$(dirname "$0")/../../../.."
 
+if [ "$#" -gt 0 ]; then
+  formats=("$@")
+else
+  formats=(a4-double-sided letter-double-sided a4-single-sided letter-single-sided)
+fi
+
 find characters game-master cases -name '*.typ' ! -name '_*' | sort | while IFS= read -r src; do
-  out="${src%.typ}.pdf"
-  echo "Compiling $src -> $out"
-  typst compile --root . --font-path fonts "$src" "$out"
+  for format in "${formats[@]}"; do
+    out="${src%.typ}-$format.pdf"
+    echo "Compiling $src -> $out"
+    typst compile --root . --font-path fonts --input format="$format" "$src" "$out"
+  done
 done
 
 echo "Done."

@@ -19,7 +19,7 @@
   summary:     [Ships return peeled open from below, and the survivors speak of a steel creature moving under the fog. Somewhere offshore, a gentleman commander wages private war from an impossible engine of brass, iron, and grievance.],
   use-when:    [Use it when you want sea wonder, salvage greed, and the claustrophobic dread of going too far beneath the surface.],
 
-  // ── Back cover ───────────────────────────────────────────────────────────
+  // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [This adaptation can begin as adventure, conspiracy, or maritime myth. Change the starting trio and the same sea becomes a very different case.],
   seeds: (
     ("Salvage Seed", [The Salvage Diver + The Wreck Field + The Mother-of-Pearl Chart. Closest to the novel: a hidden vessel, scientific wonder, and treasure drifting up from ruined ships.]),

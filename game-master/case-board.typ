@@ -1,7 +1,7 @@
 // Case Board Leaflet — The Four Foxes, 1926
 // The Case Board: how a case grows and gets solved
 //
-// Print/fold instructions and panel geometry live in ../_style.typ (`trifold`).
+// Print formats, fold instructions and panel geometry live in ../_print.typ.
 //
 // Page 1 — outside:  FLAP: running a case | BACK: agency mark + verses | COVER: title + the board
 // Page 2 — inside:   PINS + seed shapes | HOW THE BOARD GROWS + limits + example | THE GM'S NOTEBOOK + twists

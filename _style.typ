@@ -33,16 +33,10 @@
 #let typed-font   = ("Special Elite",) + body-font
 
 // ── Geometry ──────────────────────────────────────────────────────────────────
-// A4 landscape, 10 mm top/bottom margins → 190 mm usable panel height.
-// The panel that folds in first is `fold-in-trim` narrower, so the folded
-// leaflet closes flat instead of buckling.
+// Paper, panel geometry (panel-h, panel-w, col-gap) and trifold() live in
+// _print.typ, one place for every print format.
 
-#let page-margin  = (x: 8mm, y: 10mm)
-#let panel-h      = 190mm
-#let col-gap      = 6mm
-#let fold-in-trim = 3mm
-#let panel-w      = (297mm - 2 * page-margin.x - 2 * col-gap + fold-in-trim) / 3
-#let fold-in-w    = panel-w - fold-in-trim
+#import "_print.typ": *
 
 // ── Palette ───────────────────────────────────────────────────────────────────
 
@@ -71,7 +65,7 @@
 // ── Document defaults ─────────────────────────────────────────────────────────
 
 #let page-setup(palette, body) = {
-  set page(paper: "a4", flipped: true, margin: page-margin, fill: palette.bg)
+  set page(..page-args, fill: palette.bg)
   set text(font: body-font, fill: palette.text-col, size: 9.15pt, lang: "en")
   set par(leading: 0.58em, justify: true)
   set strong(delta: 300)
@@ -398,48 +392,4 @@
     back-cover-verses: back-cover-verses,
     cover-frame: cover-frame,
   )
-}
-
-// ── Trifold render ────────────────────────────────────────────────────────────
-//
-// PRINT AND FOLD (the one copy of these instructions; site/index.html has the
-// reader-facing version)
-// 1. Print page 1 on one side of an A4 sheet, landscape.
-// 2. Print page 2 on the back, flipping on the SHORT edge (duplex "short-edge
-//    binding"). Long-edge flipping prints page 2 upside down.
-// 3. With page 2 facing up, fold the right third in first, then fold the left
-//    third over it. The cover ends up in front.
-//
-// Where each panel ends up once folded:
-//
-//   Page 1 (outside), left → right
-//   ┌─────────────┬────────────────┬────────────────┐
-//   │ FLAP        │ BACK           │ COVER          │
-//   │ seen when   │ back of the    │ front of the   │
-//   │ the cover   │ folded leaflet │ folded leaflet │
-//   │ opens       │                │                │
-//   │ (narrower)  │                │                │
-//   └─────────────┴────────────────┴────────────────┘
-//
-//   Page 2 (inside), left → right
-//   ┌────────────────┬────────────────┬─────────────┐
-//   │ INSIDE LEFT    │ INSIDE CENTRE  │ INSIDE      │
-//   │                │                │ RIGHT       │
-//   │                │                │ folds in    │
-//   │                │                │ (narrower)  │
-//   └────────────────┴────────────────┴─────────────┘
-//
-// The narrower panel is the same strip of paper on both sides.
-
-#let trifold(flap: [], back: [], cover: [], inside: ()) = {
-  let row(cols, panels) = grid(
-    columns: cols,
-    gutter: col-gap,
-    rows: (panel-h,),
-    align: top,
-    ..panels,
-  )
-  row((fold-in-w, panel-w, panel-w), (flap, back, cover))
-  pagebreak()
-  row((panel-w, panel-w, fold-in-w), inside)
 }
