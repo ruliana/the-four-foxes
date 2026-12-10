@@ -1,5 +1,5 @@
-// Plot Leaflet — The Four Foxes, 1926
-// Building the Narrative
+// Case Board Leaflet — The Four Foxes, 1926
+// The Case Board: how a case grows and gets solved
 //
 // PRINT INSTRUCTIONS
 // ──────────────────
@@ -10,17 +10,17 @@
 // Page 1 — outside faces (left → right when sheet is flat):
 //
 //   ┌───────────────┬──────────────────────────┬───────────────┐
-//   │  BACK COVER   │  THE PROCESS             │  COVER        │
-//   │  player       │  seed · core · play ·    │  title +      │
-//   │  attention    │  resolve · carry fwd      │  the trick    │
+//   │  BACK COVER   │  RUNNING A CASE          │  COVER        │
+//   │  nobody wrote │  seed · dig · push back  │  title +      │
+//   │  the ending   │  solve · carry · strings │  the board    │
 //   └───────────────┴──────────────────────────┴───────────────┘
 //
 // Page 2 — inside faces (left → right when sheet is flat):
 //
 //   ┌───────────────────┬──────────────────────┬──────────────────────┐
-//   │  NODE TYPES       │  THE LIVE GRAPH      │  USING THE GRAPH     │
-//   │  + seed shapes    │  two moves ·         │  convergence ·       │
-//   │                   │  constraints         │  powers · carry fwd  │
+//   │  PINS             │  HOW THE BOARD GROWS │  READING THE BOARD   │
+//   │  + seed shapes    │  three ways · limits │  crossroads · powers │
+//   │                   │  + example           │  · between cases     │
 //   └───────────────────┴──────────────────────┴──────────────────────┘
 
 #import "../_style.typ": *
@@ -38,7 +38,7 @@
 
 #show: page-setup.with(palette)
 #let (hrule, section-head, note-item, rule-item, step-item, panelled, cover-kicker, cover-title, back-cover-verses) = kit(palette)
-// The plot leaflet uses the tighter case-style bullet gap.
+// This leaflet uses the tighter case-style bullet gap.
 #let note-item = note-item.with(gap: 0.22em)
 
 // ── Panel definitions ─────────────────────────────────────────────────────────
@@ -48,11 +48,11 @@
   {
     align(center)[
       #cover-kicker()
-      #cover-title(("Building the", "Narrative"), size: 17pt, gap: 0.1em)
+      #cover-title(("The Case", "Board"), size: 17pt, gap: 0.1em)
       #v(0.4em)
       #hrule(length: 72%, weight: 0.5pt)
       #v(0.55em)
-      #text(size: 8.15pt, fill: dim, style: "italic")["The mystery writes itself."]
+      #text(size: 8.15pt, fill: dim, style: "italic")["Pins, string, and nothing up our sleeves."]
       #v(0.55em)
       #hrule(length: 40%, weight: 0.4pt)
     ]
@@ -60,19 +60,20 @@
     [
       #set text(size: 8.25pt)
       #set par(leading: 0.5em, justify: true)
-      The plot graph is a pure GM tool. Players never see it. Yet when two
-      connections lead to the same node — the same person appearing in
-      separate threads, the same place named by unconnected witnesses — the
-      investigation feels meticulously planned.
+      Every case is pinned to a board on the table, in plain sight: people,
+      places, objects, and events, joined by string. It starts with three
+      pins. It grows every time the foxes dig.
 
       #v(0.45em)
 
-      It was not — only the truth was. That is the trick.
+      Nobody knows the answer when play begins — not the players, not the
+      GM. The truth emerges from the strings. When only one story fits the
+      board, the foxes have found it.
 
       #v(0.45em)
 
-      The graph does not describe the story. It grows from the story the
-      players choose to chase.
+      Draw it on paper, pin it to cork, or chalk it on a slate. Just keep it
+      where everyone can see.
     ]
   },
   [The Four Foxes Detective Agency · 1926],
@@ -81,49 +82,46 @@
 // Page 1 · left column ─── BACK COVER
 #let panel-back-cover = panelled(
   back-cover-verses("The Four Foxes", (
-    [_Player attention makes things real._],
-    [_If they decide an NPC is suspicious,_\
-        _add that person to the graph._\
-        _If they pursue a lead you improvised,_\
-        _give it a real connection._],
-    [_Their choices determine what matters._\
-        _The graph follows where they look._],
+    [_Nobody wrote the ending._],
+    [_Every string is a fact._\
+        _Every fact rules something out._\
+        _Follow the threads_\
+        _until only one story fits._],
+    [_The board remembers what you found._\
+        _The case does not wait for you._],
   )),
   [Diceless Roleplaying · 1926],
 )
 
-// Page 1 · centre column ─── THE PROCESS
+// Page 1 · centre column ─── RUNNING A CASE
 #let panel-process = panelled(
   {
-    section-head("Building a Case")
+    section-head("Running a Case")
 
-    step-item("1. Seed.")[Draw three nodes. Connect two of them; leave the third open — the first loose end. This is where the investigation begins — the visible surface of something hidden.]
-
-    v(0.1em)
-    step-item("2. Core.")[Before play, define the hidden truth at the centre: what really happened, who is truly behind it. Keep this to yourself. Every clue you add during play should be consistent with it. Plan the truth, never the path. Case leaflets leave the truth out on purpose: build it from your seed.]
+    step-item("1. Seed.")[Pin three — a seed from a case leaflet, or your own. String two of them; the third is the first loose end.]
 
     v(0.1em)
-    step-item("3. Play.")[Add a node whenever something enters the story. Connect nodes when players investigate or resolve a stake. The graph grows from their choices, always pointing — openly or not — toward the core.]
+    step-item("2. Dig.")[The foxes investigate in the story. Every lead they follow pins something new or strings two pins together.]
 
     v(0.1em)
-    step-item("4. Resolve.")[When players name the truth — when they reach the core — the case closes.]
+    step-item("3. Push back.")[When the foxes pay a cost or the scene stalls, the case moves without them: pin an event — a theft, a death, a warning — and string it to the board.]
 
     v(0.1em)
-    step-item("5. Carry forward.")[When the case closes, take any node that still has weight — a Power, a survivor, an unresolved secret. Connect it into the seed of the next case. The story accumulates.]
+    step-item("4. Solve.")[When the players think they know, they say it: who, what, and why, pointing at the board. If their story fits every string, it is the truth. If one string contradicts it, point at that string. That is the only answer they get.]
 
-    section-head("Connections")
-    [Connections between nodes are freeform labeled relationships. Write how two nodes relate: _hired_, _fears_, _owns_, _witnessed_, _is looking for_, _is hiding from_. No taxonomy — just the truth of the relationship.]
+    v(0.1em)
+    step-item("5. Close.")[The foxes act on the truth: confront, expose, prevent. Pins that still have weight — a Power, a survivor, a loose end — seed the next case.]
 
-    section-head("Particulars and the Core")
-    [A Particular always delivers what it says. When a fox reads a room or talks a witness round, connect nodes — the result is never in doubt. But each person, place, or object holds only its own piece. No single node contains the truth: the players still have to name it.]
+    section-head("Strings Are Facts")
+    [Label every string with how two pins relate: _hired_, _fears_, _owns_, _witnessed_, _is hiding from_. Once pinned, a string is true and stays true. Nobody removes one. Anything you invent later must fit every string already on the board.]
   },
-  [Case Structure · Particulars · The Four Foxes],
+  [Running a Case · Strings Are Facts],
 )
 
-// Page 2 · left column ─── NODE TYPES + SEED SHAPES
+// Page 2 · left column ─── PINS + SEED SHAPES
 #let panel-nodes = panelled(
   {
-    section-head("Node Types")
+    section-head("Pins")
     note-item[*People* — anyone who acts, knows, or wants something. Human or otherwise.]
     note-item[*Places* — anywhere that matters: a scene, a meeting point, a hiding spot.]
     note-item[*Objects* — anything physical that connects two or more threads.]
@@ -131,7 +129,7 @@
     note-item[*Powers* — large forces with long-term goals. A cult, a foreign interest, something ancient. May appear in any case. Always persist.]
 
     section-head("Seed Shapes")
-    [Any three nodes of any type can seed a case — Powers included. Named shapes to reach for fast:]
+    [Any three pins of any type can seed a case — Powers included. Named shapes to reach for fast:]
     v(0.3em)
 
     align(center)[#hrule(length: 80%, weight: 0.4pt)]
@@ -157,32 +155,29 @@
 
     align(center)[#hrule(length: 80%, weight: 0.4pt)]
     v(0.2em)
-    [*Continuity* — Node from a past case + two new nodes]
+    [*Continuity* — Pin from a past case + two new pins]
     [#set text(size: 8.1pt, style: "italic", fill: dim)
     "A thread from before returns in a new form."]
     v(0.2em)
     align(center)[#hrule(length: 80%, weight: 0.4pt)]
   },
-  [Node Types · Seed Shapes · The Four Foxes],
+  [Pins · Seed Shapes · The Four Foxes],
 )
 
-// Page 2 · centre column ─── THE LIVE GRAPH
-#let panel-lists = panelled(
+// Page 2 · centre column ─── HOW THE BOARD GROWS
+#let panel-grow = panelled(
   {
-    section-head("The Two Moves")
-    [Every change to the graph is one of two moves:]
-    v(0.3em)
-    note-item[*Add a node* — something enters the story. The GM introduces a clue; a player's attention lands on a person, place, or object. Write it as a new node. Leave it unconnected.]
-    v(0.1em)
-    note-item[*Connect nodes* — something becomes clear. Players investigate a lead, gather information, or resolve a stake. Draw a connection and label it: #emph[hired, owns, witnessed, fears, is hiding from].]
+    section-head("How the Board Grows")
+    note-item[*Investigation* — the foxes go somewhere, ask someone, examine something. Answer with a string to a pin already on the board when you can; pin something new when you can't. It costs what the story costs: time, exposure, position.]
+    note-item[*Particulars* — when a Particular finds something out, it always yields a string. Each pulls its own kind of thread: reading a place gives events, reading a person gives people and motives, sensing the occult gives Powers, knowing old things gives objects and places.]
+    note-item[*Pressure* — paid costs and stalled scenes pin events. The case does not wait.]
 
-    section-head("Live Constraints")
-    rule-item[*Unconnected nodes: 0–2.* Suspense lives in loose ends — but too many open threads lose the shape of the investigation.]
-    rule-item[*Connections per node: 1–2.* A third is possible. Four never happens.]
-    rule-item[*When nodes are full,* add a new unconnected node to reopen the graph.]
+    section-head("Board Limits")
+    rule-item[*Loose ends: 0–2.* Too many and the case loses its shape.]
+    rule-item[*Strings per pin: 1–2.* Three is a crossroads. Four never happens.]
+    rule-item[*When pins are full,* pin a new loose end.]
 
     section-head("Example")
-
     let _nw = 32mm
     let _nh = 9mm
     let _gh = 16mm
@@ -272,22 +267,20 @@
 
     v(0.2em)
     align(center)[
-      #text(size: 6.2pt, fill: dim, style: "italic")[dashed border = unconnected node]
+      #text(size: 6.2pt, fill: dim, style: "italic")[dashed = loose end]
     ]
   },
-  [The Live Graph · The Four Foxes],
+  [How the Board Grows · Limits · Example],
 )
 
-// Page 2 · right column ─── USING THE GRAPH
+// Page 2 · right column ─── READING THE BOARD
 #let panel-using = panelled(
   {
-    section-head("The Convergence Effect")
-    [When two separate threads both lead to the same node — the same suspect named by unconnected witnesses, the same place appearing in unrelated evidence — the investigation feels as if every clue was planted in advance.]
+    section-head("Reading the Board")
+    [Before every new string, look at the board and ask what it could mean. Early on, choose strings that keep many stories possible. Later, choose strings that rule stories out. The truth narrows on its own.]
     v(0.32em)
-    [It was not. The graph structure creates this effect from organic improvisation. Let it.]
-    v(0.32em)
-    rule-item[Convergence comes from connection, not planning. The effect appears because new nodes keep touching something already on the graph.]
-    rule-item[When in doubt, connect the new node to something already on the graph. Paths converge on their own.]
+    rule-item[*Prefer old pins.* When two threads land on the same pin, the case feels plotted. It was not — it was strung.]
+    rule-item[*A crossroads matters.* A pin with three strings is where the board points. Make it pay off.]
 
     section-head("Powers")
     [Powers — cults, foreign interests, ancient forces, conspiracies that span decades — persist across every case. A Power's plan does not end because one of its members was caught.]
@@ -295,16 +288,14 @@
     [A Power need not appear directly. Its footprint — a suspicious death, a missing object, a person acting under instructions — may be all the players ever see. Until it isn't.]
 
     section-head("Between Cases")
-    [When a case closes, some nodes keep weight: a Power still active, a witness who survived, a secret that went unresolved. Take those nodes into the seed of your next case. Connect them to the new starting nodes.]
-    v(0.32em)
-    [Their choices determine what persists. The graph follows where they look — and remembers what they left behind.]
+    [When a case closes, keep the pins that still have weight. Put them in the next seed. The board remembers what the foxes left behind.]
   },
-  [The Graph · Powers · Between Cases · The Four Foxes],
+  [Reading the Board · Powers · Between Cases],
 )
 
 // ── Render ────────────────────────────────────────────────────────────────────
 
 #trifold(
   outside: (panel-back-cover, panel-process, panel-cover),
-  inside:  (panel-nodes, panel-lists, panel-using),
+  inside:  (panel-nodes, panel-grow, panel-using),
 )

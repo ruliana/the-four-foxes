@@ -88,7 +88,7 @@ Character leaflets should present strong archetypes, concrete Personal Particula
 
 GM-facing advice should focus on **running diceless play**: telegraphing danger, framing scenes, stating stakes, and following consequences.
 
-Case material should focus on **what the current mystery contains**: people, places, objects, events, powers, and the relationships that emerge during play.
+Case material should focus on **what the current mystery contains**: people, places, objects, events, powers. The relationships between them emerge on the case board during play.
 
 ### Compact leaflets should teach action, not collect trivia
 
@@ -112,7 +112,7 @@ The leaflets are built around a few recurring ideas:
 - **The story is the clock**: how long things take and how long damage lasts come from the fiction and its pace, not a scale.
 - The real pressure is usually **time, exposure, position, or damage**.
 - Damage becomes quirks (hindrances) or perks (damage that also opens something strange), and fades with story time and care.
-- The GM plans the hidden truth of a case, never the path to it.
+- Nobody plans the truth of a case: it emerges from the **case board**, a visible web of pins and strings that grows as the foxes investigate.
 
 In other words: this is a game of strong fictional positioning, specific capabilities, and costs that matter because everyone can see them coming.
 

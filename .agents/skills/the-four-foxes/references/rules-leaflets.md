@@ -1,18 +1,18 @@
 # Rules Leaflets
 
-Use this reference when the task is about `game-master/gm-leaflet.typ`, `game-master/plot-leaflet.typ`, or another compact GM/reference trifold.
+Use this reference when the task is about `game-master/gm-leaflet.typ`, `game-master/case-board.typ`, or another compact GM/reference trifold.
 
 ## Keep leaflet ownership clear
 
 The current split is:
 
 - **GM leaflet** — self-contained guidance on **diceless play**, **telegraphing**, **stakes**, **scene framing**, and **meaningful improvisation**. It should teach how to run play at the table and let the players drive.
-- **Plot leaflet** — self-contained guidance on **nodes**, **connections**, **graph growth**, **convergence**, and **continuity between cases**.
+- **Case Board leaflet** — self-contained guidance on **pins**, **strings**, **how the board grows**, **solving**, and **continuity between cases**.
 
 Do not blur these by default.
 In particular:
-- the **GM leaflet should not explain the graph/node procedure**
-- NPC/case/plot-construction procedures belong in the **plot leaflet** unless the user asks for a different split
+- the **GM leaflet should not explain the case board procedure**
+- NPC/case/plot-construction procedures belong in the **case board leaflet** unless the user asks for a different split
 - case-specific People / Places / Objects / Events lists belong in a **case leaflet**, not a general rules leaflet
 
 ## Prefer procedure over encyclopedic lists
@@ -28,24 +28,18 @@ Prefer:
 
 Avoid filling a general-purpose rules trifold with long node catalogs unless the user specifically wants that.
 
-## Current plot-graph procedure
+## Current case board procedure
 
-For the current game text, treat the graph as a live GM tool with these rules:
+Terms: the graph is the **Case Board**; nodes are **pins**; connections are **strings**. Never refer to any other game as its inspiration.
 
-- the seed is three nodes with **two of them connected** and one left open
-- the GM defines the hidden truth (core) before play; case leaflets deliberately omit it
-- any three nodes of any type can seed a case, Powers included
-- a Particular that answers a question always produces a connection, but no single node contains the core
-- when something becomes part of the story, **add a new unconnected node**
-- this includes a GM-introduced clue or something the players decide matters
-- when players **look for a clue, get information, or resolve a relevant stake**, **connect existing nodes**
-- keep **unconnected nodes** between **0 and 2**
-- keep **connections per node** usually at **1 to 2**
-- **3 connections** is rare
-- **4 connections never happens**
-- if you are running out of sensible connections, **add more nodes** instead of overcrowding old ones
-
-Convergence comes from **connecting new material to the existing graph**, not from over-planning hidden structure.
+- the board is **visible to the players** throughout play
+- **nobody plans the truth**, not even the GM; it emerges from the strings
+- seed: three pins, **two strung**, one loose end; any pin type can seed, Powers included
+- the board grows three ways: **investigation** in the story, **Particulars** (always yield a string), and **pressure** (paid costs and stalled scenes pin events)
+- **strings are facts**: once pinned, true forever; anything invented later must fit every string
+- **solving**: players state who, what, why; if it fits every string, it is true; if a string contradicts it, the GM points at that string
+- limits: **0–2 loose ends**; **1–2 strings per pin**; **3 = a crossroads**; **4 never**; when pins are full, pin a new loose end
+- GM craft: early strings keep many stories possible, later strings rule stories out; prefer stringing to existing pins
 
 ## Settled rules decisions
 
@@ -75,7 +69,7 @@ For this project, prefer diagrams that are:
 - compact
 - readable at leaflet scale
 - lighter than the surrounding prose
-- a little **hand-drawn / sketched** rather than rigid UI boxes when showing graph examples
+- a little **hand-drawn / sketched** rather than rigid UI boxes when showing board examples
 
 Use diagrams to clarify rules, not to decorate empty space.
 
@@ -95,8 +89,8 @@ Use diagrams to clarify rules, not to decorate empty space.
 
 Before finishing, confirm:
 - the leaflet stays self-contained
-- the GM / plot content split is still correct
+- the GM / case board content split is still correct
 - long generic lists were removed unless truly needed
 - the procedure is still easy to scan quickly
 - footer labels match the actual panel contents
-- any graph example remains readable at print size
+- any board example remains readable at print size
