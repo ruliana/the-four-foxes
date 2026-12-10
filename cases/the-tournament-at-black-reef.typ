@@ -27,9 +27,9 @@
     ("Underworld Seed", [The Harbor Pilot + The Boathouse Corpse + The Dragon Cane. A dirtier case of smuggling routes, supply launches, and debts collected under tropical moonlight.]),
   ),
   crossovers: (
-    ("The Black Reef Syndicate", [born in this case; also in _Thunder Over Pell Street_ and _The Ark Beneath the Sand_.]),
-    ("The Storm Court", [born in _Thunder Over Pell Street_; also in _The Engine Beneath the Black Tide_.]),
-    ("The Foreign Occult Bureau", [born in _The Ark Beneath the Sand_; also in _The Glass Men of Bleak Arcade_.]),
+    ("The Black Reef Syndicate", [Born here; also in _Thunder Over Pell Street_ and _The Ark Beneath the Sand_.]),
+    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Engine Beneath the Black Tide_.]),
+    ("The Foreign Occult Bureau", [From _The Ark Beneath the Sand_; also in _The Glass Men of Bleak Arcade_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────

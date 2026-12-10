@@ -12,7 +12,7 @@ The leaflet should give the GM evocative material to connect during play.
 
 ## Fixed shape of the five cases
 
-Every case file has: 3 seeds, 5 events, 3 powers, 5 people, 5 places, 5 objects, and a "Powers Elsewhere" list on the flap.
+Every case file has: 3 seeds, 5 events, 3 powers, 5 people, 5 places, 5 objects, Every pin (event, power, person, place, object) is the same card, with a fixed gap between cards. Each power card ends with the other cases it appears in.
 
 ### The power pentagram
 

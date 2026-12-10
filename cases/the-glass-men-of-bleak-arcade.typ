@@ -27,9 +27,9 @@
     ("Labour Seed", [The Laboratory Blackout + The Dynamo Basement + The Radium Heart Battery. Industrial secrecy and disposable workers. The question is not who escaped, but whether made things are allowed to refuse.]),
   ),
   crossovers: (
-    ("The Mnemonic Market", [born in this case; also in _The Ark Beneath the Sand_ and _The Engine Beneath the Black Tide_.]),
-    ("The Foreign Occult Bureau", [born in _The Ark Beneath the Sand_; also in _The Tournament at Black Reef_.]),
-    ("The Deep Choir", [born in _The Engine Beneath the Black Tide_; also in _Thunder Over Pell Street_.]),
+    ("The Mnemonic Market", [Born here; also in _The Ark Beneath the Sand_ and _The Engine Beneath the Black Tide_.]),
+    ("The Foreign Occult Bureau", [From _The Ark Beneath the Sand_; also in _The Tournament at Black Reef_.]),
+    ("The Deep Choir", [From _The Engine Beneath the Black Tide_; also in _Thunder Over Pell Street_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
