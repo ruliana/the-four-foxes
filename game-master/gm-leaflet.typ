@@ -1,17 +1,14 @@
 // GM Leaflet — The Four Foxes, 1926
 //
-// PRINT INSTRUCTIONS
-// ──────────────────
-// 1. Print page 1 on one side of an A4 sheet (landscape).
-// 2. Print page 2 on the reverse side (flip along the long edge).
-// 3. Fold: right third folds in first, then left third folds over it.
+// Print formats, print/fold instructions and which panel is which:
+// see ../_print.typ.
 //
 // Page 1 — outside faces (left → right when sheet is flat):
 //
 //   ┌───────────────┬──────────────────────────┬───────────────┐
-//   │  BACK COVER   │  THE PRINCIPLES          │  COVER        │
-//   │  diceless     │  distilled list          │  title +      │
-//   │  philosophy   │                          │  philosophy   │
+//   │  FLAP         │  BACK COVER              │  COVER        │
+//   │  principles   │  diceless                │  title +      │
+//   │               │  philosophy              │  philosophy   │
 //   └───────────────┴──────────────────────────┴───────────────┘
 //
 // Page 2 — inside faces (left → right when sheet is flat):
@@ -71,7 +68,7 @@
   [The Four Foxes Detective Agency · 1926],
 )
 
-// Page 1 · left column ─── BACK COVER
+// Page 1 · centre column ─── BACK COVER
 #let panel-back-cover = panelled(
   back-cover-verses("The Four Foxes", (
     [_This is a diceless game._],
@@ -88,7 +85,7 @@
   [Diceless Roleplaying · 1926],
 )
 
-// Page 1 · centre column ─── THE PRINCIPLES
+// Page 1 · left column ─── FLAP: THE PRINCIPLES
 #let panel-principles = panelled(
   {
     section-head("The Principles")
@@ -183,6 +180,8 @@
 // ── Render ────────────────────────────────────────────────────────────────────
 
 #trifold(
-  outside: (panel-back-cover, panel-principles, panel-cover),
-  inside:  (panel-telegraphing, panel-moves, panel-tools),
+  flap:   panel-principles,
+  back:   panel-back-cover,
+  cover:  panel-cover,
+  inside: (panel-telegraphing, panel-moves, panel-tools),
 )

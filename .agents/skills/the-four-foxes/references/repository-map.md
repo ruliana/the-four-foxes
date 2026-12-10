@@ -4,7 +4,8 @@ Use this reference when you need structure, layout assumptions, or repo-wide fac
 
 ## Project map
 
-- `_style.typ` — shared fonts, geometry (`panel-h`, `col-gap`, `panel-w`), `make-palette`, `page-setup`, the helper `kit(palette)`, and `trifold()`
+- `_style.typ` — shared fonts, `make-palette`, `page-setup`, the helper `kit(palette)`; imports `_print.typ`
+- `_print.typ` — print formats, geometry (`panel-h`, `col-gap`, `panel-w`), `trifold()`, print/fold instructions
 - `_character-template.typ` — character trifold template (`leaflet`)
 - `_case-template.typ` — case trifold template (`case-leaflet`)
 - `characters/*-fox.typ` — character-specific files that import the template and override palette and content
@@ -51,14 +52,18 @@ Bespoke leaflets (the GM and case board leaflets) import `_style.typ` directly:
 #show: page-setup.with(palette)
 #let (section-head, note-item, panelled) = kit(palette)
 ...
-#trifold(outside: (back, middle, cover), inside: (left, centre, right))
+#trifold(flap: f, back: b, cover: c, inside: (left, centre, right))
 ```
 
 ## Baseline facts for this repo
 
 - The leaflet format is a **2-page A4 landscape trifold**.
+- Layout is authored once at **A4 landscape** size; `_print.typ` scales it to 4 print formats: `a4-double-sided` (default), `letter-double-sided`, `a4-single-sided`, `letter-single-sided`. Pick one with `--input format=<name>`. Panels only ever get larger than A4, so if a leaflet fits A4 double-sided it fits all four.
+- Outside page, left → right: **flap** (opens first, back of the fold-in panel), **back cover**, **cover**. `trifold(flap:, back:, cover:, inside: (left, centre, right))`.
+- The fold-in panel (outside left, inside right) is 2 mm narrower. Don't hardcode widths; use `panel-w` (cover width) or `layout()`.
+- Nothing warns when a panel overflows: preview and check that the text clears the footer rule, especially on the narrow flap and inside-right panels.
 - The template uses a **3-column grid** on each page.
-- `panel-h` is **190mm**, assuming A4 height `210mm` and vertical margins of `10mm` top and bottom.
+- `panel-h` is **190mm** on A4 (A4 height `210mm` minus `10mm` top and bottom); `_print.typ` derives it per format.
 - There is normally a single `pagebreak()` between the outside and inside faces. Preserve it unless you intentionally redesign the document.
 - Fonts are defined once in `_style.typ` and accept either **Linux Libertine** or **Linux Libertine O**.
 - The preferred output is **printer-friendly**: white background, dark body text, muted accent colors, and light fills.

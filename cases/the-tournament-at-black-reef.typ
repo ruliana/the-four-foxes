@@ -19,7 +19,7 @@
   summary:     [A private fighting exhibition draws gamblers, officers, heiresses, and spies to a fortified island just beyond the shipping lanes. The host promises sport; the estate is really measuring loyalty, fear, and usefulness.],
   use-when:    [Use it when you want stylish danger, physical bravado, and a closed circle full of secret agendas.],
 
-  // ── Back cover ───────────────────────────────────────────────────────────
+  // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [The island can be entered through sport, espionage, or vice. Choosing a different opening trio changes who the real prey turns out to be.],
   seeds: (
     ("Tournament Seed", [The Veteran Boxer + The Cliffside Arena + The Enamel Invitation. Closest to the film: a competition, a hidden mission, and guests realizing the house has other uses.]),

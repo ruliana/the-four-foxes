@@ -19,7 +19,7 @@
   summary:     [Several artificial persons have fled the laboratory that made them after learning how little life was allotted to them. The city is told they are dangerous defects; the truth is that they are asking the wrong men for more time.],
   use-when:    [Use it when you want rain-slick noir, moral pursuit, and the eerie dignity of something built to imitate a human deciding not to.],
 
-  // ── Back cover ───────────────────────────────────────────────────────────
+  // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [This one can be a manhunt, a doomed romance, or a labor conspiracy. Start elsewhere and the case stops resembling its source almost at once.],
   seeds: (
     ("Manhunt Seed", [The Copy Hunter + Bleak Arcade + The Celluloid Identity Card. Closest to the film: fugitives in the rain, a hunter on their heels, and the question of who counts as a person.]),

@@ -1,18 +1,15 @@
 // Case Board Leaflet — The Four Foxes, 1926
 // The Case Board: how a case grows and gets solved
 //
-// PRINT INSTRUCTIONS
-// ──────────────────
-// 1. Print page 1 on one side of an A4 sheet (landscape).
-// 2. Print page 2 on the reverse side (flip along the long edge).
-// 3. Fold: right third folds in first, then left third folds over it.
+// Print formats, print/fold instructions and which panel is which:
+// see ../_print.typ.
 //
 // Page 1 — outside faces (left → right when sheet is flat):
 //
 //   ┌───────────────┬──────────────────────────┬───────────────┐
-//   │  BACK COVER   │  RUNNING A CASE          │  COVER        │
-//   │  nobody wrote │  seed · dig · push back  │  title +      │
-//   │  the ending   │  settle · solve · close  │  the board    │
+//   │  FLAP         │  BACK COVER              │  COVER        │
+//   │  running a    │  nobody wrote            │  title +      │
+//   │  case         │  the ending              │  the board    │
 //   └───────────────┴──────────────────────────┴───────────────┘
 //
 // Page 2 — inside faces (left → right when sheet is flat):
@@ -80,7 +77,7 @@
   [The Four Foxes Detective Agency · 1926],
 )
 
-// Page 1 · left column ─── BACK COVER
+// Page 1 · centre column ─── BACK COVER
 #let panel-back-cover = panelled(
   back-cover-verses("The Four Foxes", (
     [_Nobody wrote the ending._],
@@ -94,7 +91,7 @@
   [Diceless Roleplaying · 1926],
 )
 
-// Page 1 · centre column ─── RUNNING A CASE
+// Page 1 · left column ─── FLAP: RUNNING A CASE
 #let panel-process = panelled(
   {
     section-head("Running a Case")
@@ -306,6 +303,8 @@
 // ── Render ────────────────────────────────────────────────────────────────────
 
 #trifold(
-  outside: (panel-back-cover, panel-process, panel-cover),
-  inside:  (panel-nodes, panel-grow, panel-using),
+  flap:   panel-process,
+  back:   panel-back-cover,
+  cover:  panel-cover,
+  inside: (panel-nodes, panel-grow, panel-using),
 )

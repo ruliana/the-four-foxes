@@ -19,7 +19,7 @@
   summary:     [A sacred chest, an old desert map, rival diggers, and foreign agents with official backing. This case wants crowded streets, rooftop escapes, snapped loyalties, and the slow realization that some relics are not lost — only waiting.],
   use-when:    [Use it when you want pulp adventure pushed right up against holy dread.],
 
-  // ── Back cover ───────────────────────────────────────────────────────────
+  // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Because this case borrows from a film, the method is worth showing plainly: change the three starting nodes and the same material produces a very different mystery.],
   seeds: (
     ("Adventure Seed", [The Archaeologist + The Desert City + The Sealed Ark. Rival diggers, foreign agents, a buried chamber, and a sacred chest. This is the version closest to the film.]),

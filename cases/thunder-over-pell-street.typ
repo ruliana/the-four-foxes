@@ -19,7 +19,7 @@
   summary:     [A wedding procession breaks apart under gunfire and thunder. The missing bride is wanted by tong collectors, municipal raiders, and a courtier from another age who means to step back into flesh before dawn.],
   use-when:    [Use it when you want crowded streets, comic bravado, and a hidden sorcery rotting beneath civic order.],
 
-  // ── Back cover ───────────────────────────────────────────────────────────
+  // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Because this case borrows from a film, the same district can produce very different mysteries depending on which three nodes reach the table first.],
   seeds: (
     ("Wedding Seed", [The Runaway Bride + Mott Street Wedding Hall + The Jade Marriage Seal. The closest version to the film: kidnappers, impossible weather, and a ceremony that must not be completed.]),

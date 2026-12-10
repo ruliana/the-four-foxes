@@ -36,7 +36,8 @@ This skill now routes specialized work into smaller reference documents. Read th
 
 ## Repository entry points
 
-- `_style.typ` — shared fonts, geometry, palette, helper kit, and `trifold()` render
+- `_style.typ` — shared fonts, palette, helper kit (imports `_print.typ`)
+- `_print.typ` — print formats, geometry, `trifold()`, and the only copy of the print/fold instructions
 - `_character-template.typ` — character trifold template (`leaflet`)
 - `_case-template.typ` — case trifold template (`case-leaflet`); case files are data only
 - `characters/*-fox.typ` — character-specific sheets using the template
@@ -85,8 +86,12 @@ Read:
 ## Fast baseline facts
 
 - The default output is a **2-page A4 landscape trifold**.
+- Layout is authored once at **A4 landscape** size; `_print.typ` scales it to 4 print formats: `a4-double-sided` (default), `letter-double-sided`, `a4-single-sided`, `letter-single-sided`. Pick one with `--input format=<name>`. Panels only ever get larger than A4, so if a leaflet fits A4 double-sided it fits all four.
+- Outside page, left → right: **flap** (opens first, back of the fold-in panel), **back cover**, **cover**. `trifold(flap:, back:, cover:, inside: (left, centre, right))`.
+- The fold-in panel (outside left, inside right) is 2 mm narrower. Don't hardcode widths; use `panel-w` (cover width) or `layout()`.
+- Nothing warns when a panel overflows: preview and check that the text clears the footer rule, especially on the narrow flap and inside-right panels.
 - The layout uses a **3-column grid** on each page.
-- `panel-h` is **190mm**, matching A4 height minus `10mm` top and bottom margins.
+- `panel-h` is **190mm** on A4 (taller on Letter double-sided). Print geometry lives in `_print.typ`.
 - There is normally exactly one `pagebreak()` between the outside and inside pages.
 - The project uses **Linux Libertine**; font names live only in `_style.typ` (`body-font`, `display-font`).
 - Preferred output is **printer-friendly**: white background, dark text, muted accents.

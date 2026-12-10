@@ -1,5 +1,6 @@
 # Builds every leaflet and the GitHub Pages site on each push and pull request,
 # so a broken template fails fast.
+# - Every leaflet is built in 4 print formats (see _print.typ).
 # - Every run keeps the PDFs as a downloadable workflow artifact.
 # - Each push to master publishes the site to GitHub Pages and refreshes a
 #   rolling "latest" pre-release with the PDFs.
@@ -41,7 +42,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: four-foxes-leaflets
-          path: _site/pdf/*.pdf
+          path: |
+            _site/pdf/*.pdf
+            _site/*.zip
 
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/master'
@@ -52,7 +55,7 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" _site/pdf/*.pdf --generate-notes
+        run: gh release create "$GITHUB_REF_NAME" _site/pdf/*.pdf _site/*.zip --generate-notes
 
       - name: Refresh "latest" pre-release
         if: github.ref == 'refs/heads/master'
@@ -60,7 +63,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete latest --yes --cleanup-tag || true
-          gh release create latest _site/pdf/*.pdf \
+          gh release create latest _site/pdf/*.pdf _site/*.zip \
             --prerelease --title "Latest leaflets" --notes "Built from ${GITHUB_SHA::7}." --target "$GITHUB_SHA"
 
   deploy:
