@@ -67,7 +67,7 @@
 
       #v(0.45em)
 
-      It was not. That is the trick.
+      Only the truth at its centre was planned. That is the trick.
 
       #v(0.45em)
 
@@ -97,10 +97,10 @@
   {
     section-head("Building a Case")
 
-    step-item("1. Seed.")[Draw three nodes. Connect them to each other. This is where the investigation begins — the visible surface of something hidden.]
+    step-item("1. Seed.")[Draw three nodes. Connect two of them; leave the third open — the first loose end. This is where the investigation begins — the visible surface of something hidden.]
 
     v(0.1em)
-    step-item("2. Core.")[Before play, define the hidden truth at the centre: what really happened, who is truly behind it. Keep this to yourself. Every clue you add during play should be consistent with it.]
+    step-item("2. Core.")[Before play, define the hidden truth at the centre: what really happened, who is truly behind it. Keep this to yourself. Every clue you add during play should be consistent with it. Plan the truth, never the path. Case leaflets leave the truth out on purpose: build it from your seed.]
 
     v(0.1em)
     step-item("3. Play.")[Add a node whenever something enters the story. Connect nodes when players investigate or resolve a stake. The graph grows from their choices, always pointing — openly or not — toward the core.]
@@ -113,8 +113,11 @@
 
     section-head("Connections")
     [Connections between nodes are freeform labeled relationships. Write how two nodes relate: _hired_, _fears_, _owns_, _witnessed_, _is looking for_, _is hiding from_. No taxonomy — just the truth of the relationship.]
+
+    section-head("Particulars and the Core")
+    [A Particular always delivers what it says. When Sam reads a room or Lester gets someone talking, connect nodes — the result is never in doubt. But each person, place, or object holds only its own piece. No single node contains the truth: the players still have to name it.]
   },
-  [Case Structure · The Four Foxes],
+  [Case Structure · Particulars · The Four Foxes],
 )
 
 // Page 2 · left column ─── NODE TYPES + SEED SHAPES
@@ -128,7 +131,7 @@
     note-item[*Powers* — large forces with long-term goals. A cult, a foreign interest, something ancient. May appear in any case. Always persist.]
 
     section-head("Seed Shapes")
-    [Three nodes are enough to begin. Named shapes to reach for fast:]
+    [Any three nodes of any type can seed a case — Powers included. Named shapes to reach for fast:]
     v(0.3em)
 
     align(center)[#hrule(length: 80%, weight: 0.4pt)]
@@ -136,6 +139,13 @@
     [*Classic Mystery* — Person + Place + Event]
     [#set text(size: 8.1pt, style: "italic", fill: dim)
     "Someone was somewhere when something happened."]
+    v(0.3em)
+
+    align(center)[#hrule(length: 80%, weight: 0.4pt)]
+    v(0.2em)
+    [*Hunt* — Person + Place + Object]
+    [#set text(size: 8.1pt, style: "italic", fill: dim)
+    "Someone, somewhere, and the thing they are after."]
     v(0.3em)
 
     align(center)[#hrule(length: 80%, weight: 0.4pt)]

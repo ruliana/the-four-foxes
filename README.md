@@ -108,9 +108,11 @@ The leaflets are built around a few recurring ideas:
 
 - There are **no dice**.
 - Players ask what their character would know, notice, or expect.
-- **Personal Particulars are absolute**: if one applies, it holds.
+- **Personal Particulars are absolute**: if one applies, it holds, and a *cannot* is never forced.
+- **The story is the clock**: how long things take and how long damage lasts come from the fiction and its pace, not a scale.
 - The real pressure is usually **time, exposure, position, or damage**.
-- Damage becomes quirks, habits, compulsions, injuries, or other fiction-first consequences.
+- Damage becomes quirks (hindrances) or perks (damage that also opens something strange), and fades with story time and care.
+- The GM plans the hidden truth of a case, never the path to it.
 
 In other words: this is a game of strong fictional positioning, specific capabilities, and costs that matter because everyone can see them coming.
 
