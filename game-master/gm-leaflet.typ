@@ -57,7 +57,7 @@
     [
       #set text(size: 8.25pt)
       #set par(leading: 0.5em, justify: true)
-      This is not a game you plan for — it is a game you steer. No dice, no randomness — only decisions and their costs.
+      You plan the truth, never the path — then you steer. No dice, no randomness — only decisions and their costs.
 
       #v(0.45em)
 
@@ -80,7 +80,8 @@
         _made in the open, at the table,_\
         _with everyone watching._],
     [_You do not plan what happens._\
-        _You plan what is at stake._\
+        _You plan the truth,_\
+        _and what is at stake._\
         _The players drive._\
         _Your job is to follow_\
         _and make every choice matter._],
@@ -93,14 +94,15 @@
   {
     section-head("The Principles")
     rule-item[*No dice means no luck buffer.* Uninformed consequences feel unfair. Telegraphing and stating stakes are not optional.]
-    rule-item[*Telegraph everything.* Sensory cues, direct warnings, vague unease. No true ambushes. Everything that appears has a reason.]
-    rule-item[*Always say yes.* State the cost first, then let the player commit. Informed failure is good play.]
+    rule-item[*Telegraph everything.* Sensory cues, direct warnings, vague unease. No true ambushes. Foxes who sense danger hear it first.]
+    rule-item[*Yes to the goal, never to a cannot.* Particulars are absolute. State the cost of the other route, then let the player commit.]
     rule-item[*Stakes are ugly choices.* The lesser of two evils is the most interesting decision. Set stakes that force a real choice.]
     rule-item[*Control perception, not decisions.* What characters see, hear, and know is your territory. What players decide is not.]
     rule-item[*Combine Particulars like puzzle mechanics.* Design the scene; let players surprise you with how they solve it.]
     rule-item[*Every cost opens a new complication.* Pressure builds until the core tension resolves. The story snowballs.]
+    rule-item[*The story is the clock.* How long things take and how long damage lasts come from the fiction, not a scale.]
     rule-item[*The occult finds the brothers.* You do not introduce it — it arrives. NPCs are surprised. The brothers are not.]
-    rule-item[*Everything here is a guideline.* Fun is the only rule. Adapt to your players and your table.]
+    rule-item[*Everything else is a guideline.* Particulars and telegraphing hold. Beyond them, fun is the only rule.]
   },
   [Game Master Reference · The Four Foxes],
 )
@@ -119,6 +121,8 @@
     [For physical danger, be direct but not certain: "this will hurt badly — it might break something." Give them the worst case. Let them decide.]
     v(0.32em)
     [There are no true ambushes. If something appears in the story, it has a reason. Everything is Chekhov's gun: place it deliberately, pay it off.]
+    v(0.32em)
+    [A fox with a danger-sensing Particular gets the warning first: before any cue reaches the others, and with where it is and how bad. Everyone else gets the cue when it becomes perceivable — late enough to cost something, never too late to choose.]
 
     section-head("Perception & Mind Damage")
     [You control what characters see, hear, and know — not what players decide. Keep those distinct.]
@@ -133,8 +137,8 @@
 // Page 2 · centre column ─── THE GM'S MOVES
 #let panel-moves = panelled(
   {
-    section-head("Always Yes")
-    [Never say no. Even when a Particular says *"cannot,"* there is always a cost version. State what will go wrong before the player commits — then let them decide.]
+    section-head("Yes to the Goal")
+    [Say yes to what the player wants, never to what a Particular forbids. A *"cannot"* is absolute: a fox who cannot win a fight never wins one. But there is always another way toward the goal — another route, another brother, a worse outcome. State what it will cost before the player commits — then let them decide.]
     v(0.32em)
     [Informed failure is good play. When everyone at the table knows the attempt is going to go badly, that shared anticipation is part of the fun. The player chose it knowing the cost.]
 
@@ -144,13 +148,15 @@
     [Set stakes clearly before commitment. Vague consequences feel arbitrary. Concrete ones feel fair, even when they hurt.]
 
     section-head("Costs & Snowball")
-    [Every action has a cost: time, exposure, position, or damage. When a cost is paid, a new complication opens immediately. Never let the pressure fully drop until the core tension resolves.]
+    [Every action has a cost. *Time:* the clock runs, others act first. *Exposure:* they are seen or remembered. *Position:* they lose ground. *Damage:* a quirk or perk. When a cost is paid, a new complication opens immediately. Never let the pressure fully drop until the core tension resolves.]
+    v(0.32em)
+    [The story is the clock. A broken arm lasts through scenes close together and is gone if the next scene is a year later. Say how long a thing will take as part of its cost.]
     v(0.32em)
     rule-item[Action → cost → new complication. Keep the chain alive.]
     rule-item[Damage that is ignored deepens. The limp gets worse. The whisper gets louder. Let it escalate.]
     rule-item[Relief between snowballs is earned, not given. Make the resolution feel like a breath.]
   },
-  [Always Yes · Stakes · Costs · Snowball],
+  [Yes to the Goal · Stakes · Costs · Snowball],
 )
 
 // Page 2 · right column ─── GM TOOLS

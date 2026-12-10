@@ -32,6 +32,10 @@ Avoid filling a general-purpose rules trifold with long node catalogs unless the
 
 For the current game text, treat the graph as a live GM tool with these rules:
 
+- the seed is three nodes with **two of them connected** and one left open
+- the GM defines the hidden truth (core) before play; case leaflets deliberately omit it
+- any three nodes of any type can seed a case, Powers included
+- a Particular that answers a question always produces a connection, but no single node contains the core
 - when something becomes part of the story, **add a new unconnected node**
 - this includes a GM-introduced clue or something the players decide matters
 - when players **look for a clue, get information, or resolve a relevant stake**, **connect existing nodes**
@@ -42,6 +46,17 @@ For the current game text, treat the graph as a live GM tool with these rules:
 - if you are running out of sensible connections, **add more nodes** instead of overcrowding old ones
 
 Convergence comes from **connecting new material to the existing graph**, not from over-planning hidden structure.
+
+## Settled rules decisions
+
+Keep all leaflets consistent with these:
+
+- **Particulars are absolute.** A *cannot* is never forced, at any price. The GM says yes to the player's goal via another route, another brother, or a worse outcome — never to the forbidden act.
+- **The story is the clock.** No numeric durations or healing rates; "enough time" and damage duration come from the fiction and its pace.
+- **The four costs:** time (the clock runs), exposure (seen or remembered), position (ground lost), damage (quirk or perk).
+- **Perk** = damage that also opens something strange (a whisper that is sometimes true).
+- **Telegraphing** always happens; foxes with danger-sense get it first and more precisely.
+- A fox leaves the case only if the player pushes on after the GM named that as the price.
 
 ## Continuity between cases
 

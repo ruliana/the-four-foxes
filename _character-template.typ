@@ -165,6 +165,18 @@
       v(0.32em)
       [The tension is not whether the attempt counts — it is what it costs, how
       long it takes, and what damage it invites if you keep pushing.]
+
+      section-head("The Four Costs")
+      rule-item[*Time* — the clock runs. Others act first; a lead goes cold.]
+      rule-item[*Exposure* — you are seen, remembered, or talked about.]
+      rule-item[*Position* — you lose ground: cornered, separated, disarmed.]
+      rule-item[*Damage* — a quirk or perk that changes how you play.]
+
+      section-head("The Story Is the Clock")
+      [No rounds, durations, or healing rates: time is read from the story.
+      "Given enough time" means what the situation allows. A broken arm lasts
+      through scenes close together and is gone if the next scene is a year
+      later. The GM says how long a thing takes as part of its cost.]
     },
     [The Four Foxes Detective Agency · Diceless RPG],
   )
@@ -179,10 +191,10 @@
 
       section-head("Quick Reference")
       rule-item[Ask what your character would know, notice, or expect before you commit.]
-      rule-item[If a listed personal particular applies, it holds. If another blocks your approach, look for another angle, another cost, or rely on someone else.]
+      rule-item[If a listed Personal Particular applies, it holds. A *cannot* is never forced: find another route, another outcome, or a brother who can.]
       rule-item[The real risk is usually *time, exposure, position,* or *damage*. Ask which one you're about to pay.]
       rule-item[Danger is signaled before it turns disastrous. Pay attention, then decide whether to keep pushing.]
-      rule-item[Damage becomes quirks or perks. If ignored, it deepens and starts shaping your choices.]
+      rule-item[Damage becomes quirks or perks. It fades with story time and care; if ignored, it deepens and starts shaping your choices.]
     },
     [Play Advice + Quick System Reference],
   )
@@ -202,20 +214,26 @@
       section-head("Personal Particulars")
       [You have no attributes or dice. Everything beyond an average human is on
       your list: exceptional capabilities, hard limits, and the conditions that
-      change what your fox can do. *Personal particulars are absolute.* If one
-      applies, it holds. If one says you cannot, you cannot force it. No danger
-      kills suddenly — the GM always signals how things are going. *Pay close
-      attention.*]
+      change what your fox can do. *Personal Particulars are absolute.* If one
+      applies, it holds. If one says you cannot, nobody can force it — not you,
+      not the GM, not at any price. No danger kills suddenly — the GM always
+      signals how things are going. *Pay close attention.*]
 
       section-head("Damage")
       [Damage can be physical or psychological. *Fear is mind damage.* Each
-      time you take damage, add a *quirk or perk* that changes play: a limp, a
-      weak grip, dizziness, hearing things, seeing movement at the edge of your
-      vision, small hallucinations, a fixation, or a compulsion.]
+      time you take damage, add a *quirk* — a limp, a weak grip, dizziness, a
+      fixation, a compulsion — or a *perk*: damage that also opens something
+      strange, like a whisper that is sometimes true, or a shadow at the edge
+      of your vision that is really there.]
       v(0.2em)
       [Damage is not a number to track, and there is no limit to how much you
-      can carry. If you ignore it and keep pushing, it snowballs. The limp gets
-      worse, the whisper gets louder, the compulsion gets harder to resist.]
+      can carry. Some of it passes within the scene — a daze, a fright. The
+      rest fades with story time and care: rest, a doctor, a quiet week. If
+      you ignore it and keep pushing, it snowballs. The limp gets worse, the
+      whisper gets louder, the compulsion gets harder to resist.]
+      v(0.2em)
+      [Nothing takes your fox out of the case without warning. That only
+      happens if you keep pushing after the GM has said it is the price.]
       v(0.22em)
       rule-item[Let damage reshape how you act and what you dare.]
       rule-item[Ask the GM to sharpen or escalate ignored damage when the scene demands it.]
