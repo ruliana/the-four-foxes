@@ -41,7 +41,8 @@ Around those, the repository also keeps:
 ├── _style.typ               # shared fonts, page geometry, palette, helpers
 ├── _character-template.typ  # layout for character leaflets
 ├── _case-template.typ       # layout for case leaflets
-├── .github/workflows/       # CI: compiles every leaflet, publishes PDFs on tags
+├── site/                    # GitHub Pages download site (HTML, CSS, fonts)
+├── .github/workflows/       # CI: builds leaflets + site, publishes Pages and releases
 └── .agents/                 # project workflow docs, references, and helper scripts
 ```
 
@@ -141,7 +142,7 @@ The project also includes helper scripts for compiling all leaflets and renderin
 
 ### Continuous integration
 
-Every push and pull request compiles all leaflets on GitHub Actions and attaches the PDFs as a workflow artifact. Each push to `master` also refreshes a **latest** pre-release with the current PDFs, and pushing a tag such as `v1.0` publishes a versioned release.
+Every push and pull request compiles all leaflets on GitHub Actions and attaches the PDFs as a workflow artifact. Each push to `master` also publishes the download site to **GitHub Pages** (source in `site/`, built by `scripts/build-site.sh` under `.agents/`) and refreshes a **latest** pre-release with the current PDFs, and pushing a tag such as `v1.0` publishes a versioned release.
 
 ## Adding new material
 
