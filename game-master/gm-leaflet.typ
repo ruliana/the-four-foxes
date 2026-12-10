@@ -57,7 +57,7 @@
     [
       #set text(size: 8.25pt)
       #set par(leading: 0.5em, justify: true)
-      You plan the truth, never the path — then you steer. No dice, no randomness — only decisions and their costs.
+      You plan neither the truth nor the path. You settle the truth when the case reveals it — then you steer. No dice, no randomness — only decisions and their costs.
 
       #v(0.45em)
 
@@ -80,8 +80,7 @@
         _made in the open, at the table,_\
         _with everyone watching._],
     [_You do not plan what happens._\
-        _You plan the truth,_\
-        _and what is at stake._\
+        _You plan what is at stake._\
         _The players drive._\
         _Your job is to follow_\
         _and make every choice matter._],

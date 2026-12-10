@@ -15,7 +15,7 @@ This skill now routes specialized work into smaller reference documents. Read th
 - working on anything related to The Four Foxes game in this repository
 - editing `_style.typ`, `_character-template.typ`, or `_case-template.typ`
 - editing any `characters/*-fox.typ` sheet
-- editing `game-master/gm-leaflet.typ` or `game-master/plot-leaflet.typ`
+- editing `game-master/gm-leaflet.typ` or `game-master/case-board.typ`
 - creating or revising cases, clues, suspects, twists, node lists, or GM-facing material
 - drafting or revising a character's name, nickname, motto, description, play notes, or Personal Particulars
 - generating or refining prompts for character portraits or location illustrations
@@ -41,7 +41,7 @@ This skill now routes specialized work into smaller reference documents. Read th
 - `_case-template.typ` — case trifold template (`case-leaflet`); case files are data only
 - `characters/*-fox.typ` — character-specific sheets using the template
 - `game-master/gm-leaflet.typ` — GM-facing leaflet about diceless play and scene framing
-- `game-master/plot-leaflet.typ` — plot/case leaflet about nodes, connections, graph growth, and continuity
+- `game-master/case-board.typ` — the Case Board: pins, strings, how a case grows and gets solved
 - `cases/*.typ` — case data passed to `case-leaflet`
 - `assets/` — generated portraits and other sheet-ready images
 - `references/` — this skill's guidance documents
@@ -60,7 +60,7 @@ Read:
 - `references/repository-map.md`
 - `references/typst-layout-and-qa.md` if you will edit Typst or compile
 
-### For GM leaflet or plot leaflet work
+### For GM leaflet or case board work
 Read:
 - `references/rules-leaflets.md`
 - `references/repository-map.md`

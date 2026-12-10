@@ -9,7 +9,7 @@ Use this reference when you need structure, layout assumptions, or repo-wide fac
 - `_case-template.typ` — case trifold template (`case-leaflet`)
 - `characters/*-fox.typ` — character-specific files that import the template and override palette and content
 - `game-master/gm-leaflet.typ` — GM-facing trifold about diceless play, scene framing, stakes, and improvisation
-- `game-master/plot-leaflet.typ` — plot/case trifold about nodes, connections, graph growth, and continuity between cases
+- `game-master/case-board.typ` — the Case Board: a visible board of pins and strings that grows during play until the case is solved
 - `cases/*.typ` — case data (palette, cover text, seeds, premise, people/places/objects) passed to `case-leaflet`
 - `assets/` — generated portraits and other sheet-ready image assets
 - output PDFs are compiled next to each leaflet source file but are git-ignored; CI builds and publishes them
@@ -43,7 +43,7 @@ Case files follow the same idea:
 )
 ```
 
-Bespoke leaflets (the GM and plot leaflets) import `_style.typ` directly:
+Bespoke leaflets (the GM and case board leaflets) import `_style.typ` directly:
 
 ```typst
 #import "../_style.typ": *

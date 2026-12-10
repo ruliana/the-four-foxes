@@ -6,7 +6,7 @@ Use this reference when creating or revising cases, case trifolds, node lists, c
 
 A case leaflet is a **brief descriptive node handout for the GM**.
 
-It is not the plot graph itself.
+It is not the case board itself.
 Do **not** explain how the nodes connect unless the user explicitly asks for that.
 The leaflet should give the GM evocative material to connect during play.
 
@@ -140,7 +140,7 @@ When useful, add an **Other Seeds** section to demonstrate that:
 - one seed may resemble the source inspiration
 - others may produce very different cases
 
-This is especially useful when the case is inspired by a well-known film, because it reminds the reader that the graph procedure matters more than the source plot.
+This is especially useful when the case is inspired by a well-known film, because it reminds the reader that the case board procedure matters more than the source plot.
 
 ### Good seed examples should
 
