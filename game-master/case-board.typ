@@ -18,9 +18,9 @@
 // Page 2 — inside faces (left → right when sheet is flat):
 //
 //   ┌───────────────────┬──────────────────────┬──────────────────────┐
-//   │  PINS             │  HOW THE BOARD GROWS │  READING THE BOARD   │
-//   │  + seed shapes    │  three ways · limits │  crossroads · powers │
-//   │                   │  + example           │  · between cases     │
+//   │  PINS             │  HOW THE BOARD GROWS │  THE GM'S NOTEBOOK   │
+//   │  + seed shapes    │  three ways · limits │  twists ·            │
+//   │                   │  + example           │  between cases       │
 //   └───────────────────┴──────────────────────┴──────────────────────┘
 
 #import "../_style.typ": *
@@ -52,7 +52,7 @@
       #v(0.4em)
       #hrule(length: 72%, weight: 0.5pt)
       #v(0.55em)
-      #text(size: 8.15pt, fill: dim, style: "italic")["Pins, string, and one secret."]
+      #text(size: 8.15pt, fill: dim, style: "italic")["Pins, string, and a notebook of secrets."]
       #v(0.55em)
       #hrule(length: 40%, weight: 0.4pt)
     ]
@@ -72,8 +72,9 @@
 
       #v(0.45em)
 
-      Draw it on paper, pin it to cork, or chalk it on a slate. Just keep it
-      where everyone can see.
+      The GM keeps a second board in a private notebook, always a few
+      strings ahead. The public one shows what the foxes know. The private
+      one shows what is waiting for them.
     ]
   },
   [The Four Foxes Detective Agency · 1926],
@@ -101,13 +102,13 @@
     step-item("1. Seed.")[Pin three things — a seed from a case leaflet, or your own. String two of them; the third is the first loose end.]
 
     v(0.1em)
-    step-item("2. Dig.")[The foxes investigate in the story. Every lead they follow pins something new or strings two pins together.]
+    step-item("2. Dig.")[The foxes investigate in the story. Every lead they follow reveals one of your hidden strings, pins something new, or strings two pins together.]
 
     v(0.1em)
     step-item("3. Push back.")[When the foxes pay a cost or the scene stalls, the case moves without them: pin an event — a theft, a death, a warning — and string it to the board.]
 
     v(0.1em)
-    step-item("4. Settle.")[Once the board points somewhere — often at the first crossroads — decide the truth in secret: who, what, and why. It must fit every string. From then on, new strings lead toward it.]
+    step-item("4. Settle.")[Once the board points somewhere — often at the first crossroads — decide the truth in secret, or the twist behind it: who, what, and why. It must fit every string. From then on, new strings lead toward it.]
 
     v(0.1em)
     step-item("5. Solve.")[When the players name who, what, and why and it matches the truth, the case is solved. A wrong accusation is a cost: the real culprit gets a move.]
@@ -116,7 +117,7 @@
     step-item("6. Close.")[The foxes act on the truth: confront, expose, prevent. Pins that still have weight — a Power, a survivor, a loose end — seed the next case.]
 
     section-head("Strings Are Facts")
-    [Label every string with how two pins relate: _hired_, _fears_, _owns_, _witnessed_, _is hiding from_. Once pinned, a string is true and stays true. Nobody removes one. Anything you invent later must fit every string already on the board.]
+    [Label every string with how two pins relate: _hired_, _fears_, _owns_, _witnessed_, _is hiding from_. Once written — on the board or in your notebook — a string is true and stays true. Anything you invent later must fit every string.]
   },
   [Running a Case · Strings Are Facts],
 )
@@ -129,7 +130,7 @@
     note-item[*Places* — anywhere that matters: a scene, a meeting point, a hiding spot.]
     note-item[*Objects* — anything physical that connects two or more threads.]
     note-item[*Events* — something that happened, or is about to. The backbone of reconstruction.]
-    note-item[*Powers* — large forces with long-term goals. A cult, a foreign interest, something ancient. May appear in any case. Always persist.]
+    note-item[*Powers* — large forces with long-term goals. A cult, a foreign interest, something ancient. They persist across cases, and their footprint may be all the players ever see.]
 
     section-head("Seed Shapes")
     [Any three pins of any type can seed a case — Powers included. Named shapes to reach for fast:]
@@ -279,21 +280,27 @@
 // Page 2 · right column ─── READING THE BOARD
 #let panel-using = panelled(
   {
-    section-head("Reading the Board")
-    [Before every new string, look at the board and ask what it could mean. Before you settle the truth, choose strings that keep many stories possible. After, choose strings that lead to it and rule the others out.]
+    section-head("The GM's Notebook")
+    [Keep a private copy of the board. When a pin appears, pencil in one or two strings the players have not found, to pins already on the board. The foxes hear that something happened to the relic; you already know who on the board took it. Investigation reveals your hidden strings first. When the players catch up, write the next ones.]
     v(0.32em)
-    rule-item[*Prefer old pins.* When two threads land on the same pin, the case feels plotted. It was not — it was strung.]
-    rule-item[*A crossroads matters.* A pin with three strings is where the board points — a good moment to settle the truth.]
+    rule-item[*Stay a few strings ahead.* Hidden strings are facts waiting to be found.]
+    rule-item[*Prefer old pins.* When threads land on the same pin, the case feels plotted.]
+    rule-item[*Before you settle,* keep many stories possible. *After,* lead toward one.]
 
-    section-head("Powers")
-    [Powers — cults, foreign interests, ancient forces, conspiracies that span decades — persist across every case. A Power's plan does not end because one of its members was caught.]
-    v(0.32em)
-    [A Power need not appear directly. Its footprint — a suspicious death, a missing object, a person acting under instructions — may be all the players ever see. Until it isn't.]
+    section-head("Twists")
+    [Strings say what is true, never all that is true. That gap is where twists live. A twist must fit every string the players have found.]
+    v(0.28em)
+    note-item[*The truth behind the truth* — the culprit was someone's tool. String them to a Power.]
+    note-item[*Everyone did it* — every person on the board had a hand in it.]
+    note-item[*Nobody did it* — every suspicious string has an innocent reason.]
+    note-item[*The friend* — the most helpful pin is strung to the culprit.]
+    note-item[*The staged victim* — the event was arranged by the one it happened to.]
+    note-item[*The long game* — this case is one move in a scheme that spans many.]
 
     section-head("Between Cases")
-    [When a case closes, keep the pins that still have weight. Put them in the next seed. The board remembers what the foxes left behind.]
+    [Pins with weight left — a Power, a survivor, a loose end — seed the next case.]
   },
-  [Reading the Board · Powers · Between Cases],
+  [The GM's Notebook · Twists · Between Cases],
 )
 
 // ── Render ────────────────────────────────────────────────────────────────────

@@ -33,10 +33,12 @@ Avoid filling a general-purpose rules trifold with long node catalogs unless the
 Terms: the graph is the **Case Board**; nodes are **pins**; connections are **strings**. Never refer to any other game as its inspiration.
 
 - the board is **visible to the players** throughout play
-- **nobody plans the truth up front**, not even the GM; once the board points somewhere (often the first crossroads), the GM **settles the truth in secret**; it must fit every string, and later strings lead toward it
+- **nobody plans the truth up front**, not even the GM; once the board points somewhere (often the first crossroads), the GM **settles the truth (or the twist behind it) in secret**; it must fit every string, and later strings lead toward it
 - seed: three pins, **two strung**, one loose end; any pin type can seed, Powers included
 - the board grows three ways: **investigation** in the story, **Particulars** (always yield a string), and **pressure** (paid costs and stalled scenes pin events)
-- **strings are facts**: once pinned, true forever; anything invented later must fit every string
+- **strings are facts**: once written (public board or GM notebook), true forever; anything invented later must fit every string
+- **GM's notebook**: a private copy of the board; when a pin appears the GM pencils 1–2 hidden strings to existing pins and stays a few strings ahead; investigation reveals hidden strings first
+- **twists**: strings say what is true, never all that is true; a twist must fit every string the players have found (truth behind the truth, everyone did it, nobody did it, the friend, the staged victim, the long game)
 - **solving**: players name who, what, why; if it matches the settled truth, the case is solved; a wrong accusation is a cost (the real culprit gets a move)
 - limits: **0–2 loose ends**; **1–2 strings per pin**; **3 = a crossroads**; **4 never**; when pins are full, pin a new loose end
 - GM craft: before settling, strings keep many stories possible; after, strings lead to the truth and rule the others out; prefer stringing to existing pins
