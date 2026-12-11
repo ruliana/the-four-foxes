@@ -10,13 +10,13 @@ It is not the case board itself.
 Do **not** explain how the nodes connect unless the user explicitly asks for that.
 The leaflet should give the GM evocative material to connect during play.
 
-## Fixed shape of the five cases
+## Fixed shape of a case
 
 Every case file has: 3 seeds, 5 events, 3 powers, 5 people, 5 places, 5 objects. Every pin (event, power, person, place, object) is the same card, with a fixed gap between cards. Each power card ends with the other cases it appears in.
 
 ### The power pentagram
 
-The five cases share five Powers. Each case has one home Power and hosts the home Powers of the two cases it is joined to on a five-pointed star. Every Power appears in exactly three cases. List the home Power first.
+The five cases of an arc share five Powers. Each case has one home Power and hosts the home Powers of the two cases it is joined to on a five-pointed star. Every Power appears in exactly three cases. List the home Power first.
 
 | Case | Home Power | Hosts |
 |---|---|---|
@@ -27,6 +27,29 @@ The five cases share five Powers. Each case has one home Power and hosts the hom
 | The Tournament at Black Reef | The Black Reef Syndicate | The Storm Court, The Foreign Occult Bureau |
 
 A power entry gives its goal everywhere (same sentence in all three cases), then "Here:" and what it wants in this case. A new case must join the star without breaking the three-cases-per-power rule.
+
+### Arcs
+
+Cases come in arcs of five. Each arc is one setting with its own five-Power star. The site groups cases by arc and names each arc's inspirations (films, fairy tales); the leaflets never do.
+
+- **Arc I, The Storm Season** (spring 1926, seeded from films): the table above.
+- **Arc II, The Long Winter** (winter 1926, seeded from fairy tales): borrows two Powers from Arc I to join the arcs, the Storm Court and the Mnemonic Market. Each borrowed Power appears in three Arc II cases and leads in one of them, its anchor. On a borrowed Power card the crossover line names its Arc I home case first.
+
+| Case (tale) | Leads with | Hosts |
+|---|---|---|
+| The Wolf in Grandmother's Bed (Red Riding Hood) | The Storm Court (borrowed) | The Cornerstone Lodge, The House of Midnight |
+| The Sleeper in the Little Bed (Goldilocks) | The Mnemonic Market (borrowed) | The House of Midnight, The Foundling Society |
+| The House That Would Not Blow Down (Three Little Pigs) | The Cornerstone Lodge | The Foundling Society, The Storm Court |
+| The Slipper Left at Midnight (Cinderella) | The House of Midnight | The Storm Court, The Mnemonic Market |
+| The Sugar House in the Pines (Hansel and Gretel) | The Foundling Society | The Mnemonic Market, The Cornerstone Lodge |
+
+Arc II's new Power goals (same sentence in every case):
+
+- The Cornerstone Lodge: a builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns.
+- The House of Midnight: a society couture house that lends people better lives until midnight, and wants every good name in the country on its books.
+- The Foundling Society: a charitable society that takes in lost children, and wants to raise a generation that will never go home.
+
+A new arc borrows two Powers from an earlier arc so the arcs can share one campaign.
 
 ### Card standard
 
