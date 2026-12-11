@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -20,7 +21,7 @@
   use-when:    [Use it for rain-soaked noir, a manhunt with a conscience, and the question of who counts as a person.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
-  seeds-intro: [Three cards start a case. Pick a different three and the same rain falls on a different mystery.],
+  seeds-intro: [Any three cards start a case. A different three, a different mystery.],
   seeds: (
     ("Manhunt Seed", [The Copy Hunter + Bleak Arcade + The Celluloid Identity Card. Fugitives in the rain and a hunter on their heels. Sooner or later the foxes must decide whose side the agency is on.]),
     ("Memory Seed", [The Runaway Chorus Girl + The Photographic Studio + The Wax Memory Cylinder. A sad case of stolen pasts and invented love, where someone's childhood was bought at auction and someone else wants it back.]),
@@ -45,11 +46,7 @@
     ("The Memory Auction", [A hotel ballroom after midnight, bidders raising paddles for wax phonograph cylinders. Lot 14 is "A happy childhood, Ohio, with dog." It sells for the price of a house. Someone in the back row is weeping.]),
     ("The Body in the Doorway", [A man shot twice in a doorway on Bleak Arcade. Under the skin of his wrist, where veins should be, there is fine copper wire. The body is taken away before the morgue can open its books.]),
   ),
-  powers: (
-    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
-    ("The Foreign Occult Bureau", [A foreign state office of scholars, soldiers, and clerks with diplomatic papers, cataloguing every miracle and relic it can reach. It wants impossible things in its vaults, turned into state power. It cannot act openly on foreign soil: every move must be deniable.]),
-    ("The Deep Choir", [Something vast below the sea, heard as a hymn by sleepers and divers. It wants iron, light, and dreaming minds pulled down into the dark. It has no hands on land, only those who have heard it.]),
-  ),
+  powers: (mnemonic-market, foreign-occult-bureau, deep-choir),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

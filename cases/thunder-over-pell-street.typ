@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Herb Shop Burned", [Fire guts a shop full of dried roots and porcelain jars before dawn. The firemen find no body, but the cellar door was locked from the inside.]),
     ("The Rooftop Storm Rite", [Above the telephone exchange, someone has set a wedding altar under open sky: red silk, two cups, an empty chair. The wind is rising off the river, and the storm is coming in early.]),
   ),
-  powers: (
-    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
-    ("The Deep Choir", [Something vast below the sea, heard as a hymn by sleepers and divers. It wants iron, light, and dreaming minds pulled down into the dark. It has no hands on land, only those who have heard it.]),
-    ("The Black Reef Syndicate", [A criminal combine of shipping clerks, bankers, and hired muscle behind honest-looking fronts. It wants narcotics, weapons, relics, and people moving through its hands, and everyone owing it. It never acts without a contract, and it honours every contract it signs.]),
-  ),
+  powers: (storm-court, deep-choir, black-reef-syndicate),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

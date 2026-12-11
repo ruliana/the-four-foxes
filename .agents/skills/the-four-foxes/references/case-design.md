@@ -26,7 +26,7 @@ The five cases of an arc share five Powers. Each case has one home Power and hos
 | The Engine Beneath the Black Tide | The Deep Choir | The Storm Court, The Mnemonic Market |
 | The Tournament at Black Reef | The Black Reef Syndicate | The Storm Court, The Foreign Occult Bureau |
 
-A power card is identical in every case it appears in: what it is (its nature and who serves it), what it wants (its long-range goal), and one thing it cannot do. Never place a power in the case: no per-case wants, signs, servants, or "drawn to" lists. Those fix connections before the board is built, and a per-case want points at the solution. Where a power touches the case is decided on the board. A new case must join the star without breaking the three-cases-per-power rule.
+A power card is identical in every case it appears in: what it is (its nature and who serves it), what it wants (its long-range goal), what it offers people (open to anyone, so any card can take it), and a rumour that hints at a card not on the board yet. Never place a power in the case: no per-case wants, signs, servants, or "drawn to" lists. Those fix connections before the board is built, and a per-case want points at the solution. Where a power touches the case is decided on the board. A new case must join the star without breaking the three-cases-per-power rule.
 
 ### Arcs
 
@@ -43,7 +43,7 @@ Cases come in arcs of five. Each arc is one setting with its own five-Power star
 | The Slipper Left at Midnight (Cinderella) | The House of Midnight | The Storm Court, The Mnemonic Market |
 | The Sugar House in the Pines (Hansel and Gretel) | The Foundling Society | The Mnemonic Market, The Cornerstone Lodge |
 
-Power cards (the same text in every case): what it is, what it wants, one limit. The cards in `cases/*.typ` are the source; copy them exactly when a power joins a new case.
+Power cards live in `cases/_powers.typ`, one card per Power: what it is, what it wants, its offer, a rumour. A case lists its three Powers by name (`powers: (storm-court, deep-choir, black-reef-syndicate)`), home Power first; edit a Power there, never in a case file.
 
 A new arc borrows two Powers from an earlier arc so the arcs can share one campaign.
 
@@ -156,7 +156,8 @@ Powers should be written in terms of **what they are** and **what they want**.
 Good power nodes answer:
 - what long-range force is in play, and who serves it?
 - what does it want, in the long run, across every case?
-- what is the one thing it cannot do?
+- what does it offer people, and what is the catch?
+- what rumour about it points at something not on the board yet?
 
 They never say where or how the power shows up in this case.
 

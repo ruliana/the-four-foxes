@@ -194,21 +194,13 @@ NODES = {
     },
     "power": {
         "always": [
-            "what it is: its nature and the kind of people who serve it, the same in every case",
-            "what it wants: its long-range goal, the same in every case",
-            "one limit (below), the same in every case",
-            "never place it in the case: no signs, servants, or goals here; the board decides where it touches",
+            "what it is: its nature and the kind of people who serve it",
+            "what it wants: its long-range goal",
+            "its offer: what it gives people, and the catch; open to anyone, so any card can take it",
+            "a rumour about it that hints at a card not on the board yet (don't pin it)",
+            "the whole card is the same in every case; never place it in the case (no signs, servants, or goals here)",
         ],
-        "components": {
-            "limit": [
-                "act in daylight",
-                "cross water, or a threshold",
-                "touch a named thing (iron, salt, ___)",
-                "lie",
-                "act without a willing human",
-                "be seen directly",
-            ],
-        },
+        "components": {},
         "rumour_chance": 0.0,
     },
 }

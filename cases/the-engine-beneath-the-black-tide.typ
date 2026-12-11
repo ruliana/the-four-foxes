@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Lighthouse Goes Dark", [The breakwater light fails for one night. At dawn the keeper is found on the gallery, soaked through though it never rained, humming. His log for the night is one line, written over and over.]),
     ("The Storm Out of Season", [A squall rises from flat calm in ten minutes: black cloud over green water, lightning striking the sea in one place again and again. When it passes, the water there is boiling, and something large is rising.]),
   ),
-  powers: (
-    ("The Deep Choir", [Something vast below the sea, heard as a hymn by sleepers and divers. It wants iron, light, and dreaming minds pulled down into the dark. It has no hands on land, only those who have heard it.]),
-    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
-    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
-  ),
+  powers: (deep-choir, storm-court, mnemonic-market),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

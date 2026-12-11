@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Search of the Pines", [Fifty men with lanterns and hounds comb the pines in lines, calling the boy's name, every night this week. Every one of them comes back with a different story: a light in a bog, a child laughing, a woman offering sweets on a sand road. Something is being carried through the woods ahead of them, always just out of sight.]),
     ("The Raid on the Still", [Federal revenue men hit a bootleg still deep in the cedar swamp before dawn. Halfway through the arrests a child screams from the trees, and one agent drops his rifle and runs and does not stop. The still's sugar sacks are stamped Sweetwater. Something smoked in the fire there, and the smell of it is on every man who came back.]),
   ),
-  powers: (
-    ("The Foundling Society", [A charitable society of matrons, trustees, and kind visitors that takes in lost and unwanted children. It wants to raise a generation that will never go home. It cannot keep a child who is claimed by name by someone who loves them.]),
-    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
-    ("The Cornerstone Lodge", [A builders' lodge of masons and architects that buries a price under every cornerstone it lays. It wants the whole country standing on foundations it owns. It has no power over anything built without its stone.]),
-  ),
+  powers: (foundling-society, mnemonic-market, cornerstone-lodge),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

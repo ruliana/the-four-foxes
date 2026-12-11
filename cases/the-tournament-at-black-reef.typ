@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Wireless Goes Silent", [At ten past two the island stops transmitting. The operator is found locked in from outside, unharmed, his code book burned in the stove and his hands black with ink.]),
     ("The Typhoon Night", [A storm closes the island; no launch can cross. Lightning strikes the arena flagpole three times in an hour. In the morning one of the fighters walks differently, speaks differently, and wins every bout.]),
   ),
-  powers: (
-    ("The Black Reef Syndicate", [A criminal combine of shipping clerks, bankers, and hired muscle behind honest-looking fronts. It wants narcotics, weapons, relics, and people moving through its hands, and everyone owing it. It never acts without a contract, and it honours every contract it signs.]),
-    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
-    ("The Foreign Occult Bureau", [A foreign state office of scholars, soldiers, and clerks with diplomatic papers, cataloguing every miracle and relic it can reach. It wants impossible things in its vaults, turned into state power. It cannot act openly on foreign soil: every move must be deniable.]),
-  ),
+  powers: (black-reef-syndicate, storm-court, foreign-occult-bureau),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

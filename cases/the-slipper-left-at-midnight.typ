@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Engagement Notice", [On Sunday the Times will print that Julian Delacorte is engaged to the girl from the ball. Nobody at the paper agrees who telephoned it in: a young man, an old woman, a girl with a cold. The typed copy that followed by messenger carries a thumbprint in silver paint.]),
     ("The Raid on the Card Party", [Prohibition agents break into Mrs. Tremont's bridge party halfway through the second rubber of games. Gin goes down the sink. A maid runs out of the area door below the street with something wrapped in a dish towel. Left on the card table is a black beaded evening bag like a thousand others, and not one guest will own it.]),
   ),
-  powers: (
-    ("The House of Midnight", [A society couture house that lends gowns, cars, names, and whole better lives, all due back at midnight. It wants every good name in the country on its books. It cannot reclaim a single thing before the clock strikes twelve.]),
-    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
-    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
-  ),
+  powers: (house-of-midnight, storm-court, mnemonic-market),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

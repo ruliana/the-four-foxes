@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Hearing Before the Judge", [On Monday the county judge will rule on who the girl belongs to. Three claimants have filed. A fourth set of papers arrived by post this morning, unsigned, with a lock of gold hair in a twist of tissue. The clerk saw the man who posted it only from behind, and swears he carried a hatbox.]),
     ("The Sleepwalker", [Every night the girl walks the house in her sleep and tries every bed in it. Mr. Ursell has rigged a flash camera on the landing. The photographic plates show her clearly, and in two of them a second figure at the end of the hall, seen from behind. Each morning there are wet footprints on the back stairs, larger than hers, going up only.]),
   ),
-  powers: (
-    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
-    ("The House of Midnight", [A society couture house that lends gowns, cars, names, and whole better lives, all due back at midnight. It wants every good name in the country on its books. It cannot reclaim a single thing before the clock strikes twelve.]),
-    ("The Foundling Society", [A charitable society of matrons, trustees, and kind visitors that takes in lost and unwanted children. It wants to raise a generation that will never go home. It cannot keep a child who is claimed by name by someone who loves them.]),
-  ),
+  powers: (mnemonic-market, house-of-midnight, foundling-society),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

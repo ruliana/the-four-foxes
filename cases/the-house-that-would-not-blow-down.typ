@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Auction Stopped Halfway", [The sheriff's forced sale of the two flattened lots is barely started when a bidder falls to the pavilion floor, coughing brick dust. Police clear the tent. Afterwards the cash box is short, and so is one deed. The last bidder anyone remembers was a man in a camel coat, which describes half the men there.]),
     ("Storm Flags for Saturday", [The weather bureau has run up storm warning flags for Saturday night. A surveyor's boy ran back from the dunes swearing the clouds were already turning in a slow ring, right over Juniper Lane, and that the wind smelled of struck matches. The sales office has called in every buyer to sign before the weekend.]),
   ),
-  powers: (
-    ("The Cornerstone Lodge", [A builders' lodge of masons and architects that buries a price under every cornerstone it lays. It wants the whole country standing on foundations it owns. It has no power over anything built without its stone.]),
-    ("The Foundling Society", [A charitable society of matrons, trustees, and kind visitors that takes in lost and unwanted children. It wants to raise a generation that will never go home. It cannot keep a child who is claimed by name by someone who loves them.]),
-    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
-  ),
+  powers: (cornerstone-lodge, foundling-society, storm-court),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

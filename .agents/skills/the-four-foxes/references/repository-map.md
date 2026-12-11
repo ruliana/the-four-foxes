@@ -12,6 +12,7 @@ Use this reference when you need structure, layout assumptions, or repo-wide fac
 - `game-master/gm-leaflet.typ` — GM-facing trifold about diceless play, scene framing, stakes, and improvisation
 - `game-master/case-board.typ` — the Case Board: a visible board of pins and strings that grows during play until the case is solved
 - `cases/*.typ` — case data (palette, cover text, seeds, premise, people/places/objects) passed to `case-leaflet`
+- `cases/_powers.typ` — the shared Power cards; cases list their Powers by name from here (skipped by the build because of the `_`)
 - `assets/` — generated portraits and other sheet-ready image assets
 - output PDFs are compiled next to each leaflet source file but are git-ignored; CI builds and publishes them
 - character sheets use a single `particulars-items` list under the heading **Personal Particulars**
