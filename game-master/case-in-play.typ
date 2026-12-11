@@ -115,7 +115,7 @@
 
     section-head("How to Read a Beat")
     numbered-item("#", stack(spacing: 0.62em, [What the foxes do, in the story.], board[What goes on the board.], why[The rule behind it.]), gap: 0.5em)
-    [Strings read _pin — label → pin_. A *loose end* is a pin with no strings. The limits: two strings per pin, two loose ends (three only if it fits).]
+    [Strings read _pin — label → pin_. A *loose end* is a pin with no strings. The limits: two strings per pin (three only when it makes sense), and never more than two loose ends.]
 
     section-head("The Seed")
     [The Wedding Seed from the case leaflet: the Runaway Bride, the Mott Street Wedding Hall, and the Jade Marriage Seal. The GM tells the players all three.]
@@ -198,7 +198,7 @@
       The players name the Magistrate, for the Storm Court: he bought the bride to finish a marriage under thunder and take her body, and burned the shop to drive her out. It matches. The twist was _the truth behind the truth._
     ])
     section-head("Close")
-    [Before dawn, the foxes climb the exchange roof with the seal in Larry's pocket. That scene is play, not example. The Storm Court, Lew Kwan's debts, and a bride with burned hands still have weight: they seed the next case.]
+    [Before dawn, the foxes climb the exchange roof with the seal in Larry's pocket. That scene is play, not example.]
     snapshot("The final board", ([The Bride — fled from → the Wedding Hall.], [The Jade Seal — was taken from → the Wedding Hall.], [Lew Kwan — paid a dowry for → the Bride.], [The Key — fits the black door in → the Herbalist Cellar.], [Lew Kwan — brokered the match for → the Magistrate.], [The Jade Seal — is hidden in → the Herbalist Cellar.], [The Magistrate — set → the Herb Shop Burned.], [The Storm Court — is waiting at → the Rooftop Storm Rite.],), [none.])
   },
   [Solve · Close · Beats 10–12],

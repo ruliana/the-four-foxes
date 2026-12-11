@@ -97,7 +97,7 @@
     set text(size: 8.75pt)
     section-head("Running a Case")
 
-    numbered-item(1, [*Seed.* Pin three things — a seed from a case leaflet, or your own. String two of them; the third is the first loose end. Tell the players all of it.], gap: 0.1em)
+    numbered-item(1, [*Seed.* Pin three things — a seed from a case leaflet, or your own. String two of them; the third is the first loose end: a pin with no strings. Tell the players all of it.], gap: 0.1em)
 
     v(0.1em)
     numbered-item(2, [*Dig.* The foxes follow leads in the story. What they hear of goes on as a pin. What they investigate gives a string. See inside.], gap: 0.1em)
@@ -112,7 +112,7 @@
     numbered-item(5, [*Solve.* When the players name who, what, and why and it matches the truth, the case is solved. A wrong accusation is a cost: the real culprit gets a move.], gap: 0.1em)
 
     v(0.1em)
-    numbered-item(6, [*Close.* The foxes act on the truth: confront, expose, prevent. Pins that still have weight — a Power, a survivor, a loose end — seed the next case.], gap: 0.1em)
+    numbered-item(6, [*Close.* The foxes act on the truth: confront, expose, prevent.], gap: 0.1em)
 
     section-head("Strings Are Facts")
     [Label every string with how two pins relate: _hired_, _fears_, _owns_, _witnessed_, _is hiding from_. Keep labels true but partial: _witnessed_ leaves room for a twist; _stabbed_ does not.]
@@ -143,7 +143,6 @@
     shape("Classic Mystery", "Person + Place + Event", ["Someone was somewhere when something happened."])
     shape("Hunt", "Person + Place + Object", ["Someone, somewhere, and the thing they are after."])
     shape("Tension", "Person + Person + Object", ["Two people want the same thing — or want it gone. The object can be a pure McGuffin: what it is matters less than who wants it."])
-    shape("Continuity", "Past pin + two new pins", ["A thread from before returns in a new form."])
   },
   [Pins · Seed Shapes · The Four Foxes],
 )
@@ -160,12 +159,12 @@
 
     section-head("When to String", icon-name: "string")
     note-item[*When the foxes investigate a pin* — go there, examine it, or ask someone about it — tell them a string: how that pin connects to another, or how two others connect.]
-    note-item[*A pin with two strings is full.* Investigating it pins something new instead, unconnected.]
+    note-item[*A pin with two strings is full,* unless a third makes sense. Investigating a full pin pins something new instead, unconnected.]
     note-item[*Particulars* always find something: a pin or a string. Reading a place gives events; reading a person gives people and motives; knowing old things gives objects and places. Sensing the occult pins something unnamed — what it is comes later.]
 
     section-head("Board Limits")
-    rule-item[*Strings per pin: 2 at most,* at either end of a string.]
-    rule-item[*Loose ends: 0–2.* Three only if it fits the story. Never four. At the limit, a new pin goes on already strung.]
+    rule-item[*Strings per pin: 2.* Three only when it makes sense. The limit holds at either end of a string.]
+    rule-item[*Loose ends: 0–2.* A loose end is a pin with no strings. Never three: at the limit, a new pin goes on already strung.]
   },
   [Your Board · When to Pin · When to String · Limits],
 )
