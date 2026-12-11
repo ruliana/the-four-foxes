@@ -56,7 +56,7 @@ Avoid vague labels like "sharp", "tough", "charming", or "observant" unless they
 
 Prefer:
 - "If sober and given enough time, he can tell exactly what recently happened in a place."
-- "He cannot win a fight unless one of his brothers is in danger."
+- "He cannot win a fight unless one of his siblings is in danger."
 - "When in a life-threatening situation, he can run as fast as an Olympic champion."
 
 Avoid:
