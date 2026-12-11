@@ -26,7 +26,7 @@ The five cases of an arc share five Powers. Each case has one home Power and hos
 | The Engine Beneath the Black Tide | The Deep Choir | The Storm Court, The Mnemonic Market |
 | The Tournament at Black Reef | The Black Reef Syndicate | The Storm Court, The Foreign Occult Bureau |
 
-A power card gives its goal and its motivation, both the same sentence in every case, then "Signs here:" with what people can see of it in this case. Never write what the power wants in this case: a case-specific want points at the solution, and the truth must come from the board. The motivation names the kinds of people, things and places that draw the power, broad enough that the GM can string it to any card. A new case must join the star without breaking the three-cases-per-power rule.
+A power card is identical in every case it appears in: what it is (its nature and who serves it), what it wants (its long-range goal), and one thing it cannot do. Never place a power in the case: no per-case wants, signs, servants, or "drawn to" lists. Those fix connections before the board is built, and a per-case want points at the solution. Where a power touches the case is decided on the board. A new case must join the star without breaking the three-cases-per-power rule.
 
 ### Arcs
 
@@ -43,16 +43,7 @@ Cases come in arcs of five. Each arc is one setting with its own five-Power star
 | The Slipper Left at Midnight (Cinderella) | The House of Midnight | The Storm Court, The Mnemonic Market |
 | The Sugar House in the Pines (Hansel and Gretel) | The Foundling Society | The Mnemonic Market, The Cornerstone Lodge |
 
-Power goals and motivations (the same two sentences in every case; then "Signs here:"):
-
-- The Storm Court: an exiled court of wind and thunder that wants living bodies to wear again. Drawn to promises, weddings, strong or failing bodies, oaths sworn under an open sky.
-- The Foreign Occult Bureau: a foreign state office that collects impossible things and turns awe into state power. Drawn to the unexplained and to witnesses who can be made to talk.
-- The Mnemonic Market: steals, bottles, and sells memory as alibi, leverage, and identity. Drawn to secrets, grief, and witnesses.
-- The Deep Choir: something below the sea that pulls iron, light, and dreaming minds downward. Drawn to the drowned, the sleepless, iron machines, anything back from the dark.
-- The Black Reef Syndicate: moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. Drawn to debts, cargo, and desperate people.
-- The Cornerstone Lodge: a builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. Drawn to foundations, deeds, and old bargains.
-- The House of Midnight: a society couture house that lends people better lives until midnight, and wants every good name in the country on its books. Drawn to ambition, vanity, and borrowed things.
-- The Foundling Society: a charitable society that takes in lost children, and wants to raise a generation that will never go home. Drawn to the lost, the orphaned, the unwanted, and family secrets about a child's origin.
+Power cards (the same text in every case): what it is, what it wants, one limit. The cards in `cases/*.typ` are the source; copy them exactly when a power joins a new case.
 
 A new arc borrows two Powers from an earlier arc so the arcs can share one campaign.
 
@@ -160,13 +151,14 @@ Avoid:
 
 ### Powers
 
-Powers should be written in terms of **goals** and **motivation**.
+Powers should be written in terms of **what they are** and **what they want**.
 
 Good power nodes answer:
-- what long-range force is in play?
+- what long-range force is in play, and who serves it?
 - what does it want, in the long run, across every case?
-- what draws it (kinds of people, things, places), broadly enough to connect to any card?
-- how does it show itself here, without saying what it is after here?
+- what is the one thing it cannot do?
+
+They never say where or how the power shows up in this case.
 
 Avoid:
 - too much lore

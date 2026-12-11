@@ -46,9 +46,9 @@
     ("The Raid on the Card Party", [Prohibition agents break into Mrs. Tremont's bridge party halfway through the second rubber of games. Gin goes down the sink. A maid runs out of the area door below the street with something wrapped in a dish towel. Left on the card table is a black beaded evening bag like a thousand others, and not one guest will own it.]),
   ),
   powers: (
-    ("The House of Midnight", [A society couture house that lends people better lives until midnight, and wants every good name in the country on its books. It is drawn to ambition, vanity, and borrowed things. Signs here: gowns, cars, and shoes that appear for one night and are never seen in any shop.]),
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: clocks that strike out of time, and thunder in January.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: guests who remember the ball differently every time they tell it.]),
+    ("The House of Midnight", [A society couture house that lends gowns, cars, names, and whole better lives, all due back at midnight. It wants every good name in the country on its books. It cannot reclaim a single thing before the clock strikes twelve.]),
+    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
+    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

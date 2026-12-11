@@ -129,9 +129,8 @@ def check(path):
         out.append(f"\n{section} ({len(cards)} cards)")
         openers, closers, phrases, lengths = Counter(), Counter(), Counter(), []
         if section == "powers":
-            # Goal and motivation are fixed sentences shared by every case;
-            # only the case's own "Signs here:" part can repeat by accident.
-            cards = [(name, body.split("Signs here:", 1)[-1]) for name, body in cards]
+            # Power cards are identical in every case by design.
+            continue
         for _, body in cards:
             ss = sentences(body)
             lengths.append(len(ss))

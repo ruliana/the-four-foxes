@@ -46,9 +46,9 @@
     ("The Airfield Transfer", [A sealed crate, two armed trucks, and a cargo aeroplane with its engines already running. Papers stamped by three governments. It leaves at first light, before anyone can ask what is inside.]),
   ),
   powers: (
-    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. It is drawn to the unexplained, and to anyone who has seen it. Signs here: a survey team digging where no ruins are marked, with army rifles and a diplomatic pouch.]),
-    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. It is drawn to debts, cargo, and desperate people. Signs here: antiquities dealers who suddenly have money, and crates that leave the city without papers.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: diggers who cannot remember the last day of the dig.]),
+    ("The Foreign Occult Bureau", [A foreign state office of scholars, soldiers, and clerks with diplomatic papers, cataloguing every miracle and relic it can reach. It wants impossible things in its vaults, turned into state power. It cannot act openly on foreign soil: every move must be deniable.]),
+    ("The Black Reef Syndicate", [A criminal combine of shipping clerks, bankers, and hired muscle behind honest-looking fronts. It wants narcotics, weapons, relics, and people moving through its hands, and everyone owing it. It never acts without a contract, and it honours every contract it signs.]),
+    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

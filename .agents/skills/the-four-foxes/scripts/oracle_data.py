@@ -194,27 +194,12 @@ NODES = {
     },
     "power": {
         "always": [
-            "one-sentence goal, the same in every case",
-            "motivation, the same in every case: the kinds of people, things and places that draw it, broad enough that any node could connect",
-            "Signs here: what people can see of it in this case; never what it wants here (a want solves the case)",
+            "what it is: its nature and the kind of people who serve it, the same in every case",
+            "what it wants: its long-range goal, the same in every case",
+            "one limit (below), the same in every case",
+            "never place it in the case: no signs, servants, or goals here; the board decides where it touches",
         ],
         "components": {
-            "face here": [
-                "a servant with a title",
-                "money and debts",
-                "a symptom people share",
-                "a rule people obey without knowing why",
-                "a building or a ruin",
-                "a rumour only",
-            ],
-            "pressure": [
-                "sets a deadline",
-                "escalates in public",
-                "recruits someone the foxes know",
-                "offers the foxes a deal",
-                "removes a person from the board",
-                "turns on a rival Power",
-            ],
             "limit": [
                 "act in daylight",
                 "cross water, or a threshold",

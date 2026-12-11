@@ -27,7 +27,7 @@
     ("Labour Seed", [The Laboratory Blackout + The Dynamo Basement + The Radium Heart Battery. Industrial secrecy and disposable workers. The question is not who escaped, but whether made things are allowed to refuse.]),
   ),
   crossovers: (
-    ("The Mnemonic Market", [Born here; also in _The Ark Beneath the Sand_ and _The Engine Beneath the Black Tide_, and in three cases of _The Long Winter_.]),
+    ("The Mnemonic Market", [Born here; also in _The Ark Beneath the Sand_ and _The Engine Beneath the Black Tide_, and in _The Long Winter_.]),
     ("The Foreign Occult Bureau", [From _The Ark Beneath the Sand_; also in _The Tournament at Black Reef_.]),
     ("The Deep Choir", [From _The Engine Beneath the Black Tide_; also in _Thunder Over Pell Street_.]),
   ),
@@ -46,9 +46,9 @@
     ("The Body in the Doorway", [A man shot twice in a doorway on Bleak Arcade. Under the skin of his wrist, where veins should be, there is fine copper wire. The body is taken away before the morgue can open its books.]),
   ),
   powers: (
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: the poor selling a year of memory for a dollar, and strangers who recall lives they never lived.]),
-    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. It is drawn to the unexplained, and to anyone who has seen it. Signs here: officers in civilian coats touring factories at night.]),
-    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. It is drawn to the drowned, the sleepless, and iron machines. Signs here: sleepers who dream of the same black water and walk toward the harbour.]),
+    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
+    ("The Foreign Occult Bureau", [A foreign state office of scholars, soldiers, and clerks with diplomatic papers, cataloguing every miracle and relic it can reach. It wants impossible things in its vaults, turned into state power. It cannot act openly on foreign soil: every move must be deniable.]),
+    ("The Deep Choir", [Something vast below the sea, heard as a hymn by sleepers and divers. It wants iron, light, and dreaming minds pulled down into the dark. It has no hands on land, only those who have heard it.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

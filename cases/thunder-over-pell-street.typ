@@ -27,7 +27,7 @@
     ("Occult Seed", [The Herbalist Cellar + The Magistrate in Exile + The Black-Lacquer Spectacles. A slow case of sealed doors, old scripts, and a court that should have died centuries ago.]),
   ),
   crossovers: (
-    ("The Storm Court", [Born here; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_, and in three cases of _The Long Winter_.]),
+    ("The Storm Court", [Born here; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_, and in _The Long Winter_.]),
     ("The Deep Choir", [From _The Engine Beneath the Black Tide_; also in _The Glass Men of Bleak Arcade_.]),
     ("The Black Reef Syndicate", [From _The Tournament at Black Reef_; also in _The Ark Beneath the Sand_.]),
   ),
@@ -46,9 +46,9 @@
     ("The Rooftop Storm Rite", [Above the telephone exchange, someone has set a wedding altar under open sky: red silk, two cups, an empty chair. The wind is rising off the river, and the storm is coming in early.]),
   ),
   powers: (
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: thunder out of a clear sky, lanterns that gutter all at once, and old men in the tea houses who stop talking when the wind rises.]),
-    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. It is drawn to the drowned, the sleepless, and iron machines. Signs here: men at the river docks humming the same hymn in their sleep.]),
-    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. It is drawn to debts, cargo, and desperate people. Signs here: paper on half the quarter's debts, and polite men who come round to collect.]),
+    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
+    ("The Deep Choir", [Something vast below the sea, heard as a hymn by sleepers and divers. It wants iron, light, and dreaming minds pulled down into the dark. It has no hands on land, only those who have heard it.]),
+    ("The Black Reef Syndicate", [A criminal combine of shipping clerks, bankers, and hired muscle behind honest-looking fronts. It wants narcotics, weapons, relics, and people moving through its hands, and everyone owing it. It never acts without a contract, and it honours every contract it signs.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

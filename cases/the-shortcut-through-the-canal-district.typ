@@ -46,9 +46,9 @@
     ("The Dance That Will Not End", [The Saturday dance at the Dreamland Ballroom runs past three because none of the girls want to walk home alone. A tall stranger in a grey coat with a fur collar has danced with half of them and asked each one, very politely, which way she usually walks.]),
   ),
   powers: (
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: a voice that is almost right, and blizzards off the lake out of a clear sky.]),
-    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. It is drawn to foundations, deeds, and old bargains. Signs here: a square-and-arch mark on the canal locks, and masons paid never to repair them.]),
-    ("The House of Midnight", [A society couture house that lends people better lives until midnight, and wants every good name in the country on its books. It is drawn to ambition, vanity, and borrowed things. Signs here: fine clothes in the wrong wardrobes, and old people who talk as if they used to be someone else.]),
+    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
+    ("The Cornerstone Lodge", [A builders' lodge of masons and architects that buries a price under every cornerstone it lays. It wants the whole country standing on foundations it owns. It has no power over anything built without its stone.]),
+    ("The House of Midnight", [A society couture house that lends gowns, cars, names, and whole better lives, all due back at midnight. It wants every good name in the country on its books. It cannot reclaim a single thing before the clock strikes twelve.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

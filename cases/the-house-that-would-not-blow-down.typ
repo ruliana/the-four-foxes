@@ -46,9 +46,9 @@
     ("Storm Flags for Saturday", [The weather bureau has run up storm warning flags for Saturday night. A surveyor's boy ran back from the dunes swearing the clouds were already turning in a slow ring, right over Juniper Lane, and that the wind smelled of struck matches. The sales office has called in every buyer to sign before the weekend.]),
   ),
   powers: (
-    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. It is drawn to foundations, deeds, and old bargains. Signs here: a square-and-arch mark on the oldest stones in town, and houses that fall when they ought to stand.]),
-    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. It is drawn to the lost, the unwanted, and family secrets. Signs here: grown men who still call a matron "Mother," and records that go missing.]),
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: a gale that has blown at one door all winter.]),
+    ("The Cornerstone Lodge", [A builders' lodge of masons and architects that buries a price under every cornerstone it lays. It wants the whole country standing on foundations it owns. It has no power over anything built without its stone.]),
+    ("The Foundling Society", [A charitable society of matrons, trustees, and kind visitors that takes in lost and unwanted children. It wants to raise a generation that will never go home. It cannot keep a child who is claimed by name by someone who loves them.]),
+    ("The Storm Court", [An exiled court of wind and thunder: princes, magistrates, and servants who lost their bodies centuries ago and now travel inside storms. It wants living bodies to wear again, and a throne on dry land. It cannot cross a threshold unless someone inside invites it.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

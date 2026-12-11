@@ -46,9 +46,9 @@
     ("The Raid on the Still", [Federal revenue men hit a bootleg still deep in the cedar swamp before dawn. Halfway through the arrests a child screams from the trees, and one agent drops his rifle and runs and does not stop. The still's sugar sacks are stamped Sweetwater. Something smoked in the fire there, and the smell of it is on every man who came back.]),
   ),
   powers: (
-    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. It is drawn to the lost, the unwanted, and family secrets. Signs here: forty well-fed children who never ask to go home.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: homesick children who stop being homesick overnight.]),
-    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. It is drawn to foundations, deeds, and old bargains. Signs here: an old furnace relined with new brick, and a fire nobody is allowed to let go out.]),
+    ("The Foundling Society", [A charitable society of matrons, trustees, and kind visitors that takes in lost and unwanted children. It wants to raise a generation that will never go home. It cannot keep a child who is claimed by name by someone who loves them.]),
+    ("The Mnemonic Market", [A trade with no premises: brokers, bottlers, and buyers who draw memory out of people and sell it in stoppered glass. It wants memory as alibi, leverage, and identity, and everyone's past for sale. It can only take a memory from someone asleep, drunk, or willing.]),
+    ("The Cornerstone Lodge", [A builders' lodge of masons and architects that buries a price under every cornerstone it lays. It wants the whole country standing on foundations it owns. It has no power over anything built without its stone.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────
