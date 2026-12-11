@@ -160,7 +160,9 @@
     section-head("When to String", icon-name: "string")
     note-item[*When the foxes investigate a pin* — go there, examine it, or ask someone about it — tell them a string: how that pin connects to another, or how two others connect.]
     note-item[*A pin with two strings is full,* unless a third makes sense. Investigating a full pin pins something new instead, unconnected.]
-    note-item[*Particulars* always find something: a pin or a string. Reading a place gives events; reading a person gives people and motives; knowing old things gives objects and places. Sensing the occult pins something unnamed — what it is comes later.]
+    note-item[*Each way of looking gives one clue, or nothing.* A search, a question, a Particular: one pin or one string at most. A method with nothing to work on finds nothing — old-things lore where nothing is old.]
+    note-item[*When a pin has given its all,* say so plainly: there is nothing else to find here, however hard they look. That is your call, not a count of strings. It keeps the case moving.]
+    note-item[*Particulars* find what is there: a pin or a string. Reading a place gives events; reading a person gives people and motives; knowing old things gives objects and places. Sensing the occult pins something unnamed — what it is comes later.]
 
     section-head("Board Limits")
     rule-item[*Strings per pin: 2.* Three only when it makes sense. The limit holds at either end of a string.]
