@@ -371,3 +371,37 @@ main {
 @media (prefers-reduced-motion: reduce) {
   .door__glass::after { animation: none; display: none; }
 }
+
+/* ── Arcs: five cases that share one setting and five Powers ───────── */
+
+.arc {
+  margin-top: 2.4rem;
+  padding: 1.4rem clamp(1rem, 3vw, 2rem) 2.4rem;
+  border: 1px solid rgb(209 169 72 / .35);
+  border-radius: 4px;
+  background: rgb(0 0 0 / .16);
+  box-shadow: inset 0 0 0 4px rgb(0 0 0 / .12);
+}
+.arc + .arc { margin-top: 3rem; }
+
+.arc__label {
+  margin: 0;
+  font: .85rem/1.2 var(--typed);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: rgb(234 223 200 / .7);
+}
+
+.arc__title {
+  margin: .35rem 0 0;
+  font: 400 var(--step-1)/1.15 var(--deco);
+  letter-spacing: .03em;
+  color: var(--gilt);
+}
+
+.arc__note {
+  max-width: 38rem;
+  margin: .5rem 0 3rem;
+  font-style: italic;
+  color: rgb(234 223 200 / .78);
+}

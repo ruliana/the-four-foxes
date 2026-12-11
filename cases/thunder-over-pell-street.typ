@@ -27,7 +27,7 @@
     ("Occult Seed", [The Herbalist Cellar + The Magistrate in Exile + The Black-Lacquer Spectacles. A slow case of sealed doors, old scripts, and a court that should have died centuries ago.]),
   ),
   crossovers: (
-    ("The Storm Court", [Born here; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_.]),
+    ("The Storm Court", [Born here; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_, and in three cases of _The Long Winter_.]),
     ("The Deep Choir", [From _The Engine Beneath the Black Tide_; also in _The Glass Men of Bleak Arcade_.]),
     ("The Black Reef Syndicate", [From _The Tournament at Black Reef_; also in _The Ark Beneath the Sand_.]),
   ),
