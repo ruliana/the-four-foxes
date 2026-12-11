@@ -37,6 +37,15 @@ About 50–70 words per card. A card never maps connections to other cards; the 
 - **Object** — what it is, size and material; one traceable mark (maker, inscription, owner, damage); what people say about it, as rumour.
 - **Event** — a full-sentence snapshot: who, where, what went wrong, what is left behind. No causes or chronology.
 
+### Node oracle (optional)
+
+`scripts/oracle.py` gives the components for a card, never its content, and keeps cards in one case from sharing one shape. Use it for any card that needs a push; skip it for the rest.
+
+- `python3 .agents/skills/the-four-foxes/scripts/oracle.py person --case <case-slug>` prints one card spec (node types: person, place, object, event, power; `--count N` for several).
+- Picks are dealt without repeats per case and saved in `.oracle/<case-slug>.json` (git-ignored); `reset --case <case-slug>` forgets them.
+- `oracle.py check cases/<case>.typ` reports repetition in a finished leaflet: phrases on most cards, repeated sentence openers, every card ending the same way.
+- Cards leave open ends for the board: People show what they *seem* to want; Events leave unnamed people, objects or places; rumours hint at nodes not on the board yet.
+
 Avoid the "four nouns, then three adjectives" formula ("Narrow, public, and perfect for…"). If a card would still work after swapping its case's setting words, it is too generic.
 
 ## Default jobs of case content
