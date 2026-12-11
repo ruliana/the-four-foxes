@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -20,14 +21,14 @@
   use-when:    [Use it for rain-soaked noir, a manhunt with a conscience, and the question of who counts as a person.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
-  seeds-intro: [Three cards start a case. Pick a different three and the same rain falls on a different mystery.],
+  seeds-intro: [Any three cards start a case. A different three, a different mystery.],
   seeds: (
     ("Manhunt Seed", [The Copy Hunter + Bleak Arcade + The Celluloid Identity Card. Fugitives in the rain and a hunter on their heels. Sooner or later the foxes must decide whose side the agency is on.]),
     ("Memory Seed", [The Runaway Chorus Girl + The Photographic Studio + The Wax Memory Cylinder. A sad case of stolen pasts and invented love, where someone's childhood was bought at auction and someone else wants it back.]),
     ("Labour Seed", [The Laboratory Blackout + The Dynamo Basement + The Radium Heart Battery. Industrial secrecy and disposable workers. The question is not who escaped, but whether made things are allowed to refuse.]),
   ),
   crossovers: (
-    ("The Mnemonic Market", [Born here; also in _The Ark Beneath the Sand_ and _The Engine Beneath the Black Tide_, and in three cases of _The Long Winter_.]),
+    ("The Mnemonic Market", [Born here; also in _The Ark Beneath the Sand_ and _The Engine Beneath the Black Tide_, and in _The Long Winter_.]),
     ("The Foreign Occult Bureau", [From _The Ark Beneath the Sand_; also in _The Tournament at Black Reef_.]),
     ("The Deep Choir", [From _The Engine Beneath the Black Tide_; also in _Thunder Over Pell Street_.]),
   ),
@@ -45,11 +46,7 @@
     ("The Memory Auction", [A hotel ballroom after midnight, bidders raising paddles for wax phonograph cylinders. Lot 14 is "A happy childhood, Ohio, with dog." It sells for the price of a house. Someone in the back row is weeping.]),
     ("The Body in the Doorway", [A man shot twice in a doorway on Bleak Arcade. Under the skin of his wrist, where veins should be, there is fine copper wire. The body is taken away before the morgue can open its books.]),
   ),
-  powers: (
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: the copies' memories were bought from real people. The Market wants them back, because some of those memories are evidence.]),
-    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. Here: a soldier who can be built to order, does not need to eat, and will never live long enough to retire.]),
-    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. Here: the copies all dream of the same black water, and some of them walk toward the harbour in their sleep.]),
-  ),
+  powers: (mnemonic-market, foreign-occult-bureau, deep-choir),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

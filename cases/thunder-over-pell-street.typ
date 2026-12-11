@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -27,7 +28,7 @@
     ("Occult Seed", [The Herbalist Cellar + The Magistrate in Exile + The Black-Lacquer Spectacles. A slow case of sealed doors, old scripts, and a court that should have died centuries ago.]),
   ),
   crossovers: (
-    ("The Storm Court", [Born here; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_, and in three cases of _The Long Winter_.]),
+    ("The Storm Court", [Born here; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_, and in _The Long Winter_.]),
     ("The Deep Choir", [From _The Engine Beneath the Black Tide_; also in _The Glass Men of Bleak Arcade_.]),
     ("The Black Reef Syndicate", [From _The Tournament at Black Reef_; also in _The Ark Beneath the Sand_.]),
   ),
@@ -45,11 +46,7 @@
     ("The Herb Shop Burned", [Fire guts a shop full of dried roots and porcelain jars before dawn. The firemen find no body, but the cellar door was locked from the inside.]),
     ("The Rooftop Storm Rite", [Above the telephone exchange, someone has set a wedding altar under open sky: red silk, two cups, an empty chair. The wind is rising off the river, and the storm is coming in early.]),
   ),
-  powers: (
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. Here: one marriage completed under thunder before dawn, and one of its courtiers walks the quarter in flesh, with a title and servants.]),
-    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. Here: it hates the Storm Court as the sea hates the sky. Men at the river docks have started humming the same hymn in their sleep.]),
-    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. Here: it holds the paper on half the quarter's debts, and wants the tongs paying, quiet, and owing it more after tonight.]),
-  ),
+  powers: (storm-court, deep-choir, black-reef-syndicate),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

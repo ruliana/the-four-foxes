@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -27,9 +28,9 @@
     ("Foundling Seed", [The Matron + St. Hubert's Home for Foundlings + The Foundling Token. A slow case about an old fire, a fourth boy, and a charity that keeps very careful books.]),
   ),
   crossovers: (
-    ("The Cornerstone Lodge", [Born here; also in _The Wolf in Grandmother's Bed_ and _The Sugar House in the Pines_.]),
+    ("The Cornerstone Lodge", [Born here; also in _The Shortcut Through the Canal District_ and _The Sugar House in the Pines_.]),
     ("The Foundling Society", [From _The Sugar House in the Pines_; also in _The Sleeper in the Little Bed_.]),
-    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Wolf in Grandmother's Bed_ and _The Slipper Left at Midnight_.]),
+    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Shortcut Through the Canal District_ and _The Slipper Left at Midnight_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Auction Stopped Halfway", [The sheriff's forced sale of the two flattened lots is barely started when a bidder falls to the pavilion floor, coughing brick dust. Police clear the tent. Afterwards the cash box is short, and so is one deed. The last bidder anyone remembers was a man in a camel coat, which describes half the men there.]),
     ("Storm Flags for Saturday", [The weather bureau has run up storm warning flags for Saturday night. A surveyor's boy ran back from the dunes swearing the clouds were already turning in a slow ring, right over Juniper Lane, and that the wind smelled of struck matches. The sales office has called in every buyer to sign before the weekend.]),
   ),
-  powers: (
-    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. Here: two houses on Juniper Lane went up without a Lodge stone, and fell. The third did not. The Lodge wants what lies under it kept there.]),
-    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. Here: it raised the three brothers and paid for their first tools. Now it wants back a child it says they took with them when they left.]),
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. Here: it was promised a body under this roof long ago, and refused. It has been blowing at one door all winter, and the Court never forgets a refusal.]),
-  ),
+  powers: (cornerstone-lodge, foundling-society, storm-court),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

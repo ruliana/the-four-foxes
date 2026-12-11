@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -27,8 +28,8 @@
     ("Bargain Seed", [The Couturière + The Salon of Madame Marraine + The Gold Watch Key. A slow case about what was lent for one night, and who has to pay it back.]),
   ),
   crossovers: (
-    ("The House of Midnight", [Born here; also in _The Wolf in Grandmother's Bed_ and _The Sleeper in the Little Bed_.]),
-    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Wolf in Grandmother's Bed_ and _The House That Would Not Blow Down_.]),
+    ("The House of Midnight", [Born here; also in _The Shortcut Through the Canal District_ and _The Sleeper in the Little Bed_.]),
+    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Shortcut Through the Canal District_ and _The House That Would Not Blow Down_.]),
     ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Sleeper in the Little Bed_ and _The Sugar House in the Pines_.]),
   ),
 
@@ -45,11 +46,7 @@
     ("The Engagement Notice", [On Sunday the Times will print that Julian Delacorte is engaged to the girl from the ball. Nobody at the paper agrees who telephoned it in: a young man, an old woman, a girl with a cold. The typed copy that followed by messenger carries a thumbprint in silver paint.]),
     ("The Raid on the Card Party", [Prohibition agents break into Mrs. Tremont's bridge party halfway through the second rubber of games. Gin goes down the sink. A maid runs out of the area door below the street with something wrapped in a dish towel. Left on the card table is a black beaded evening bag like a thousand others, and not one guest will own it.]),
   ),
-  powers: (
-    ("The House of Midnight", [A society couture house that lends people better lives until midnight, and wants every good name in the country on its books. Here: the gown, the car, and the slippers were lent until twelve. One slipper never came back. The House wants it, or something worth more.]),
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. Here: a wedding promised to it in this family a generation ago was never finished. It wants the heir married under thunder by Twelfth Night, to any girl.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: someone's memory of that last dance is for sale. Whoever buys it can tell the heir what only she could know.]),
-  ),
+  powers: (house-of-midnight, storm-court, mnemonic-market),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

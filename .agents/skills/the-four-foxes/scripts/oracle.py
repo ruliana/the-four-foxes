@@ -128,6 +128,9 @@ def check(path):
             continue
         out.append(f"\n{section} ({len(cards)} cards)")
         openers, closers, phrases, lengths = Counter(), Counter(), Counter(), []
+        if section == "powers":
+            # Power cards are identical in every case by design.
+            continue
         for _, body in cards:
             ss = sentences(body)
             lengths.append(len(ss))

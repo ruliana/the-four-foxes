@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Desert Dig", [Foreign surveyors break into a painted chamber at dusk, under their own flag. The local workmen drop their tools and walk away without their pay. Under the sand, something has started to hum.]),
     ("The Airfield Transfer", [A sealed crate, two armed trucks, and a cargo aeroplane with its engines already running. Papers stamped by three governments. It leaves at first light, before anyone can ask what is inside.]),
   ),
-  powers: (
-    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. Here: the chest, carried home under armed escort and opened before the right audience.]),
-    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. Here: the antiquities routes out of the desert city, and a buyer in New York who has already paid half.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: what the diggers saw when the chamber opened. One man's memory of that moment is worth more than gold, and easier to smuggle.]),
-  ),
+  powers: (foreign-occult-bureau, black-reef-syndicate, mnemonic-market),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

@@ -15,7 +15,7 @@
 // title-size:       auto (fit to panel width) or a length to force a size
 // tone:             array of content
 // seeds, events,
-// powers:           array of ("Name", [text]) pairs → cards
+// powers:           three cards from cases/_powers.typ, e.g. (storm-court, deep-choir, black-reef-syndicate)
 // crossovers:       array of ("Name", [text]) pairs → closing line on the matching power card
 // people, places,
 // objects:          array of ("Name", [text]) pairs → node headings

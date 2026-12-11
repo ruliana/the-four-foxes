@@ -26,7 +26,7 @@ The five cases of an arc share five Powers. Each case has one home Power and hos
 | The Engine Beneath the Black Tide | The Deep Choir | The Storm Court, The Mnemonic Market |
 | The Tournament at Black Reef | The Black Reef Syndicate | The Storm Court, The Foreign Occult Bureau |
 
-A power entry gives its goal everywhere (same sentence in all three cases), then "Here:" and what it wants in this case. A new case must join the star without breaking the three-cases-per-power rule.
+A power card is identical in every case it appears in: what it is (its nature and who serves it), what it wants (its long-range goal), what it offers people (open to anyone, so any card can take it), and a rumour that hints at a card not on the board yet. Never place a power in the case: no per-case wants, signs, servants, or "drawn to" lists. Those fix connections before the board is built, and a per-case want points at the solution. Where a power touches the case is decided on the board. A new case must join the star without breaking the three-cases-per-power rule.
 
 ### Arcs
 
@@ -37,17 +37,13 @@ Cases come in arcs of five. Each arc is one setting with its own five-Power star
 
 | Case (tale) | Leads with | Hosts |
 |---|---|---|
-| The Wolf in Grandmother's Bed (Red Riding Hood) | The Storm Court (borrowed) | The Cornerstone Lodge, The House of Midnight |
+| The Shortcut Through the Canal District (Red Riding Hood, figuratively) | The Storm Court (borrowed) | The Cornerstone Lodge, The House of Midnight |
 | The Sleeper in the Little Bed (Goldilocks) | The Mnemonic Market (borrowed) | The House of Midnight, The Foundling Society |
 | The House That Would Not Blow Down (Three Little Pigs) | The Cornerstone Lodge | The Foundling Society, The Storm Court |
 | The Slipper Left at Midnight (Cinderella) | The House of Midnight | The Storm Court, The Mnemonic Market |
 | The Sugar House in the Pines (Hansel and Gretel) | The Foundling Society | The Mnemonic Market, The Cornerstone Lodge |
 
-Arc II's new Power goals (same sentence in every case):
-
-- The Cornerstone Lodge: a builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns.
-- The House of Midnight: a society couture house that lends people better lives until midnight, and wants every good name in the country on its books.
-- The Foundling Society: a charitable society that takes in lost children, and wants to raise a generation that will never go home.
+Power cards live in `cases/_powers.typ`, one card per Power: what it is, what it wants, its offer, a rumour. A case lists its three Powers by name (`powers: (storm-court, deep-choir, black-reef-syndicate)`), home Power first; edit a Power there, never in a case file.
 
 A new arc borrows two Powers from an earlier arc so the arcs can share one campaign.
 
@@ -155,12 +151,15 @@ Avoid:
 
 ### Powers
 
-Powers should be written in terms of **goals**.
+Powers should be written in terms of **what they are** and **what they want**.
 
 Good power nodes answer:
-- what long-range force is in play?
-- what does it want?
-- why does it persist beyond one case?
+- what long-range force is in play, and who serves it?
+- what does it want, in the long run, across every case?
+- what does it offer people, and what is the catch?
+- what rumour about it points at something not on the board yet?
+
+They never say where or how the power shows up in this case.
 
 Avoid:
 - too much lore

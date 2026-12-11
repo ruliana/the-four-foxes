@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -29,7 +30,7 @@
   crossovers: (
     ("The Foundling Society", [Born here; also in _The House That Would Not Blow Down_ and _The Sleeper in the Little Bed_.]),
     ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Sleeper in the Little Bed_ and _The Slipper Left at Midnight_.]),
-    ("The Cornerstone Lodge", [From _The House That Would Not Blow Down_; also in _The Wolf in Grandmother's Bed_.]),
+    ("The Cornerstone Lodge", [From _The House That Would Not Blow Down_; also in _The Shortcut Through the Canal District_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
@@ -45,11 +46,7 @@
     ("The Search of the Pines", [Fifty men with lanterns and hounds comb the pines in lines, calling the boy's name, every night this week. Every one of them comes back with a different story: a light in a bog, a child laughing, a woman offering sweets on a sand road. Something is being carried through the woods ahead of them, always just out of sight.]),
     ("The Raid on the Still", [Federal revenue men hit a bootleg still deep in the cedar swamp before dawn. Halfway through the arrests a child screams from the trees, and one agent drops his rifle and runs and does not stop. The still's sugar sacks are stamped Sweetwater. Something smoked in the fire there, and the smell of it is on every man who came back.]),
   ),
-  powers: (
-    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. Here: the sugar house is its finest home: forty well-fed children who never ask to leave. It wants every lost child in the Barrens, and does not always wait.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: a homesick child's memory of home is its best stock, sold to the lonely and the rich. Some were sold before the children went missing.]),
-    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. Here: its masons relined the old furnace oven for the sugar house and laid a price in its hearth. It wants that oven lit all winter.]),
-  ),
+  powers: (foundling-society, mnemonic-market, cornerstone-lodge),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (

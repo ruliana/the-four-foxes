@@ -4,6 +4,7 @@
 // Layout and print instructions live in ../_case-template.typ.
 
 #import "../_case-template.typ": case-leaflet
+#import "_powers.typ": *
 
 #show: case-leaflet.with(
   // ── Colour palette ───────────────────────────────────────────────────────
@@ -28,7 +29,7 @@
   ),
   crossovers: (
     ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Slipper Left at Midnight_ and _The Sugar House in the Pines_.]),
-    ("The House of Midnight", [From _The Slipper Left at Midnight_; also in _The Wolf in Grandmother's Bed_.]),
+    ("The House of Midnight", [From _The Slipper Left at Midnight_; also in _The Shortcut Through the Canal District_.]),
     ("The Foundling Society", [From _The Sugar House in the Pines_; also in _The House That Would Not Blow Down_.]),
   ),
 
@@ -45,11 +46,7 @@
     ("The Hearing Before the Judge", [On Monday the county judge will rule on who the girl belongs to. Three claimants have filed. A fourth set of papers arrived by post this morning, unsigned, with a lock of gold hair in a twist of tissue. The clerk saw the man who posted it only from behind, and swears he carried a hatbox.]),
     ("The Sleepwalker", [Every night the girl walks the house in her sleep and tries every bed in it. Mr. Ursell has rigged a flash camera on the landing. The photographic plates show her clearly, and in two of them a second figure at the end of the hall, seen from behind. Each morning there are wet footprints on the back stairs, larger than hers, going up only.]),
   ),
-  powers: (
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: a whole life was emptied out of the girl in one night and sold on. The Market wants her kept empty until the buyer has finished using what she was.]),
-    ("The House of Midnight", [A society couture house that lends people better lives until midnight, and wants every good name in the country on its books. Here: the girl's frock is from its winter collection, lent, not sold. Her midnight is long past, and the House is owed.]),
-    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. Here: it says the girl was one of its children and has the paper to prove it. It wants her back before she remembers anything that disagrees.]),
-  ),
+  powers: (mnemonic-market, house-of-midnight, foundling-society),
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (
