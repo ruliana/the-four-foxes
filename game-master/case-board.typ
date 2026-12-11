@@ -4,7 +4,7 @@
 // Print formats, fold instructions and panel geometry live in ../_print.typ.
 //
 // Page 1 — outside:  FLAP: running a case | BACK: agency mark + verses | COVER: title + the board
-// Page 2 — inside:   PINS + seed shapes | HOW THE BOARD GROWS + limits + example | THE GM'S NOTEBOOK + twists
+// Page 2 — inside:   PINS + seed shapes | YOUR BOARD + when to pin / string + limits | EXAMPLE + twists
 
 #import "../_style.typ": *
 
@@ -39,7 +39,7 @@
       #v(0.5em)
       #deco-rule(length: 60%)
       #v(0.5em)
-      #text(font: display-font, size: 11pt, fill: dim, style: "italic")["Pins, string, and a notebook of secrets."]
+      #text(font: display-font, size: 11pt, fill: dim, style: "italic")["Pins, string, and the GM's secrets."]
       #v(0.9em)
       // A tiny board: three pins, two strings.
       #box(width: 46mm, height: 24mm, {
@@ -58,9 +58,9 @@
     [
       #set text(size: 8.4pt)
       #set par(leading: 0.5em, justify: true)
-      Every case is pinned to a board on the table, in plain sight: people,
-      places, objects, and events, joined by string. It starts with three
-      pins. It grows every time the foxes dig.
+      Every case grows on a board that only the GM sees: people, places,
+      objects, events, and powers, pinned up and joined by string. It starts
+      with three pins. It grows every time the foxes dig.
 
       #v(0.45em)
 
@@ -70,9 +70,8 @@
 
       #v(0.45em)
 
-      The GM keeps a second board in a private notebook, always a few
-      strings ahead. The public one shows what the foxes know. The private
-      one shows what is waiting for them.
+      The players keep their own notes, any way they like. The board is
+      where the GM keeps what is true.
     ]
   },
   [The Four Foxes Detective Agency · 1926],
@@ -86,7 +85,7 @@
         _Every fact rules something out._\
         _The truth is found in the strings_\
         _before anyone knows it is there._],
-    [_The board remembers what you found._\
+    [_What you were told stays told._\
         _The case does not wait for you._],
   )),
   [Diceless Roleplaying · 1926],
@@ -98,16 +97,16 @@
     set text(size: 8.75pt)
     section-head("Running a Case")
 
-    numbered-item(1, [*Seed.* Pin three things — a seed from a case leaflet, or your own. String two of them; the third is the first loose end.], gap: 0.1em)
+    numbered-item(1, [*Seed.* Pin three things — a seed from a case leaflet, or your own. String two of them; the third is the first loose end. Tell the players all of it.], gap: 0.1em)
 
     v(0.1em)
-    numbered-item(2, [*Dig.* The foxes investigate in the story. Every lead they follow reveals one of your hidden strings, pins something new, or strings two pins together.], gap: 0.1em)
+    numbered-item(2, [*Dig.* The foxes follow leads in the story. What they hear of goes on as a pin. What they investigate gives a string. See inside.], gap: 0.1em)
 
     v(0.1em)
-    numbered-item(3, [*Push back.* When the foxes pay a cost or the scene stalls, the case moves without them: pin an event — a theft, a death, a warning — and string it to the board.], gap: 0.1em)
+    numbered-item(3, [*Push back.* When the foxes pay a cost or the scene stalls, the case moves without them: add one pin or one string, never both. Events work best — a theft, a death, a warning. Always telegraph it: a threat nobody notices is not a threat.], gap: 0.1em)
 
     v(0.1em)
-    numbered-item(4, [*Settle.* Once the board points somewhere — often at the first crossroads — decide the truth in secret, or the twist behind it: who, what, and why. It must fit every string. From then on, new strings lead toward it.], gap: 0.1em)
+    numbered-item(4, [*Settle.* When you can name a who, what, and why that fits every string you have told, settle the truth in secret — or the twist behind it. From then on, new strings lead toward it.], gap: 0.1em)
 
     v(0.1em)
     numbered-item(5, [*Solve.* When the players name who, what, and why and it matches the truth, the case is solved. A wrong accusation is a cost: the real culprit gets a move.], gap: 0.1em)
@@ -116,8 +115,8 @@
     numbered-item(6, [*Close.* The foxes act on the truth: confront, expose, prevent. Pins that still have weight — a Power, a survivor, a loose end — seed the next case.], gap: 0.1em)
 
     section-head("Strings Are Facts")
-    [Label every string with how two pins relate: _hired_, _fears_, _owns_, _witnessed_, _is hiding from_.]
-    callout(label: "The one hard rule", [Once written — on the board or in your notebook — a string is true and stays true. Anything you invent later must fit every string.])
+    [Label every string with how two pins relate: _hired_, _fears_, _owns_, _witnessed_, _is hiding from_. Keep labels true but partial: _witnessed_ leaves room for a twist; _stabbed_ does not.]
+    callout(label: "The one hard rule", [Once you tell the players a string, it is true and stays true. Strings you have not told yet are yours to change. Anything you invent must fit every string they have heard.])
   },
   [Running a Case · Strings Are Facts],
 )
@@ -149,139 +148,57 @@
   [Pins · Seed Shapes · The Four Foxes],
 )
 
-// Page 2 · centre column ─── HOW THE BOARD GROWS
+// Page 2 · centre column ─── WHEN TO PIN, WHEN TO STRING
 #let panel-grow = panelled(
   {
-    section-head("How the Board Grows", icon-name: "string")
-    note-item[*Investigation* — the foxes go somewhere, ask someone, examine something. Answer with a string to a pin already on the board when you can; pin something new when you can't. It costs what the story costs: time, exposure, position.]
-    note-item[*Particulars* — when a Particular finds something out, it always yields a string. Each pulls its own kind of thread: reading a place gives events, reading a person gives people and motives, sensing the occult gives Powers, knowing old things gives objects and places.]
-    note-item[*Pressure* — paid costs and stalled scenes pin events. The case does not wait.]
+    section-head("Your Board", icon-name: "lens")
+    [Only you see the board. Pin what the case needs: the cards in its case leaflet, plus anyone the players decide matters. Leave the rest out. The players' theories may turn out true on the board, or not.]
+
+    section-head("When to Pin", icon-name: "pin")
+    note-item[*The first time the players hear of something,* pin it, with no strings: a name in a letter, a rumour in a bar, the stranger an event card leaves unnamed.]
+    note-item[*Heard of during an investigation?* It still goes on unconnected — unless a string fits the story.]
+
+    section-head("When to String", icon-name: "string")
+    note-item[*When the foxes investigate a pin* — go there, examine it, or ask someone about it — tell them a string: how that pin connects to another, or how two others connect.]
+    note-item[*A pin with two strings is full.* Investigating it pins something new instead, unconnected.]
+    note-item[*Particulars* always find something: a pin or a string. Reading a place gives events; reading a person gives people and motives; knowing old things gives objects and places. Sensing the occult pins something unnamed — what it is comes later.]
 
     section-head("Board Limits")
-    rule-item[*Loose ends: 0–2.* Too many and the case loses its shape.]
-    rule-item[*Strings per pin: 1–2.* Three is a crossroads. Four never happens.]
-    rule-item[*When pins are full,* pin a new loose end.]
-
-    section-head("Example")
-    let _nw = 32mm
-    let _nh = 9mm
-    let _gh = 16mm
-    let _gv = 10mm
-    let _paper = rgb("f2f0ee")
-
-    let _n(t, nm) = block(width: _nw + 0.8mm, height: _nh + 0.8mm)[
-      #place(top + left, dx: 0.45mm, dy: 0.35mm)[
-        #box(
-          width: _nw,
-          height: _nh,
-          fill: _paper,
-          stroke: 0.28pt + dark-accent,
-          radius: 1.9pt,
-        )[]
-      ]
-      #place(top + left, dx: 0mm, dy: 0mm)[
-        #box(
-          width: _nw,
-          height: _nh,
-          fill: none,
-          stroke: 0.42pt + dark-accent,
-          radius: 1.35pt,
-        )[]
-      ]
-      #place(top + left, dx: 2.2mm, dy: 1.05mm)[
-        #text(size: 5.8pt, fill: dim, tracking: 0.7pt)[#upper(t)]
-        #linebreak()
-        #text(size: 7.8pt, fill: text-col)[#nm]
-      ]
-    ]
-    let _f(t, nm) = block(width: _nw + 0.8mm, height: _nh + 0.8mm)[
-      #place(top + left, dx: 0.45mm, dy: 0.35mm)[
-        #box(
-          width: _nw,
-          height: _nh,
-          fill: white,
-          stroke: (paint: dim, dash: "dashed", thickness: 0.24pt),
-          radius: 1.9pt,
-        )[]
-      ]
-      #place(top + left, dx: 0mm, dy: 0mm)[
-        #box(
-          width: _nw,
-          height: _nh,
-          fill: none,
-          stroke: (paint: dim, dash: "dashed", thickness: 0.42pt),
-          radius: 1.35pt,
-        )[]
-      ]
-      #place(top + left, dx: 2.2mm, dy: 1.05mm)[
-        #text(size: 5.8pt, fill: dim, tracking: 0.7pt)[#upper(t)]
-        #linebreak()
-        #text(size: 7.8pt, fill: dim)[#nm]
-      ]
-    ]
-    let _lbl(s) = text(size: 6.2pt, fill: dim, style: "italic")[#s]
-
-    block(height: _nh * 2 + _gv + 2mm, width: 100%)[
-      #place(top + left, dx: 0mm,        dy: 0mm)[#_n("person", "Viktor Slade")]
-      #place(top + left, dx: _nw + _gh,  dy: 0mm)[#_n("place",  "Pier 17")]
-      #place(top + left, dx: 0mm,        dy: _nh + _gv)[#_n("event",  "The Break-in")]
-      #place(top + left, dx: _nw + _gh,  dy: _nh + _gv)[#_f("person", "Rose Kwan")]
-
-      // H connection: Viktor Slade → Pier 17
-      #place(top + left, dx: _nw - 0.2mm, dy: _nh / 2 + 0.15mm)[
-        #line(length: _gh + 0.6mm, stroke: 0.36pt + dim)
-      ]
-      #place(top + left, dx: _nw + 0.35mm, dy: _nh / 2 - 0.15mm)[
-        #line(length: _gh - 0.9mm, stroke: 0.22pt + dim)
-      ]
-      #place(top + left, dx: _nw + 1.5mm, dy: _nh / 2 - 3.8mm)[
-        #_lbl[was seen at]
-      ]
-
-      // V connection: Viktor Slade → The Break-in
-      #place(top + left, dx: _nw / 2 + 0.15mm, dy: _nh)[
-        #line(start: (0pt, 0pt), end: (0pt, _gv + 0.35mm), stroke: 0.36pt + dim)
-      ]
-      #place(top + left, dx: _nw / 2 - 0.2mm, dy: _nh + 0.3mm)[
-        #line(start: (0pt, 0pt), end: (0pt, _gv - 0.65mm), stroke: 0.22pt + dim)
-      ]
-      #place(top + left, dx: _nw / 2 + 1.5mm, dy: _nh + _gv / 2 - 2mm)[
-        #_lbl[witnessed]
-      ]
-    ]
-
-    v(0.2em)
-    align(center)[
-      #text(size: 6.2pt, fill: dim, style: "italic")[dashed = loose end]
-    ]
+    rule-item[*Strings per pin: 2 at most,* at either end of a string.]
+    rule-item[*Loose ends: 0–2.* Three only if it fits the story. Never four. At the limit, a new pin goes on already strung.]
   },
-  [How the Board Grows · Limits · Example],
+  [Your Board · When to Pin · When to String · Limits],
 )
 
-// Page 2 · right column ─── READING THE BOARD
+// Page 2 · right column ─── EXAMPLE + TWISTS
+#let beat(n, story, board, why) = numbered-item(n, stack(
+  spacing: 0.62em,
+  story,
+  par(justify: false, text(font: typed-font, size: 6.9pt, fill: dark-accent, tracking: 0.3pt)[#board]),
+  text(size: 7.6pt, fill: dim, style: "italic")[#why],
+), gap: 0.45em)
+
 #let panel-using = panelled(
   {
-    section-head("The GM's Notebook", icon-name: "lens")
-    [Keep a private copy of the board. When a pin appears, pencil in one or two strings the players have not found, to pins already on the board. The foxes hear that something happened to the relic; you already know who on the board took it. Investigation reveals your hidden strings first. When the players catch up, write the next ones.]
-    v(0.32em)
-    rule-item[*Stay a few strings ahead.* Hidden strings are facts waiting to be found.]
-    rule-item[*Prefer old pins.* When threads land on the same pin, the case feels plotted.]
-    rule-item[*Before you settle,* keep many stories possible. *After,* lead toward one.]
+    section-head("Example", icon-name: "pin")
+    set text(size: 8.4pt)
+    beat(1, [*Seed:* Viktor Slade, Pier 17, and the Break-in.], [Viktor — was seen at → Pier 17. The Break-in is loose.], [Three pins, two strung, all told to the players.])
+    beat(2, [The foxes ask a dock hand about the break-in. He says Rose Kwan asked the same questions yesterday.], [Viktor — witnessed → the Break-in. Pin Rose Kwan, no strings.], [Asking about a pin investigates it: a string. Rose is heard of for the first time: a pin.])
+    beat(3, [Sam reads Pier 17, the way only he can.], [Rose Kwan — rents a shed on → Pier 17.], [A Particular gives a string. Rose is no longer loose.])
+    beat(4, [The foxes argue in the rain. Smoke rises over the harbour.], [Push back: pin the Fire at the Warehouse. Loose.], [One pin, no string, and the smoke telegraphs it.])
+    beat(5, [They search Viktor's room. He is full, so they find something new: a pawn ticket.], [Pin the Pawn Ticket, no strings.], [Viktor already has two strings. Two loose ends now: the next new pin goes on strung.])
 
     section-head("Twists")
-    [Strings say what is true, never all that is true. That gap is where twists live. A twist must fit every string the players have found.]
+    [Strings say what is true, never all that is true. That gap is where twists live. A twist must fit every string the players have heard.]
     v(0.28em)
     note-item[*The truth behind the truth* — the culprit was someone's tool. String them to a Power.]
     note-item[*Everyone did it* — every person on the board had a hand in it.]
-    note-item[*Nobody did it* — every suspicious string has an innocent reason.]
+    note-item[*Nobody meant it* — every step was a fair one. Together they made the disaster.]
     note-item[*The friend* — the most helpful pin is strung to the culprit.]
     note-item[*The staged victim* — the event was arranged by the one it happened to.]
     note-item[*The long game* — this case is one move in a scheme that spans many.]
-
-    section-head("Between Cases")
-    [Pins with weight left — a Power, a survivor, a loose end — seed the next case.]
   },
-  [The GM's Notebook · Twists · Between Cases],
+  [Example · Twists · The Four Foxes],
 )
 
 // ── Render ────────────────────────────────────────────────────────────────────
