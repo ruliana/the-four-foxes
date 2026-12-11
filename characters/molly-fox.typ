@@ -23,7 +23,7 @@
     [She cannot win a fight unless one of her siblings is in danger.],
     [If one of her siblings is in danger, she cannot lose a fight against a human opponent.],
     [She can clear fear, dizziness, or any temporary mental condition from a sibling with a slap or a punch in the face.],
-    [While smoking a cigar, she is immune to fear.],
+    [While smoking a cigarette, she is immune to fear.],
     [She can sense danger or supernatural forces in a place or object. She knows where it is and how bad it is, but not exactly what it is.],
     [She can cast a small flame on her hands, as strong as a lighter.],
     [If she shoots or throws something, she has the precision of a drunken raccoon.],
