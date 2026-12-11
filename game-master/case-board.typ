@@ -182,8 +182,8 @@
     section-head("Example", icon-name: "pin")
     set text(size: 8.4pt)
     beat(1, [*Seed:* Viktor Slade, Pier 17, and the Break-in.], [Viktor — was seen at → Pier 17. The Break-in is loose.], [Three pins, two strung, all told to the players.])
-    beat(2, [The foxes ask a dock hand about the break-in. He says Rose Kwan asked the same questions yesterday.], [Viktor — witnessed → the Break-in. Pin Rose Kwan, no strings.], [Asking about a pin investigates it: a string. Rose is heard of for the first time: a pin.])
-    beat(3, [Sam reads Pier 17, the way only he can.], [Rose Kwan — rents a shed on → Pier 17.], [A Particular gives a string. Rose is no longer loose.])
+    beat(2, [The foxes ask a dock hand about the break-in. He saw Viktor watching it from the pier, and a woman, Rose Kwan, asked him the same questions yesterday.], [Viktor — witnessed → the Break-in. Pin Rose Kwan, no strings.], [Asking about a pin investigates it: a string. Rose is heard of for the first time: a pin.])
+    beat(3, [Sam searches Pier 17. Behind a shed door, a lease in Rose Kwan's name.], [Rose Kwan — rents a shed on → Pier 17.], [A Particular gives a string. Rose is no longer loose.])
     beat(4, [The foxes argue in the rain. Smoke rises over the harbour.], [Push back: pin the Fire at the Warehouse. Loose.], [One pin, no string, and the smoke telegraphs it.])
     beat(5, [They search Viktor's room. He is full, so they find something new: a pawn ticket.], [Pin the Pawn Ticket, no strings.], [Viktor already has two strings. Two loose ends now: the next new pin goes on strung.])
 
