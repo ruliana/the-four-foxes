@@ -405,3 +405,12 @@ main {
   font-style: italic;
   color: rgb(234 223 200 / .78);
 }
+
+/* ── Glossary ─────────────────────────────────────────────────────────── */
+.glossary { max-width: 38rem; margin: 0; }
+.glossary dt {
+  font: 1rem/1.2 var(--typed);
+  color: var(--gilt);
+  margin-top: 1rem;
+}
+.glossary dd { margin: .2rem 0 0; }
