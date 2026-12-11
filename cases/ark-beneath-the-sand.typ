@@ -27,9 +27,9 @@
     ("Library Seed", [The University Office + The Desert Map Fragments + The Crystal Staff Head. A slow case of forged translations and missing pages, where the revelation arrives in a library long before anyone reaches the sand.]),
   ),
   crossovers: (
-    ("The Foreign Occult Bureau", [born in this case; also in _The Glass Men of Bleak Arcade_ and _The Tournament at Black Reef_.]),
-    ("The Black Reef Syndicate", [born in _The Tournament at Black Reef_; also in _Thunder Over Pell Street_.]),
-    ("The Mnemonic Market", [born in _The Glass Men of Bleak Arcade_; also in _The Engine Beneath the Black Tide_.]),
+    ("The Foreign Occult Bureau", [Born here; also in _The Glass Men of Bleak Arcade_ and _The Tournament at Black Reef_.]),
+    ("The Black Reef Syndicate", [From _The Tournament at Black Reef_; also in _Thunder Over Pell Street_.]),
+    ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Engine Beneath the Black Tide_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────

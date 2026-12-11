@@ -242,8 +242,8 @@
 
   // Index card for a case node (person, place, object): icon + name in a
   // tinted header, a tick box for "pinned on the board", then the text.
-  let node-item(title, content, icon-name: none) = block(
-    width: 100%, breakable: false, above: 0.75em, below: 0.75em,
+  let node-item(title, content, icon-name: none, size: 9.2pt, gap: 0.75em) = block(
+    width: 100%, breakable: false, above: gap, below: gap,
     stroke: 0.6pt + p.accent, radius: 1.5pt, clip: true,
     {
       block(width: 100%, fill: p.tint, inset: (x: 0.55em, y: 0.42em), below: 0pt, grid(
@@ -256,7 +256,7 @@
       ))
       line(length: 100%, stroke: 0.6pt + p.accent)
       block(width: 100%, inset: (x: 0.6em, top: 0.5em, bottom: 0.6em), above: 0pt,
-        text(size: 9.2pt)[#content])
+        text(size: size)[#content])
     },
   )
 

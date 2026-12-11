@@ -27,9 +27,9 @@
     ("Mythic Seed", [The Drowned Cathedral + The Deep Choir + The Pressure Lantern. The engine becomes only one answer to what is moving under the black tide, and not the worst one.]),
   ),
   crossovers: (
-    ("The Deep Choir", [born in this case; also in _Thunder Over Pell Street_ and _The Glass Men of Bleak Arcade_.]),
-    ("The Storm Court", [born in _Thunder Over Pell Street_; also in _The Tournament at Black Reef_.]),
-    ("The Mnemonic Market", [born in _The Glass Men of Bleak Arcade_; also in _The Ark Beneath the Sand_.]),
+    ("The Deep Choir", [Born here; also in _Thunder Over Pell Street_ and _The Glass Men of Bleak Arcade_.]),
+    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Tournament at Black Reef_.]),
+    ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Ark Beneath the Sand_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────

@@ -5,8 +5,9 @@
 //
 // Print formats, fold instructions and panel geometry live in _print.typ.
 //
-// Page 1 — outside:  FLAP: other seeds | BACK: premise · events · powers | COVER: title, hook, tone
-// Page 2 — inside:   PEOPLE | PLACES | OBJECTS (five cards each, no write-in space)
+// Page 1 — outside:  FLAP: other seeds · powers | BACK: premise · events | COVER: title, hook, tone
+// Page 2 — inside:   PEOPLE | PLACES | OBJECTS (five cards each)
+// Every pin is the same card with the same gap; no write-in space.
 
 // DATA SHAPES
 // ───────────
@@ -14,8 +15,8 @@
 // title-size:       auto (fit to panel width) or a length to force a size
 // tone:             array of content
 // seeds, events,
-// powers,
-// crossovers:       array of ("Name", [text]) pairs → "*Name* — text"
+// powers:           array of ("Name", [text]) pairs → cards
+// crossovers:       array of ("Name", [text]) pairs → closing line on the matching power card
 // people, places,
 // objects:          array of ("Name", [text]) pairs → node headings
 //
@@ -79,7 +80,6 @@
 
   // Case leaflets use a slightly tighter bullet gap than rules leaflets.
   let case-note(content) = note-item(content, gap: 0.22em)
-  let named-notes(pairs) = for (name, text) in pairs { case-note[*#name* — #text] }
 
   // Page 1 · right column ─── COVER
   let panel-cover = cover-frame(panelled(
@@ -115,65 +115,56 @@
     [Case Leaflet · The Four Foxes],
   ))
 
-  // Page 1 · left column ─── FLAP: OTHER SEEDS
-  let panel-seeds = panelled(
+  // Every pin (event, power, person, place, object) is the same card, with
+  // the same fixed gap between cards. Leftover space sits below the last one.
+  let card-gap = 0.8em
+  let board-hint = typed([TICK A CARD WHEN ITS PIN GOES ON THE BOARD], size: 5.6pt, tracking: 0.8pt)
+  let cards(pairs, icon-name, size: 9.2pt) = {
+    v(0.2em)
+    for (name, body) in pairs {
+      node-item(name, body, icon-name: icon-name, size: size, gap: card-gap)
+    }
+  }
+  // A power card ends with the other cases it appears in.
+  let power-pairs = powers.map(((name, body)) => {
+    let hit = crossovers.find(c => c.at(0) == name)
+    if hit == none { (name, body) } else {
+      (name, [#body #text(fill: dim, style: "italic", hit.at(1))])
+    }
+  })
+
+  // Page 1 · left column ─── FLAP: OTHER SEEDS · POWERS
+  let panel-flap = panelled(
     {
       section-head("Other Seeds", icon-name: "pin")
       seeds-intro
-      v(0.3em)
+      v(0.2em)
       for (name, body) in seeds {
-        callout(label: name, {
-          set text(size: 8.4pt)
-          body
-        })
+        callout(label: name, { set text(size: 8.2pt); body })
       }
-      if crossovers.len() > 0 {
-        section-head("Powers Elsewhere", icon-name: "power")
-        [The Powers outlive any one case. Each of these also works in two other case files:]
-        v(0.2em)
-        named-notes(crossovers)
-      }
-      v(1fr)
-      align(center)[
-        #agency-mark(size: 11mm)
-        #v(0.2em)
-        #typed([FROM THE FILES OF THE FOUR FOXES], size: 6.4pt, tracking: 1.4pt)
-      ]
-      v(0.6em)
+      section-head("Powers", icon-name: "power")
+      board-hint
+      cards(power-pairs, "power", size: 8.4pt)
     },
-    [Other Seeds · Same Material · Different Cases],
+    [Other Seeds · Powers],
   )
 
-  // Page 1 · centre column ─── BACK: CASE PREMISE
+  // Page 1 · centre column ─── BACK: PREMISE · EVENTS
   let panel-premise = panelled(
     {
-      set text(size: 8.9pt)
+      set text(size: 8.6pt)
       section-head("Case Premise")
       premise
-
       section-head("Events", icon-name: "event")
-      named-notes(events)
-
-      section-head("Powers", icon-name: "power")
-      named-notes(powers)
+      board-hint
+      cards(events, "event", size: 8.4pt)
     },
-    [Premise · Events · Powers],
+    [Premise · Events],
   )
 
   // Page 2 ─── PEOPLE · PLACES · OBJECTS
-  // No write-in space: the cards fill each panel, spread evenly.
-  let board-hint = typed([TICK A CARD WHEN ITS PIN GOES ON THE BOARD], size: 5.6pt, tracking: 0.8pt)
   let node-panel(heading, pairs, icon-name, footer) = panelled(
-    {
-      section-head(heading, icon-name: icon-name)
-      board-hint
-      v(0.2em)
-      for (i, (name, text)) in pairs.enumerate() {
-        if i > 0 { v(1fr) }
-        node-item(name, text, icon-name: icon-name)
-      }
-      v(0.4em)
-    },
+    { section-head(heading, icon-name: icon-name); board-hint; cards(pairs, icon-name) },
     footer,
   )
   let panel-people  = node-panel("People",  people,  "person", [People · Faces in the Case])
@@ -181,7 +172,7 @@
   let panel-objects = node-panel("Objects", objects, "object", [Objects · Relics and Evidence])
 
   trifold(
-    flap:   panel-seeds,
+    flap:   panel-flap,
     back:   panel-premise,
     cover:  panel-cover,
     inside: (panel-people, panel-places, panel-objects),

@@ -22,14 +22,14 @@
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Three cards start a case. Pick a different three and the same quarter gives a different mystery.],
   seeds: (
-    ("Wedding Seed", [The Runaway Bride + Mott Street Wedding Hall + The Jade Marriage Seal. A kidnapping played as a chase across rooftops, banquet halls, and tunnels. Find the bride before a ceremony that must not be finished, and decide what to do with her once you have.]),
-    ("Tong Seed", [The Tong Treasurer + The Funeral Gunfight + The Storm Bottle. An underworld case of debts and leverage, where a dead man's funeral hides a trade and every tong in the quarter is short of money. Nobody wants the police; everybody wants a witness.]),
-    ("Occult Seed", [The Herbalist Cellar + The Magistrate in Exile + The Black-Lacquer Spectacles. A slow case of sealed doors, old scripts, and a court that should have died centuries ago. The kidnapping is only the noise on top; the danger is in what everyone is too polite to say.]),
+    ("Wedding Seed", [The Runaway Bride + Mott Street Wedding Hall + The Jade Marriage Seal. A kidnapping played as a chase across rooftops and tunnels. Find the bride before a ceremony that must not be finished.]),
+    ("Tong Seed", [The Tong Treasurer + The Funeral Gunfight + The Storm Bottle. An underworld case of debts and leverage, where a dead man's funeral hides a trade. Nobody wants the police; everybody wants a witness.]),
+    ("Occult Seed", [The Herbalist Cellar + The Magistrate in Exile + The Black-Lacquer Spectacles. A slow case of sealed doors, old scripts, and a court that should have died centuries ago.]),
   ),
   crossovers: (
-    ("The Storm Court", [born in this case; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_.]),
-    ("The Deep Choir", [born in _The Engine Beneath the Black Tide_; also in _The Glass Men of Bleak Arcade_.]),
-    ("The Black Reef Syndicate", [born in _The Tournament at Black Reef_; also in _The Ark Beneath the Sand_.]),
+    ("The Storm Court", [Born here; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_.]),
+    ("The Deep Choir", [From _The Engine Beneath the Black Tide_; also in _The Glass Men of Bleak Arcade_.]),
+    ("The Black Reef Syndicate", [From _The Tournament at Black Reef_; also in _The Ark Beneath the Sand_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
