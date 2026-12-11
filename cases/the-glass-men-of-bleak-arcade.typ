@@ -33,16 +33,16 @@
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
-  premise: [Behind a respectable brass plate downtown, Halvorsen Galvanic has been building people: celluloid and wax, porcelain and galvanic tissue, and memories bought from the poor at a dollar a year. The copies were sold as servants, nurses, and chauffeurs, each made to last four years. Five have run. They are looking for the man who designed them before their time is up, and the company wants them found first.],
+  premise: [Behind a respectable brass plate downtown, Halvorsen Galvanic has been building people: celluloid plastic and wax, porcelain and galvanic tissue that twitches with electric current, and memories bought from the poor at a dollar a year. The copies were sold as servants, nurses, and chauffeurs, each made to last four years. Five have run. They are looking for the man who designed them before their time is up, and the company wants them found first.],
   tone: (
     [Rain on electric signs, hot projector dust, perfume in lift cages, tram sparks over puddles, and rooms lit too brightly.],
     [Noir pursuit up front; industrial blasphemy and fragile personhood underneath.],
   ),
   events: (
-    ("The Rooftop Flight", [A barefoot woman runs across the arcade's glass roof in the rain, a man in a raincoat behind her. The crowd below thinks it is a stunt for the pictures and applauds. She clears a gap nobody should clear.]),
+    ("The Rooftop Flight", [A barefoot woman runs across the arcade's glass roof in the rain, a man in a raincoat behind her. The crowd below thinks it is a stunt for the moving pictures and applauds. She clears a gap nobody should clear.]),
     ("The Hotel Anatomist Opened Up", [A celebrated anatomist dead in his hotel suite, in silk pyjamas, his instruments laid out neatly. His pockets have been searched like a filing cabinet. Every photograph in the room has had its face cut out.]),
     ("The Laboratory Blackout", [Every dynamo in the laboratory fails at once, and violet emergency lamps burn for eleven minutes. When power returns, five cots are empty, the night watchman is sitting very still, and the drawers hang open.]),
-    ("The Memory Auction", [A hotel ballroom after midnight, bidders raising paddles for wax cylinders. Lot 14 is "A happy childhood, Ohio, with dog." It sells for the price of a house. Someone in the back row is weeping.]),
+    ("The Memory Auction", [A hotel ballroom after midnight, bidders raising paddles for wax phonograph cylinders. Lot 14 is "A happy childhood, Ohio, with dog." It sells for the price of a house. Someone in the back row is weeping.]),
     ("The Body in the Doorway", [A man shot twice in a doorway on Bleak Arcade. Under the skin of his wrist, where veins should be, there is fine copper wire. The body is taken away before the morgue can open its books.]),
   ),
   powers: (

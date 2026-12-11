@@ -11,8 +11,8 @@
   // ── Character ────────────────────────────────────────────────────────────
   name:        "Lester Fox",
   nickname:    "Smooth Lester",
-  description: [Lester is in his middle 20s. The youngest brother is as
-    _bon-vivant_ as he's good with people. He moves through a room like he
+  description: [Lester is in his middle 20s. The youngest brother is a
+    _bon-vivant_, all good food and good company, and a natural with people. He moves through a room like he
     owns it and leaves like he never needed to. His brothers find him
     exasperating. Everyone else finds him irresistible.],
   motto:       "Relax, ok? I have it under control.",

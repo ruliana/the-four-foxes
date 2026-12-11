@@ -23,7 +23,7 @@
   seeds-intro: [Any three cards start a case. A different three, a different mystery.],
   seeds: (
     ("Pines Seed", [The Girl Who Came Back + The Sand Road + The White Pebbles. A search for a lost boy in the winter woods, and for what happened to his sister's memory of home.]),
-    ("Sugar Seed", [The Sugar Runner + The Boiling Room + The Raid on the Still. Bootleggers, revenue men, and a candy company with far more sugar than it could ever sell.]),
+    ("Sugar Seed", [The Sugar Runner + The Boiling Room + The Raid on the Still. Bootleggers, federal revenue men, and a candy company with far more sugar than it could ever sell.]),
     ("Furnace Seed", [The Sugar Mistress + The Old Iron Furnace + The Furnace Door. A slow, dreadful case about an oven that has been lit for a very long time, and what keeps it hot.]),
   ),
   crossovers: (
@@ -33,17 +33,17 @@
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
-  premise: [In the Pine Barrens of New Jersey, sugar is worth more than cranberries this winter: every still from Philadelphia to Atlantic City is thirsty for it. Jakob and Grete Becker, ten and eight, the children of a ruined cranberry grower, walked into the pines for firewood on a Tuesday. Grete walked out alone on Friday. The Sweetwater sugar house makes penny candy, runs a home for lost children, and has never once had a child run away.],
+  premise: [In the Pine Barrens of New Jersey, sugar is worth more than cranberries this winter: every bootleg still from Philadelphia to Atlantic City is thirsty for it. Jakob and Grete Becker, ten and eight, the children of a ruined cranberry grower, walked into the pines for firewood on a Tuesday. Grete walked out alone on Friday. The Sweetwater sugar house makes penny candy, runs a home for lost children, and has never once had a child run away.],
   tone: (
     [Pitch pine and cedar water, white sand roads, frost on the bogs, and over everything the smell of hot sugar on the wind.],
     [A folk-tale search through the woods up front; appetite and charity behind it, and an oven that never goes out.],
   ),
   events: (
-    ("The Pebble Trails", [Every morning another farm in the Barrens finds a line of white quartz pebbles starting at its doorstep and running off into the pines. The state troopers reached the first one before anyone else, and photographed a drag mark beside it, shaped like a full sack. Bay men say a trail like it once ran out of Hanover Furnace.]),
+    ("The Pebble Trails", [Every morning another farm in the Barrens finds a line of white quartz pebbles starting at its doorstep and running off into the pines. The state troopers reached the first one before anyone else, and photographed a drag mark beside it, shaped like a full sack. Bay men, the old families of the pines, say a trail like it once ran out of Hanover Furnace.]),
     ("The Christmas Shipment", [On Saturday night three trucks of Sweetwater penny candy leave for the city, and the company photographer has already taken the picture for the trade papers: proud staff, stacked crates, forty smiling children. In the back of the picture, one crate is marked for nowhere. From the woods behind the loading dock, somebody whistles a hymn.]),
-    ("The Furnace Children", [When Hanover Furnace went cold in 1846, a dozen pauper apprentices were sent home to nobody. Not one ever reached a parish. The ironmaster's account book for that year is gone from the county archive, and the only picture of the furnace crew shows a woman in an apron with her back turned.]),
+    ("The Furnace Children", [When Hanover Furnace went cold in 1846, a dozen pauper children bound as apprentices were sent home to nobody. Not one ever reached a parish. The ironmaster's account book for that year is gone from the county archive, and the only picture of the furnace crew shows a woman in an apron with her back turned.]),
     ("The Search of the Pines", [Fifty men with lanterns and hounds comb the pines in lines, calling the boy's name, every night this week. Every one of them comes back with a different story: a light in a bog, a child laughing, a woman offering sweets on a sand road. Something is being carried through the woods ahead of them, always just out of sight.]),
-    ("The Raid on the Still", [Revenue men hit a still deep in the cedar swamp before dawn. Halfway through the arrests a child screams from the trees, and one agent drops his rifle and runs and does not stop. The still's sugar sacks are stamped Sweetwater. Something smoked in the fire there, and the smell of it is on every man who came back.]),
+    ("The Raid on the Still", [Federal revenue men hit a bootleg still deep in the cedar swamp before dawn. Halfway through the arrests a child screams from the trees, and one agent drops his rifle and runs and does not stop. The still's sugar sacks are stamped Sweetwater. Something smoked in the fire there, and the smell of it is on every man who came back.]),
   ),
   powers: (
     ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. Here: the sugar house is its finest home: forty well-fed children who never ask to leave. It wants every lost child in the Barrens, and does not always wait.]),
@@ -57,7 +57,7 @@
     ("The Stepmother", [Hedy Becker lies, badly, about who suggested sending the children for firewood. A sharp, pretty face gone thin, eyes red from crying or from wood smoke. She works a sugar-sack apron between her fingers when she talks. All she appears to want is to finish packing for her sister's in Camden before the next search party comes back.]),
     ("The Girl Who Came Back", [The searchers say Grete Becker came out of the pines singing. Now she sits by the stove, pink and well fed, and smells of burnt sugar however often she is washed. She says she has never seen this house; then she calls the cat by name. She seems to want to see "Mother" once more, and does not mean Hedy. Pawnbrokers say her new coat came from a church sale in Trenton.]),
     ("The Sugar Mistress", [Soft white hands, nails clipped short, never a mark of work on them. Mrs. Agnes Sweeting runs the sugar house in starched grey and spectacles thick as bottle ends. She has a kind word for every child and remembers every name. Protecting her children from everyone, families included, looks like her whole aim. She will not say how long she has lived in the pines.]),
-    ("The Sugar Runner", [Joey Malone drives a canvas-backed truck and always has a bag of horehound drops to offer round. He tells anyone, unasked, that he only hauls candy. He seems to want to be believed about what he saw on the sand road on Tuesday night. A rival outfit in Atlantic City says somebody is still looking for his last load.]),
+    ("The Sugar Runner", [Joey Malone drives a canvas-backed truck and always has a bag of horehound cough drops to offer round. He tells anyone, unasked, that he only hauls candy. He seems to want to be believed about what he saw on the sand road on Tuesday night. A rival outfit in Atlantic City says somebody is still looking for his last load.]),
   ),
   places: (
     ("The Sand Road", [Half a mile along the white sand there is not one bird, and the tracks of every animal turn aside at the same pitch pine. The road runs dead straight between scrub oak and pine, sand squeaking with frost underfoot. A signpost stands with no sign on it. Locals drive round by the highway rather than use it. A newspaper once wrote that whoever walks it twice never walks it a third time.]),

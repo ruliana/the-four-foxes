@@ -11,11 +11,12 @@
   // ── Character ────────────────────────────────────────────────────────────
   name:        "Lisa Fox",
   nickname:    "Smooth Lisa",
-  description: [Lisa is in her middle 20s. The youngest of the family is as
-    _bon-vivant_ as she's good with people: bobbed hair, borrowed pearls, and
-    a dance card full of names that owe her favours. She moves through a room
-    like she owns it and leaves like she never needed to. Her family finds her
-    exasperating. Everyone else finds her irresistible.],
+  description: [Lisa is in her middle 20s. The youngest is a _bon-vivant_,
+    all good food and good company, a born charmer: bobbed hair,
+    borrowed pearls, a dance card booked solid with names that owe her
+    favours. She moves through a room like she owns it and leaves like she
+    never needed to. Her family finds her exasperating;
+    everyone else, irresistible.],
   motto:       "Relax, darling. I have it under control.",
   portrait:    none,
 
