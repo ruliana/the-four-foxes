@@ -33,7 +33,7 @@
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
-  premise: [On the wettest night of the spring, a wedding procession turns onto Pell Street in New York's Chinatown and walks into pistol fire. By morning the quarter is shut tight: tong guards on every doorstep, police wagons circling, shutters down. The old men in the tea houses say this has happened before, a long time ago, in another country, and that that bride was never found.],
+  premise: [On the wettest night of the spring, a wedding procession turns onto Pell Street in New York's Chinatown and walks into pistol fire. By morning the quarter is shut tight: guards from the tongs, the quarter's sworn brotherhoods, on every doorstep, police wagons circling, shutters down. The old men in the tea houses say this has happened before, a long time ago, in another country, and that that bride was never found.],
   tone: (
     [Rain on lacquered brick, firecracker smoke, wet paper lanterns, and telephone wires that hum just before lightning lands.],
     [Comedy and gunplay in the street; something very old and very patient behind the shutters.],
@@ -41,7 +41,7 @@
   events: (
     ("The Wedding Procession Shattered", [Drums and cymbals, then shots from an upstairs window and a thunderclap with no cloud above it. When the lanterns are relit, the bride's chair is empty and its curtains are scorched.]),
     ("The Funeral Gunfight", [Shooting breaks out among mourners at the Doyers Street bend. Two men die, and the bearers run off with the coffin, carrying it like it holds nothing at all.]),
-    ("The Raid on the Gambling Hall", [Police wagons block both ends of the street at two in the morning. Fan-tan tables go over, forty men are arrested, and one of them is taken aside for a private word.]),
+    ("The Raid on the Gambling Hall", [Police wagons block both ends of the street at two in the morning. Fan-tan tables, where men bet on a heap of beans, go over, forty men are arrested, and one of them is taken aside for a private word.]),
     ("The Herb Shop Burned", [Fire guts a shop full of dried roots and porcelain jars before dawn. The firemen find no body, but the cellar door was locked from the inside.]),
     ("The Rooftop Storm Rite", [Above the telephone exchange, someone has set a wedding altar under open sky: red silk, two cups, an empty chair. The wind is rising off the river, and the storm is coming in early.]),
   ),

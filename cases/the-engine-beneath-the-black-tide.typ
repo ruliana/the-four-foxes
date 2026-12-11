@@ -33,13 +33,13 @@
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
-  premise: [For three months, ships on the northern sea lanes have been crippled without warning: a mail steamer, two colliers, a pearl lugger. Each was cut open below the waterline with surgical neatness, and each lost something particular from its hold. Salvagers say something intelligent is choosing what sinks. The newspapers say it is a whale. The Admiralty says nothing, and has started buying the wrecks.],
+  premise: [For three months, ships on the northern sea lanes have been crippled without warning: a mail steamer, two coal colliers, a pearl-diving lugger. Each was cut open below the waterline with surgical neatness, and each lost something particular from its hold. Salvagers say something intelligent is choosing what sinks. The newspapers say it is a whale. The Admiralty, the navy's high office, says nothing, and has started buying the wrecks.],
   tone: (
     [Cold spray, smoked brass, hissing valves, diving bells on wet timber, and a horizon that never feels empty.],
     [Romantic wonder up front; pressure, secrecy, and black water underneath.],
   ),
   events: (
-    ("The Mail Steamer Broken Open", [Passengers shiver on a rescue launch while the mail steamer wallows, half cut apart. Its strongroom was opened from below, very neatly. The gold was left behind. One sack of registered letters is gone.]),
+    ("The Mail Steamer Broken Open", [Passengers shiver on a rescue launch while the mail steamer wallows, half cut apart. Its strongroom was opened from below, very neatly. The gold was left behind. One sack of registered letters, the kind that carry valuables, is gone.]),
     ("The Pearl Auction Interrupted", [Halfway through a dockside sale of salvaged pearls, a bidder stands, calls a lot number in a voice that is not quite his, and walks off the end of the pier. Nobody sees him come up.]),
     ("The Fog-Harbour Boarding", [A long low launch comes alongside a freighter in fog, lamps hooded. Men in black oilskins board without a shot and leave twenty minutes later with one crate and one passenger. The crew swear the boarders never spoke.]),
     ("The Lighthouse Goes Dark", [The breakwater light fails for one night. At dawn the keeper is found on the gallery, soaked through though it never rained, humming. His log for the night is one line, written over and over.]),
@@ -61,7 +61,7 @@
   ),
   places: (
     ("The Breakwater Observatory", [A round room at the end of the breakwater: wind-shaken glass, damp charts, a brass telescope, gulls beating at the panes. The duty officer logs every ship, storm, and light at sea. The last three nights are in his hand, and describe ships that do not exist.]),
-    ("The Harbor Laboratory", [Formalin, wet canvas, labelled jars, and a tiled floor always slick with seawater. In the biggest tank, something pale is kept alive by an electric pump. The night assistant feeds it at eleven, and does not like to stay in the room afterwards.]),
+    ("The Harbor Laboratory", [Formalin for pickling specimens, wet canvas, labelled jars, and a tiled floor always slick with seawater. In the biggest tank, something pale is kept alive by an electric pump. The night assistant feeds it at eleven, and does not like to stay in the room afterwards.]),
     ("The Wreck Field", [Two miles out: floating spars, an oil slick in rainbow colours, lifebelts, and a cold chop that keeps bringing up things on no manifest. Gulls will not land here. On a calm day, with an ear to the hull, you can hear something below, slow and rhythmic, like a congregation.]),
     ("The Tidal Cave Dock", [A sea cave under the cliffs worked into a hidden dock: stone vaulting, iron rings, echoing chains. The swell runs inward, so every arrival comes with a rush and a boom. Fresh tool marks, a coal heap, and a berth far too big for any boat the harbour knows.]),
     ("The Drowned Cathedral", [Columns that show only when the water turns green, silver fish moving through the nave, and bells no surface hand could ring. Vast, patient, older than the town. Divers come up from it with their watches stopped, all describing the same stained-glass window, which they could not have seen in the dark.]),
