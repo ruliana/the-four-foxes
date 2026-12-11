@@ -7,7 +7,7 @@ Use this reference when the task is about `game-master/gm-leaflet.typ`, `game-ma
 The current split is:
 
 - **GM leaflet** — self-contained guidance on **diceless play**, **telegraphing**, **stakes**, **scene framing**, and **meaningful improvisation**. It should teach how to run play at the table and let the players drive.
-- **Case Board leaflet** — self-contained guidance on **pins**, **strings**, **how the board grows**, **solving**, and **continuity between cases**.
+- **Case Board leaflet** — self-contained guidance on **pins**, **strings**, **how the board grows**, and **solving**.
 
 Do not blur these by default.
 In particular:
@@ -30,18 +30,21 @@ Avoid filling a general-purpose rules trifold with long node catalogs unless the
 
 ## Current case board procedure
 
-Terms: the graph is the **Case Board**; nodes are **pins**; connections are **strings**. Never refer to any other game as its inspiration.
+Terms: the graph is the **Case Board**; nodes are **pins**; connections are **strings**. Never refer to any other game as its inspiration. Never describe the board as visible to the players, and never mention a GM's notebook.
 
-- the board is **visible to the players** throughout play
-- **nobody plans the truth up front**, not even the GM; once the board points somewhere (often the first crossroads), the GM **settles the truth (or the twist behind it) in secret**; it must fit every string, and later strings lead toward it
-- seed: three pins, **two strung**, one loose end; any pin type can seed, Powers included
-- the board grows three ways: **investigation** in the story, **Particulars** (always yield a string), and **pressure** (paid costs and stalled scenes pin events)
-- **strings are facts**: once written (public board or GM notebook), true forever; anything invented later must fit every string
-- **GM's notebook**: a private copy of the board; when a pin appears the GM pencils 1–2 hidden strings to existing pins and stays a few strings ahead; investigation reveals hidden strings first
-- **twists**: strings say what is true, never all that is true; a twist must fit every string the players have found (truth behind the truth, everyone did it, nobody did it, the friend, the staged victim, the long game)
-- **solving**: players name who, what, why; if it matches the settled truth, the case is solved; a wrong accusation is a cost (the real culprit gets a move)
-- limits: **0–2 loose ends**; **1–2 strings per pin**; **3 = a crossroads**; **4 never**; when pins are full, pin a new loose end
-- GM craft: before settling, strings keep many stories possible; after, strings lead to the truth and rule the others out; prefer stringing to existing pins
+- the board is **for the GM only**; players keep their own notes in any form; the GM pins only what the case needs (the case leaflet's cards, plus any NPC the players decide matters); player deductions may become true on the board, or not
+- **pin** when the players first hear of something, with no strings; a pin first heard of during an investigation also goes on unconnected unless a string fits the story
+- **string** when the foxes visit or investigate a pin (asking a third party about it counts): it reveals how that pin connects to another, or how two others connect
+- a pin with **two strings is full**, three only when it makes sense; investigating a full pin pins something new, unconnected; the cap holds at **both ends** of a string
+- **loose end = a pin with no strings**; **0–2**, never three; at the limit, a new pin goes on already strung
+- **Particulars** yield a pin or a string; sensing the occult (Moe, Molly) pins something unnamed, named later when investigated
+- **push back**: when the foxes pay a cost or a scene stalls, add one pin or one string, never both; events work best; always telegraph it
+- **strings are facts once told**: a string is fixed once the GM narrates it; untold strings may still change; anything invented must fit every told string
+- **settle**: no fixed trigger and no crossroads; the GM settles once they can name a who, what, why that fits every told string; later strings lead toward it
+- seed: three pins, **two strung**, one loose end, all told to the players; any pin type can seed, Powers included
+- **twists**: strings say what is true, never all that is true; a twist must fit every told string (truth behind the truth, everyone did it, nobody meant it = a chain of fair actions that made a disaster, the friend, the staged victim, the long game)
+- **solving**: players name who, what, why; if it matches the settled truth, the case is solved; a wrong accusation is a cost (the real culprit gets a move); in "nobody meant it" the who is the people in the chain
+- the Case Board leaflet carries a short play-by-play example; `case-in-play.typ` carries the full worked case
 
 ## Settled rules decisions
 
@@ -54,14 +57,9 @@ Keep all leaflets consistent with these:
 - **Telegraphing** always happens; foxes with danger-sense get it first and more precisely.
 - A fox leaves the case only if the player pushes on after the GM named that as the price.
 
-## Continuity between cases
+## No continuity between cases
 
-Do not use or introduce a separate **World Map** system unless the user explicitly asks for it.
-
-The current continuity model is:
-- reuse nodes from previous cases
-- carry forward people, places, powers, and unresolved secrets that still have weight
-- connect those nodes into the seed of the next case
+Ronie (Dec 2026): leaflets do not refer to past cases and do not carry pins or loose ends into future cases. No "continuity" seed shape, no "seeds the next case" in Close. Powers recurring across an arc's cases (the pentagram) is a separate, case-leaflet design.
 
 ## Diagram guidance
 

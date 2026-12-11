@@ -43,6 +43,7 @@ This skill now routes specialized work into smaller reference documents. Read th
 - `characters/*-fox.typ` — character-specific sheets using the template
 - `game-master/gm-leaflet.typ` — GM-facing leaflet about diceless play and scene framing
 - `game-master/case-board.typ` — the Case Board: pins, strings, how a case grows and gets solved
+- `game-master/case-in-play.typ` — A Case in Play: a worked example of the Case Board, seed to Solve
 - `cases/*.typ` — case data passed to `case-leaflet`
 - `assets/` — generated portraits and other sheet-ready images
 - `references/` — this skill's guidance documents
