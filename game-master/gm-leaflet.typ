@@ -91,7 +91,7 @@
     numbered-item(6, [*Combine Particulars like puzzle mechanics.* Design the scene; let players surprise you with how they solve it.], gap: 0.12em)
     numbered-item(7, [*Every cost opens a new complication.* Pressure builds until the core tension resolves. The story snowballs.], gap: 0.12em)
     numbered-item(8, [*The story is the clock.* How long things take and how long damage lasts come from the fiction, not a scale.], gap: 0.12em)
-    numbered-item(9, [*The occult finds the brothers.* You do not introduce it — it arrives. NPCs are surprised. The brothers are not.], gap: 0.12em)
+    numbered-item(9, [*The occult finds the foxes.* You do not introduce it — it arrives. NPCs are surprised. The foxes are not.], gap: 0.12em)
     numbered-item(10, [*Everything else is a guideline.* Particulars and telegraphing hold. Beyond them, fun is the only rule.], gap: 0.12em)
   },
   [Game Master Reference · The Four Foxes],
@@ -133,7 +133,7 @@
 #let panel-moves = panelled(
   {
     section-head("Yes to the Goal")
-    [Say yes to what the player wants, never to what a Particular forbids. A *"cannot"* is absolute: a fox who cannot win a fight never wins one. But there is always another way toward the goal — another route, another brother, a worse outcome. State what it will cost before the player commits — then let them decide.]
+    [Say yes to what the player wants, never to what a Particular forbids. A *"cannot"* is absolute: a fox who cannot win a fight never wins one. But there is always another way toward the goal — another route, another fox, a worse outcome. State what it will cost before the player commits — then let them decide.]
     v(0.32em)
     [Informed failure is good play. When everyone at the table knows the attempt is going to go badly, that shared anticipation is part of the fun. The player chose it knowing the cost.]
 

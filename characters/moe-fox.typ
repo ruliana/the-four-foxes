@@ -19,9 +19,9 @@
   portrait:    "assets/moe-fox-2.png",
 
   particulars-items: (
-    [He cannot win a fight unless one of his brothers is in danger.],
-    [If one of his brothers is in danger, he cannot lose a fight against a human opponent.],
-    [He can clear fear, dizziness, or any temporary mental condition from a brother with a slap or a punch in the face.],
+    [He cannot win a fight unless one of his siblings is in danger.],
+    [If one of his siblings is in danger, he cannot lose a fight against a human opponent.],
+    [He can clear fear, dizziness, or any temporary mental condition from a sibling with a slap or a punch in the face.],
     [While smoking a cigar, he is immune to fear.],
     [He can sense danger or supernatural forces in a place or object. He knows where it is and how bad it is, but not exactly what it is.],
     [He can cast a small flame on his hands, as strong as a lighter.],

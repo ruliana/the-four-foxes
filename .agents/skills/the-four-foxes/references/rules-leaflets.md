@@ -47,7 +47,7 @@ Terms: the graph is the **Case Board**; nodes are **pins**; connections are **st
 
 Keep all leaflets consistent with these:
 
-- **Particulars are absolute.** A *cannot* is never forced, at any price. The GM says yes to the player's goal via another route, another brother, or a worse outcome — never to the forbidden act.
+- **Particulars are absolute.** A *cannot* is never forced, at any price. The GM says yes to the player's goal via another route, another fox, or a worse outcome — never to the forbidden act.
 - **The story is the clock.** No numeric durations or healing rates; "enough time" and damage duration come from the fiction and its pace.
 - **The four costs:** time (the clock runs), exposure (seen or remembered), position (ground lost), damage (quirk or perk).
 - **Perk** = damage that also opens something strange (a whisper that is sometimes true).

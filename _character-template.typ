@@ -100,7 +100,7 @@
     back-cover-verses("The Four Foxes", (
       [_...is a private detective agency_\
         _that ran from 1923 through 1951._],
-      [_Four brothers, sons of a renowned_\
+      [_Four siblings, children of a renowned_\
         _explorer, ran the agency during_\
         _its whole existence._],
       [_Every case was an extraordinary one._],
@@ -158,7 +158,7 @@
       callout(label: "Quick Reference", {
         set text(size: 8.5pt)
         rule-item[Ask what your character would know, notice, or expect before you commit.]
-        rule-item[If a listed Personal Particular applies, it holds. A *cannot* is never forced: find another route, another outcome, or a brother who can.]
+        rule-item[If a listed Personal Particular applies, it holds. A *cannot* is never forced: find another route, another outcome, or another fox who can.]
         rule-item[The real risk is usually *time, exposure, position,* or *damage*. Ask which one you're about to pay.]
         rule-item[Danger is signaled before it turns disastrous. Pay attention, then decide whether to keep pushing.]
         rule-item[Damage becomes quirks or perks. It fades with story time and care; if ignored, it deepens and starts shaping your choices.]
