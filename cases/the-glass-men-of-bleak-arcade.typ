@@ -46,9 +46,9 @@
     ("The Body in the Doorway", [A man shot twice in a doorway on Bleak Arcade. Under the skin of his wrist, where veins should be, there is fine copper wire. The body is taken away before the morgue can open its books.]),
   ),
   powers: (
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: the copies' memories were bought from real people. The Market wants them back, because some of those memories are evidence.]),
-    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. Here: a soldier who can be built to order, does not need to eat, and will never live long enough to retire.]),
-    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. Here: the copies all dream of the same black water, and some of them walk toward the harbour in their sleep.]),
+    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: the poor selling a year of memory for a dollar, and strangers who recall lives they never lived.]),
+    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. It is drawn to the unexplained, and to anyone who has seen it. Signs here: officers in civilian coats touring factories at night.]),
+    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. It is drawn to the drowned, the sleepless, and iron machines. Signs here: sleepers who dream of the same black water and walk toward the harbour.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

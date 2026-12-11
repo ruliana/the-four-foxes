@@ -29,7 +29,7 @@
   crossovers: (
     ("The Foundling Society", [Born here; also in _The House That Would Not Blow Down_ and _The Sleeper in the Little Bed_.]),
     ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Sleeper in the Little Bed_ and _The Slipper Left at Midnight_.]),
-    ("The Cornerstone Lodge", [From _The House That Would Not Blow Down_; also in _The Wolf in Grandmother's Bed_.]),
+    ("The Cornerstone Lodge", [From _The House That Would Not Blow Down_; also in _The Shortcut Through the Canal District_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
@@ -46,9 +46,9 @@
     ("The Raid on the Still", [Revenue men hit a still deep in the cedar swamp before dawn. Halfway through the arrests a child screams from the trees, and one agent drops his rifle and runs and does not stop. The still's sugar sacks are stamped Sweetwater. Something smoked in the fire there, and the smell of it is on every man who came back.]),
   ),
   powers: (
-    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. Here: the sugar house is its finest home: forty well-fed children who never ask to leave. It wants every lost child in the Barrens, and does not always wait.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: a homesick child's memory of home is its best stock, sold to the lonely and the rich. Some were sold before the children went missing.]),
-    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. Here: its masons relined the old furnace oven for the sugar house and laid a price in its hearth. It wants that oven lit all winter.]),
+    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. It is drawn to the lost, the unwanted, and family secrets. Signs here: forty well-fed children who never ask to go home.]),
+    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: homesick children who stop being homesick overnight.]),
+    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. It is drawn to foundations, deeds, and old bargains. Signs here: an old furnace relined with new brick, and a fire nobody is allowed to let go out.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

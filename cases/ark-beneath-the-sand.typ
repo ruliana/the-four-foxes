@@ -46,9 +46,9 @@
     ("The Airfield Transfer", [A sealed crate, two armed trucks, and a cargo aeroplane with its engines already running. Papers stamped by three governments. It leaves at first light, before anyone can ask what is inside.]),
   ),
   powers: (
-    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. Here: the chest, carried home under armed escort and opened before the right audience.]),
-    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. Here: the antiquities routes out of the desert city, and a buyer in New York who has already paid half.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: what the diggers saw when the chamber opened. One man's memory of that moment is worth more than gold, and easier to smuggle.]),
+    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. It is drawn to the unexplained, and to anyone who has seen it. Signs here: a survey team digging where no ruins are marked, with army rifles and a diplomatic pouch.]),
+    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. It is drawn to debts, cargo, and desperate people. Signs here: antiquities dealers who suddenly have money, and crates that leave the city without papers.]),
+    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: diggers who cannot remember the last day of the dig.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

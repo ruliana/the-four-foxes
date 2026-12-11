@@ -46,9 +46,9 @@
     ("The Rooftop Storm Rite", [Above the telephone exchange, someone has set a wedding altar under open sky: red silk, two cups, an empty chair. The wind is rising off the river, and the storm is coming in early.]),
   ),
   powers: (
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. Here: one marriage completed under thunder before dawn, and one of its courtiers walks the quarter in flesh, with a title and servants.]),
-    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. Here: it hates the Storm Court as the sea hates the sky. Men at the river docks have started humming the same hymn in their sleep.]),
-    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. Here: it holds the paper on half the quarter's debts, and wants the tongs paying, quiet, and owing it more after tonight.]),
+    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: thunder out of a clear sky, lanterns that gutter all at once, and old men in the tea houses who stop talking when the wind rises.]),
+    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. It is drawn to the drowned, the sleepless, and iron machines. Signs here: men at the river docks humming the same hymn in their sleep.]),
+    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. It is drawn to debts, cargo, and desperate people. Signs here: paper on half the quarter's debts, and polite men who come round to collect.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

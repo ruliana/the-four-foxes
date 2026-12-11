@@ -26,7 +26,7 @@ The five cases of an arc share five Powers. Each case has one home Power and hos
 | The Engine Beneath the Black Tide | The Deep Choir | The Storm Court, The Mnemonic Market |
 | The Tournament at Black Reef | The Black Reef Syndicate | The Storm Court, The Foreign Occult Bureau |
 
-A power entry gives its goal everywhere (same sentence in all three cases), then "Here:" and what it wants in this case. A new case must join the star without breaking the three-cases-per-power rule.
+A power card gives its goal and its motivation, both the same sentence in every case, then "Signs here:" with what people can see of it in this case. Never write what the power wants in this case: a case-specific want points at the solution, and the truth must come from the board. The motivation names the kinds of people, things and places that draw the power, broad enough that the GM can string it to any card. A new case must join the star without breaking the three-cases-per-power rule.
 
 ### Arcs
 
@@ -37,17 +37,22 @@ Cases come in arcs of five. Each arc is one setting with its own five-Power star
 
 | Case (tale) | Leads with | Hosts |
 |---|---|---|
-| The Wolf in Grandmother's Bed (Red Riding Hood) | The Storm Court (borrowed) | The Cornerstone Lodge, The House of Midnight |
+| The Shortcut Through the Canal District (Red Riding Hood, figuratively) | The Storm Court (borrowed) | The Cornerstone Lodge, The House of Midnight |
 | The Sleeper in the Little Bed (Goldilocks) | The Mnemonic Market (borrowed) | The House of Midnight, The Foundling Society |
 | The House That Would Not Blow Down (Three Little Pigs) | The Cornerstone Lodge | The Foundling Society, The Storm Court |
 | The Slipper Left at Midnight (Cinderella) | The House of Midnight | The Storm Court, The Mnemonic Market |
 | The Sugar House in the Pines (Hansel and Gretel) | The Foundling Society | The Mnemonic Market, The Cornerstone Lodge |
 
-Arc II's new Power goals (same sentence in every case):
+Power goals and motivations (the same two sentences in every case; then "Signs here:"):
 
-- The Cornerstone Lodge: a builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns.
-- The House of Midnight: a society couture house that lends people better lives until midnight, and wants every good name in the country on its books.
-- The Foundling Society: a charitable society that takes in lost children, and wants to raise a generation that will never go home.
+- The Storm Court: an exiled court of wind and thunder that wants living bodies to wear again. Drawn to promises, weddings, strong or failing bodies, oaths sworn under an open sky.
+- The Foreign Occult Bureau: a foreign state office that collects impossible things and turns awe into state power. Drawn to the unexplained and to witnesses who can be made to talk.
+- The Mnemonic Market: steals, bottles, and sells memory as alibi, leverage, and identity. Drawn to secrets, grief, and witnesses.
+- The Deep Choir: something below the sea that pulls iron, light, and dreaming minds downward. Drawn to the drowned, the sleepless, iron machines, anything back from the dark.
+- The Black Reef Syndicate: moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. Drawn to debts, cargo, and desperate people.
+- The Cornerstone Lodge: a builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. Drawn to foundations, deeds, and old bargains.
+- The House of Midnight: a society couture house that lends people better lives until midnight, and wants every good name in the country on its books. Drawn to ambition, vanity, and borrowed things.
+- The Foundling Society: a charitable society that takes in lost children, and wants to raise a generation that will never go home. Drawn to the lost, the orphaned, the unwanted, and family secrets about a child's origin.
 
 A new arc borrows two Powers from an earlier arc so the arcs can share one campaign.
 
@@ -155,12 +160,13 @@ Avoid:
 
 ### Powers
 
-Powers should be written in terms of **goals**.
+Powers should be written in terms of **goals** and **motivation**.
 
 Good power nodes answer:
 - what long-range force is in play?
-- what does it want?
-- why does it persist beyond one case?
+- what does it want, in the long run, across every case?
+- what draws it (kinds of people, things, places), broadly enough to connect to any card?
+- how does it show itself here, without saying what it is after here?
 
 Avoid:
 - too much lore

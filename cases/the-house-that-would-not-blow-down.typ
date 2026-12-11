@@ -27,9 +27,9 @@
     ("Foundling Seed", [The Matron + St. Hubert's Home for Foundlings + The Foundling Token. A slow case about an old fire, a fourth boy, and a charity that keeps very careful books.]),
   ),
   crossovers: (
-    ("The Cornerstone Lodge", [Born here; also in _The Wolf in Grandmother's Bed_ and _The Sugar House in the Pines_.]),
+    ("The Cornerstone Lodge", [Born here; also in _The Shortcut Through the Canal District_ and _The Sugar House in the Pines_.]),
     ("The Foundling Society", [From _The Sugar House in the Pines_; also in _The Sleeper in the Little Bed_.]),
-    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Wolf in Grandmother's Bed_ and _The Slipper Left at Midnight_.]),
+    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Shortcut Through the Canal District_ and _The Slipper Left at Midnight_.]),
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
@@ -46,9 +46,9 @@
     ("Storm Flags for Saturday", [The weather bureau has run up storm flags for Saturday night. A surveyor's boy ran back from the dunes swearing the clouds were already turning in a slow ring, right over Juniper Lane, and that the wind smelled of struck matches. The sales office has called in every buyer to sign before the weekend.]),
   ),
   powers: (
-    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. Here: two houses on Juniper Lane went up without a Lodge stone, and fell. The third did not. The Lodge wants what lies under it kept there.]),
-    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. Here: it raised the three brothers and paid for their first tools. Now it wants back a child it says they took with them when they left.]),
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. Here: it was promised a body under this roof long ago, and refused. It has been blowing at one door all winter, and the Court never forgets a refusal.]),
+    ("The Cornerstone Lodge", [A builders' lodge that buries a price under every cornerstone, and wants the whole country standing on foundations it owns. It is drawn to foundations, deeds, and old bargains. Signs here: a square-and-arch mark on the oldest stones in town, and houses that fall when they ought to stand.]),
+    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. It is drawn to the lost, the unwanted, and family secrets. Signs here: grown men who still call a matron "Mother," and records that go missing.]),
+    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: a gale that has blown at one door all winter.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

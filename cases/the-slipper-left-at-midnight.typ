@@ -27,8 +27,8 @@
     ("Bargain Seed", [The Couturière + The Salon of Madame Marraine + The Gold Watch Key. A slow case about what was lent for one night, and who has to pay it back.]),
   ),
   crossovers: (
-    ("The House of Midnight", [Born here; also in _The Wolf in Grandmother's Bed_ and _The Sleeper in the Little Bed_.]),
-    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Wolf in Grandmother's Bed_ and _The House That Would Not Blow Down_.]),
+    ("The House of Midnight", [Born here; also in _The Shortcut Through the Canal District_ and _The Sleeper in the Little Bed_.]),
+    ("The Storm Court", [From _Thunder Over Pell Street_; also in _The Shortcut Through the Canal District_ and _The House That Would Not Blow Down_.]),
     ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Sleeper in the Little Bed_ and _The Sugar House in the Pines_.]),
   ),
 
@@ -46,9 +46,9 @@
     ("The Raid on the Card Party", [Prohibition agents break into Mrs. Tremont's bridge party halfway through the second rubber. Gin goes down the sink. A maid runs out of the area door with something wrapped in a dish towel. Left on the card table is a black beaded evening bag like a thousand others, and not one guest will own it.]),
   ),
   powers: (
-    ("The House of Midnight", [A society couture house that lends people better lives until midnight, and wants every good name in the country on its books. Here: the gown, the car, and the slippers were lent until twelve. One slipper never came back. The House wants it, or something worth more.]),
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. Here: a wedding promised to it in this family a generation ago was never finished. It wants the heir married under thunder by Twelfth Night, to any girl.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: someone's memory of that last dance is for sale. Whoever buys it can tell the heir what only she could know.]),
+    ("The House of Midnight", [A society couture house that lends people better lives until midnight, and wants every good name in the country on its books. It is drawn to ambition, vanity, and borrowed things. Signs here: gowns, cars, and shoes that appear for one night and are never seen in any shop.]),
+    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: clocks that strike out of time, and thunder in January.]),
+    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: guests who remember the ball differently every time they tell it.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

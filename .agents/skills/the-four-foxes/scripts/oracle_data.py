@@ -195,7 +195,8 @@ NODES = {
     "power": {
         "always": [
             "one-sentence goal, the same in every case",
-            "Here: what it wants in this case",
+            "motivation, the same in every case: the kinds of people, things and places that draw it, broad enough that any node could connect",
+            "Signs here: what people can see of it in this case; never what it wants here (a want solves the case)",
         ],
         "components": {
             "face here": [

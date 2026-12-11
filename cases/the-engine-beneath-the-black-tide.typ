@@ -46,9 +46,9 @@
     ("The Storm Out of Season", [A squall rises from flat calm in ten minutes: black cloud over green water, lightning striking the sea in one place again and again. When it passes, the water there is boiling, and something large is rising.]),
   ),
   powers: (
-    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. Here: its hymn is loudest over the trench where the wrecks lie, and it wants the engine, and the man inside it, brought all the way down.]),
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. Here: the Choir's oldest enemy. It raises storms over deep water and wants a captain's body, any captain's, to command a ship again.]),
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: the last memories of drowned sailors, bought from the morgue at a dollar each. Some saw what is under the fog, and the Market has buyers waiting.]),
+    ("The Deep Choir", [Something below the sea that pulls iron, light, and dreaming minds downward. It is drawn to the drowned, the sleepless, and iron machines. Signs here: a hymn heard loudest over deep water, and ships that drift off course toward the trench.]),
+    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: squalls out of flat calm, and lightning that strikes the sea in one place again and again.]),
+    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: a morgue attendant buying drowned sailors' last memories at a dollar each.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

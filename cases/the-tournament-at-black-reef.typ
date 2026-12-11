@@ -46,9 +46,9 @@
     ("The Typhoon Night", [A storm closes the island; no launch can cross. Lightning strikes the arena flagpole three times in an hour. In the morning one of the fighters walks differently, speaks differently, and wins every bout.]),
   ),
   powers: (
-    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. Here: the tournament is its recruiting fair and its auction. It wants fighters, officers, and debts, all signed for by Sunday.]),
-    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. Here: the strongest bodies in the hemisphere, gathered on one island in the storm season. It is shopping.]),
-    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. Here: two of its agents are among the guests, sent to learn what the island sells and to buy what is not for sale.]),
+    ("The Black Reef Syndicate", [Moves narcotics, weapons, relics, and hired muscle behind honest-looking fronts. It is drawn to debts, cargo, and desperate people. Signs here: contracts signed between bouts, and guests who leave the island owing more than they came with.]),
+    ("The Storm Court", [An exiled court of wind and thunder that wants living bodies to wear again. It is drawn to promises, weddings, and bodies, strong or failing. Signs here: the storm season, and a wind that seems to watch the fighters train.]),
+    ("The Foreign Occult Bureau", [A foreign state office that collects impossible things and turns awe into state power. It is drawn to the unexplained, and to anyone who has seen it. Signs here: two guests who ask the same questions in different accents.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────

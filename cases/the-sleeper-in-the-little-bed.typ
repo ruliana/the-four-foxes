@@ -28,7 +28,7 @@
   ),
   crossovers: (
     ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Slipper Left at Midnight_ and _The Sugar House in the Pines_.]),
-    ("The House of Midnight", [From _The Slipper Left at Midnight_; also in _The Wolf in Grandmother's Bed_.]),
+    ("The House of Midnight", [From _The Slipper Left at Midnight_; also in _The Shortcut Through the Canal District_.]),
     ("The Foundling Society", [From _The Sugar House in the Pines_; also in _The House That Would Not Blow Down_.]),
   ),
 
@@ -46,9 +46,9 @@
     ("The Sleepwalker", [Every night the girl walks the house in her sleep and tries every bed in it. Mr. Ursell has rigged a flash camera on the landing. The plates show her clearly, and in two of them a second figure at the end of the hall, seen from behind. Each morning there are wet footprints on the back stairs, larger than hers, going up only.]),
   ),
   powers: (
-    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. Here: a whole life was emptied out of the girl in one night and sold on. The Market wants her kept empty until the buyer has finished using what she was.]),
-    ("The House of Midnight", [A society couture house that lends people better lives until midnight, and wants every good name in the country on its books. Here: the girl's frock is from its winter collection, lent, not sold. Her midnight is long past, and the House is owed.]),
-    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. Here: it says the girl was one of its children and has the paper to prove it. It wants her back before she remembers anything that disagrees.]),
+    ("The Mnemonic Market", [Steals, bottles, and sells memory as alibi, leverage, and identity. It is drawn to secrets, grief, and witnesses. Signs here: a girl with nothing in her head, and a beauty parlour whose customers come out calmer than they went in.]),
+    ("The House of Midnight", [A society couture house that lends people better lives until midnight, and wants every good name in the country on its books. It is drawn to ambition, vanity, and borrowed things. Signs here: a frock too fine for anyone who claims her, with a couture label and a lot number.]),
+    ("The Foundling Society", [A charitable society that takes in lost children, and wants to raise a generation that will never go home. It is drawn to the lost, the unwanted, and family secrets. Signs here: papers that prove whatever their holder needs, and claimants who already know her name.]),
   ),
 
   // ── People · Places · Objects ────────────────────────────────────────────
