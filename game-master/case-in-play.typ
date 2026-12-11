@@ -135,7 +135,7 @@
       [First time the players hear of him. Loose ends: the Seal and Lew Kwan, two. The limit.])
     beat(2, [Sam searches the hall. On the family altar, a ring of clean lacquer where something small and round stood.],
       [The Jade Seal — was taken from → the Wedding Hall.],
-      [Investigating a pin gives a string; a Particular always finds something. The hall now has two strings: full.])
+      [Investigating a pin gives a string; a Particular finds what is there. The hall now has two strings: full.])
     beat(3, [Lester spends an hour with the uncle and asks about Lew Kwan. The uncle lets it slip: Kwan paid the bride's family, not just the caterer.],
       [Lew Kwan — paid a dowry for → the Bride.],
       [Asking someone about a pin investigates it. The uncle matters to no one, so he never goes on the board.])
@@ -158,9 +158,9 @@
     beat(6, [Larry turns the key over. A Canton locksmith's work, made for the sealed doors herbalists keep under their shops.],
       [The Key — fits the black door in → the Herbalist Cellar.],
       [The cellar is new. Loose ends were at the limit, so it goes on already strung.])
-    beat(7, [In the ashes of the herb shop, Moe goes cold. Something huge and angry, up and to the east — toward the telephone exchange.],
+    beat(7, [In the ashes of the herb shop, Moe goes cold. Something huge and angry, up and to the east — toward the telephone exchange. Larry kicks through the ashes too, and finds nothing old.],
       [Pin Something over the Exchange. Loose.],
-      [Sensing the occult pins something unnamed. What it is comes later.])
+      [Sensing the occult pins something unnamed; what it is comes later. Larry's lore has nothing to work on, so it finds nothing.])
     callout(label: "The GM settles", [
       #set text(size: 8.2pt)
       The GM can now name a who, what, and why that fits every string told so far. *Who:* the Magistrate in Exile, a courtier of the Storm Court. *What:* he bought the bride through Lew Kwan, to finish a marriage under thunder and wear her body. She stole the seal and hid in the herbalist's cellar; he burned the shop to drive her out. *Why:* the Court wants living bodies again.
@@ -171,9 +171,9 @@
     beat(8, [Lester takes Lew Kwan to lunch and lets him talk.],
       [Lew Kwan — brokered the match for → the Magistrate in Exile.],
       [The Magistrate is new, and the board is at its limit: he goes on strung. Lew Kwan is full.])
-    beat(9, [The key turns in the black door. Cracked jars, small burned handprints, and in a jar of dried roots, the seal.],
+    beat(9, [The key turns in the black door. Cracked jars, small burned handprints, and in a jar of dried roots, the seal. Sam wants to search the cellar again.],
       [The Jade Seal — is hidden in → the Herbalist Cellar.],
-      [The bride has been and gone. The foxes hold the seal.])
+      [The cellar has given its all, and the GM says so: there is nothing else to find here. The bride has been and gone; the foxes hold the seal.])
     snapshot("The board after beat 9", ([The Bride — fled from → the Wedding Hall.], [The Jade Seal — was taken from → the Wedding Hall.], [Lew Kwan — paid a dowry for → the Bride.], [The Key — fits the black door in → the Herbalist Cellar.], [Lew Kwan — brokered the match for → the Magistrate.], [The Jade Seal — is hidden in → the Herbalist Cellar.],), [the Herb Shop Burned, Something over the Exchange.])
   },
   [Settle · Beats 6–9],

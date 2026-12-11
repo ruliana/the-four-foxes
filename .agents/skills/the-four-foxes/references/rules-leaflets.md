@@ -37,7 +37,9 @@ Terms: the graph is the **Case Board**; nodes are **pins**; connections are **st
 - **string** when the foxes visit or investigate a pin (asking a third party about it counts): it reveals how that pin connects to another, or how two others connect
 - a pin with **two strings is full**, three only when it makes sense; investigating a full pin pins something new, unconnected; the cap holds at **both ends** of a string
 - **loose end = a pin with no strings**; **0–2**, never three; at the limit, a new pin goes on already strung
-- **Particulars** yield a pin or a string; sensing the occult (Moe, Molly) pins something unnamed, named later when investigated
+- **each way of looking** (a search, a question, a Particular) gives one clue (pin or string) or nothing; a method with nothing to work on finds nothing
+- **given its all**: when the GM judges a pin exhausted (their call, not a string count), further investigation finds nothing and the GM says so plainly, so the foxes never search one scene forever
+- **Particulars** yield a pin or a string when there is something to find; sensing the occult (Moe, Molly) pins something unnamed, named later when investigated
 - **push back**: when the foxes pay a cost or a scene stalls, add one pin or one string, never both; events work best; always telegraph it
 - **strings are facts once told**: a string is fixed once the GM narrates it; untold strings may still change; anything invented must fit every told string
 - **settle**: no fixed trigger and no crossroads; the GM settles once they can name a who, what, why that fits every told string; later strings lead toward it
