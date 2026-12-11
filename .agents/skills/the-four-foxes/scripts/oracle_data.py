@@ -1,7 +1,8 @@
 """Option lists for oracle.py.
 
 Every option is a blank to fill, never content. "___" marks where the case's
-own nouns go. A (text, weight) tuple makes an option come up more often.
+own nouns go. Options never stage how or when the foxes meet a node;
+the GM decides that in play. A (text, weight) tuple makes an option come up more often.
 """
 
 ODDITY = [
@@ -88,7 +89,7 @@ NODES = {
             ],
             "open with": [
                 "the look",
-                "caught mid-action",
+                "a habit: what they are always doing",
                 "what others say about them",
                 "the mystery",
             ],
@@ -97,7 +98,7 @@ NODES = {
     },
     "place": {
         "always": [
-            "what is happening when the foxes arrive",
+            "what usually goes on here",
             "who is around",
             "one strong sense",
             "an oddity",
@@ -119,7 +120,7 @@ NODES = {
                 "someone's absence",
                 "a trace of a recent visit",
                 "what the locals won't touch",
-                "changing while the foxes are there",
+                "different by day and by night",
             ],
             "open with": ["the activity", "the sense", "a person", "the oddity"],
         },
@@ -162,7 +163,7 @@ NODES = {
         "components": {
             "time": [
                 "already happened",
-                "happening now",
+                "still going on",
                 "about to happen",
                 "keeps happening",
                 "happened before, long ago",

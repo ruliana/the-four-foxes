@@ -4,3 +4,4 @@ context.md
 *.pdf
 _site/
 .oracle/
+__pycache__/
