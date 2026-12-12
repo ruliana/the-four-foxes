@@ -12,6 +12,10 @@ Use this reference when you need structure, layout assumptions, or repo-wide fac
 - `game-master/gm-leaflet.typ` — GM-facing trifold about diceless play, scene framing, stakes, and improvisation
 - `game-master/case-board.typ` — the Case Board: the GM-only board of pins and strings that grows during play until the case is solved
 - `game-master/case-in-play.typ` — A Case in Play: one full Pell Street case on the board, beat by beat, seed to Solve
+- `game-master/scene-maker.typ` — The Scene Maker: two landscape pages (not a trifold). Front: every Particular as rows and columns, blank cells for scene ideas. Back: pairings (foils, enablers, clashes, echoes), cannot traps, spotlight tick strip
+- `game-master/scene-card.typ` — The Scene Card: four fill-in cards per sheet (spotlight, want, obstacle, first line, three options with time/position/exposure/damage boxes, mark left); back: price tags and dilemma shapes
+- `game-master/case-pressure.typ` — Case Pressure: one fill-in page per case (off-screen moves, three set pieces with Particular numbers, four spotlight beats)
+- `game-master/_sheet.typ` — shared page setup, header and the short Particular labels (1–27) for the sheets; must track characters/
 - `cases/*.typ` — case data (palette, cover text, seeds, premise, people/places/objects) passed to `case-leaflet`
 - `cases/_powers.typ` — the shared Power cards; cases list their Powers by name from here (skipped by the build because of the `_`)
 - `assets/` — generated portraits and other sheet-ready image assets
