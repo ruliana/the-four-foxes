@@ -47,6 +47,12 @@ Power cards live in `cases/_powers.typ`, one card per Power: what it is, what it
 
 A new arc borrows two Powers from an earlier arc so the arcs can share one campaign.
 
+### Settings and the Foxes' nationality
+
+The Foxes travel the world, and nothing in the material says where they are from: they could be American, Canadian, English, or Australian. Never write a case, rule, or Power card from one nation's point of view: no "the country", "our shores", "abroad", or a home city for the agency. Local currency, police, and laws belong to the case's own setting, named or glossed as such.
+
+Spread an arc's cases around the world, and pick some unusual settings. Current settings: Storm Season: New York's Chinatown, a desert city, Osaka, the northern sea lanes, a private island. Long Winter: Buffalo, Long Island, Harbin (Manchuria), North Karelia (Finland), Istanbul. Check each locale's 1926 facts (laws, currency, calendar, who lived there) before writing.
+
 ### Card standard
 
 About 50–70 words per card. A card never maps connections to other cards; the board does that. Every card must carry something the GM can use:
