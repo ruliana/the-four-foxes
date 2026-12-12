@@ -53,6 +53,8 @@ The Foxes travel the world, and nothing in the material says where they are from
 
 Spread an arc's cases around the world, and pick some unusual settings. Current settings: Storm Season: New York's Chinatown, a desert city, Osaka, the northern sea lanes, a private island. Long Winter: Buffalo, Long Island, Harbin (Manchuria), North Karelia (Finland), Istanbul. Check each locale's 1926 facts (laws, currency, calendar, who lived there) before writing.
 
+Each arc has a **gazetteer** leaflet, `cases/gazetteer-<arc>.typ`, built on `cases/_gazetteer.typ`: the world that season on the flap, then one entry per case's place (in 1926, who runs it, money, law, getting there, words) and travel times between them. Case leaflets carry no setting background; it goes in the gazetteer. When a case is added or moved, update its arc's gazetteer. A place a case leaves unnamed gets a suggested real region in its gazetteer entry, never in the case. Never name an arc's films or tales in a gazetteer.
+
 ### Card standard
 
 About 50–70 words per card. A card never maps connections to other cards; the board does that. Every card must carry something the GM can use:
