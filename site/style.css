@@ -293,6 +293,8 @@ main {
   height: 100%;
   width: auto;
 }
+/* A one-page sheet, not a trifold: show its left edge (title and row labels). */
+.file__sheet--sheet img { right: auto; left: 0; }
 
 .file__line {
   flex: 1;
