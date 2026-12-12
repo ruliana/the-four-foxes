@@ -305,7 +305,7 @@
     v(0.25em)
     typed([THE FOUR FOXES DETECTIVE AGENCY], size: 6.6pt, fill: p.dark-accent, tracking: 1.6pt)
     v(0.1em)
-    typed([EST. 1923 · NEW YORK], size: 5.8pt, tracking: 1.6pt)
+    typed([EST. 1923], size: 5.8pt, tracking: 1.6pt)
     v(0.2em)
     deco-rule(length: 72%)
     v(0.55em)
