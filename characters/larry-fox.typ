@@ -12,9 +12,9 @@
   name:        "Larry Fox",
   nickname:    "Bold Larry",
   description: [Larry is in his middle 40s. He's a natural explorer like his
-    father, and despite his age is the most physically capable of the brothers.
+    father, and despite his age is the most physically capable of the siblings.
     The world is a puzzle of ancient stones and hidden paths — and Larry has
-    never once waited for the others to catch up. His brothers call him
+    never once waited for the others to catch up. His family calls him
     "Reckless Larry".],
   motto:       "After me!",
   portrait:    "assets/larry-fox.png",

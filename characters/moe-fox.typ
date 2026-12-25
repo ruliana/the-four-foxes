@@ -12,7 +12,7 @@
   name:        "Moe Fox",
   nickname:    "Grumpy Moe",
   description: [Moe is in his early 50s. He was never an action guy, but always
-    felt responsible for his brothers since their father disappeared. He carries
+    felt responsible for the younger ones since their father disappeared. He carries
     that burden with the grim resolve of a man who has seen too much and sleeps
     too little.],
   motto:       "Nobody hits a Fox but me!",
