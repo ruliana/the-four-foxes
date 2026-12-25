@@ -18,7 +18,7 @@ This skill now routes specialized work into smaller reference documents. Read th
 - editing `game-master/gm-leaflet.typ` or `game-master/case-board.typ`
 - creating or revising cases, clues, suspects, twists, node lists, or GM-facing material
 - drafting or revising a character's name, nickname, motto, description, play notes, or Personal Particulars
-- generating or refining prompts for character portraits or location illustrations
+- drawing or changing a character portrait, or refining prompts for location illustrations
 - copying approved generated images into the project and wiring them into a character sheet
 - compiling a leaflet to PDF
 - fixing layout, color, font, spacing, rendering, overflow, or printer-friendliness issues
@@ -49,6 +49,7 @@ This skill now routes specialized work into smaller reference documents. Read th
 - `references/` — this skill's guidance documents
 - `scripts/compile-all.sh` — compile all leaflets (skips `_*.typ` partials)
 - `scripts/preview-pdf.sh` — render PNG previews of both pages of a leaflet
+- `scripts/portrait.py` — draw, change and finish character portraits in the house style
 
 ## Read these references for the matching task
 
@@ -74,7 +75,7 @@ Read:
 - `references/repository-map.md`
 - `references/typst-layout-and-qa.md` if you will edit Typst or compile
 
-### For portrait or location image prompts
+### For character portraits or location image prompts
 Read:
 - `references/image-direction.md`
 - `references/repository-map.md` if the prompt is for a sheet asset

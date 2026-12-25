@@ -16,7 +16,7 @@
     Sam reads the room — the scuff marks, the ash on the floor, the tilt of a
     man's chin. Most of the time sober enough to see what others miss. Most of
     the time.],
-  motto:       "It's obvious, isn't it?",
+  motto:       "Isn’t it obvious?",
   portrait:    "assets/sam-fox.png",
 
   particulars-items: (

@@ -16,7 +16,7 @@
     The world is a puzzle of ancient stones and hidden paths — and Larry has
     never once waited for the others to catch up. His brothers call him
     "Reckless Larry".],
-  motto:       "Me first!",
+  motto:       "After me!",
   portrait:    "assets/larry-fox.png",
 
   particulars-items: (

@@ -4,22 +4,27 @@ Use this reference when creating portrait prompts, location prompts, or other sh
 
 ## House style for character portraits
 
-Anchor portrait prompts to the **approved later Moe portrait**, not just to a generic pulp look.
+The eight foxes are one set. Moe is the approved original; the other seven were drawn to match him with the same model, the same style reference and the same finish. `scripts/portrait.py` fixes all three. This is the agreed formula: use it for every new portrait. Prompts alone drift from one image to the next (line weight, grey wash, white or sepia paper), so don't mix in images made another way.
 
-Target this exact visual direction:
-- **stark black-and-white pulp illustration**
-- **bold brush-and-ink linework**
-- **thick dramatic strokes**
-- **heavy use of negative space**
-- **strong graphic shapes**
-- **deep blacks and clear light areas**
-- **only sparse, purposeful crosshatching**
-- **tight chest-up composition** with the face dominating the frame
-- **very simple backgrounds** built from shadow masses, not scenery clutter
-- **1920s period clothing**, but costume detail must stay secondary to the face
-- the image should feel like a **lost 1920s newspaper adventure illustration or pulp interior plate**, not modern glossy concept art
+The style reference is `assets/portrait-style.png`, taken from the approved later Moe portrait:
+- **stark black-and-white pulp illustration**, like a lost 1920s newspaper adventure plate
+- **bold brush-and-ink linework** and strong graphic shapes, with only sparse, purposeful crosshatching
+- **exactly three tones**: ink `#1a1714`, one flat wash `#cdc5b4`, paper `#f6efdf` (the leaflets' manila). No other greys, no texture, no gradients
+- **light from the upper right**, the left side of the face in shadow
+- **tight head-and-shoulders framing**, facing the viewer: eyes on the vertical centre line and 35% of the way down the frame, chin at about 70%
+- **1920s period clothing**, secondary to the face
+- **the same background layout**: wash wall on the left, black doorway behind the head, one motif on the right
 
-This is the default house style because it survives the small horizontal cover slot much better than painterly or low-contrast alternatives.
+The motif on the right belongs to the role, so a brother and his sister counterpart share it:
+
+| Role | Motif |
+| --- | --- |
+| Moe, Molly | office window blind |
+| Larry, Mary | ancient carved stone pillar |
+| Sam, Samantha | venetian blind with hard slat shadows |
+| Lester, Lisa | art-deco sunburst |
+
+The siblings share a father but not a mother, so they can be of different races. What they have in common is his narrow, sharp, watchful gaze.
 
 ## Lessons learned from portrait prompting
 
@@ -30,20 +35,16 @@ This is the default house style because it survives the small horizontal cover s
 5. If the first result looks good standalone but weak in the sheet, tighten the prompt toward **higher contrast, simpler shapes, fewer details, and less torso or hands**.
 6. Keep the tone serious: **never parody, never celebrity likeness, never comedy**, even when using old-screen-persona inspiration.
 
-## Character portrait prompt checklist
+## Character portrait description checklist
 
-Include most of these in the prompt:
-- horizontal format
-- chest-up or very tight waist-up crop
-- face large and readable
-- black-and-white only when targeting the approved house style
-- bold brush-and-ink linework
-- thick dramatic strokes
-- strong negative space and shadow masses
-- deep blacks with limited midtones
-- minimal background
-- period-accurate 1920s wardrobe
-- explicit avoid-list for photorealism, grayscale airbrush rendering, soft digital shading, clutter, text, extra characters, dominant props, and comedy or parody
+`portrait.py` adds the ink style, framing, light and tones. Describe only what is particular to this person, in this order:
+- who: race, sex, age, build, face shape, hair, facial hair, eyes
+- clothes: period-accurate 1920s wardrobe, one or two props at most
+- expression, in visible terms (raised eyebrow, crooked half-smile)
+- background: the motif on the right
+- what to leave out, when the style reference leaks through: "No moustache, no cigar, no tie"
+
+Avoid colour words (brown skin, leather brown, khaki): they bring colour in. For darker skin write "skin shaded with the flat grey tone, solid black shadows and white highlights". Leave out names, backstory and mood that can't be seen.
 
 ## Location and establishing-shot guidance
 
@@ -79,14 +80,17 @@ For location prompts, specify:
 
 ## Workflow for generating and integrating a portrait image
 
-1. Start from the character's physical read, not only mood.
-2. Write a Gemini-ready or model-ready prompt using the portrait guidance above.
-3. Generate the image and inspect it on its own.
-4. Copy the approved image into `assets/`.
-5. Pass `portrait: "assets/your-file.png"` in the relevant `leaflet.with(...)` call.
-6. Compile the affected sheet.
-7. Export a preview PNG from the PDF and inspect the actual cover panel.
-8. If it does not read well at small size, simplify the prompt and regenerate.
+1. Write the description from the character's physical read, using the checklist above.
+2. Draw a few seeds and pick one:
+   `portrait.py draw raw.png "A Turkish harbour pilot in his 60s, ..." --seed 11`
+3. Fix flaws by editing the drawing you picked, not by starting over:
+   `portrait.py draw raw2.png "Replace the turtleneck with a buttoned white collar." --edit raw.png`
+   The same command changes an existing fox: pass their portrait from `assets/`.
+4. Flatten to the three tones and crop to 4:3. Use `--crop X,Y,WIDTH` (in pixels of the drawing) to put the eyes on the centre line, 35% of the way down:
+   `portrait.py finish raw2.png assets/your-file.png --crop 60,0,900`
+5. Look at it next to the eight existing portraits before going further. If it doesn't look like one of the set, redraw it.
+6. Pass `portrait: "assets/your-file.png"` in the relevant `leaflet.with(...)` call and compile the sheet.
+7. Export a preview PNG and inspect the actual cover panel. If it does not read well at small size, simplify the description and redraw.
 
 ## Workflow for generating a location image prompt
 
