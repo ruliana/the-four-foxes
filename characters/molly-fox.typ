@@ -1,4 +1,4 @@
-// Molly Fox — "Grumpy Molly"
+// Molly Fox — "Icy Molly"
 // The Four Foxes, 1926 · sister counterpart of Moe Fox (same role)
 
 #import "../_character-template.typ": leaflet
@@ -10,13 +10,13 @@
 
   // ── Character ────────────────────────────────────────────────────────────
   name:        "Molly Fox",
-  nickname:    "Grumpy Molly",
-  description: [Molly is in her early 50s. She was never an action girl, but
-    she has kept the family together since their father disappeared: the
-    rent, the bail money, the bruises. She runs the agency like a boarding
-    house with a bad reputation, and she has not had a full night's sleep
-    since 1911.],
-  motto:       "Nobody hits my family but me!",
+  nickname:    "Icy Molly",
+  description: [Molly is in her early 50s and passes for 40 until you stand
+    close, which few people dare. She has the manners of a duchess and the
+    eyes of a judge about to pass sentence. She was never an action girl.
+    She took charge of the family when their father disappeared, and nobody
+    has found the courage to discuss it since.],
+  motto:       "Kindly take your hands off my family.",
   portrait:    "assets/molly-fox.png",
 
   particulars-items: (
@@ -29,8 +29,8 @@
     [If she shoots or throws something, she has the precision of a drunken raccoon.],
   ),
   play-notes: (
-    [Carry the scene like the tired eldest: watchful, protective, and already expecting trouble.],
-    [Let her toughness sharpen when one of the others is at risk; otherwise, her limits can show.],
-    [Use her supernatural sense as bad weather in the bones — certainty that something is wrong, even before she can name it.],
+    [Never raise her voice. Molly is polite, precise, and impossible to impress; let one long look do the work.],
+    [When one of the others is in danger, keep the manners and drop the mercy. Otherwise, treat a fight as beneath her. She cannot win it anyway.],
+    [Play her supernatural sense as a sudden chill — certainty that something is wrong, even before she can name it.],
   ),
 )

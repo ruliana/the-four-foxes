@@ -34,7 +34,8 @@ The siblings share a father but not a mother, so they can be of different races.
 4. Optimize for **small-print readability**: big face, clean silhouette, minimal background, no fussy props.
 5. If the first result looks good standalone but weak in the sheet, tighten the prompt toward **higher contrast, simpler shapes, fewer details, and less torso or hands**.
 6. Keep the tone serious: **never parody, never celebrity likeness, never comedy**, even when using old-screen-persona inspiration.
-7. **Set the age on purpose.** This ink style adds about ten years: every heavy stroke on a face reads as a wrinkle, and light hair reads as grey. Write the age as a number ("a woman of fifty, not older"), rule out hollow cheeks and a sagging jaw, and ask for folds that are "short and faint". Don't remove every line, or the same face drops to about thirty. Check the result against the age printed on the leaflet.
+7. **Set the age on purpose.** This ink style adds about ten years: every heavy stroke on a face reads as a wrinkle, and light hair reads as grey. Write the age as a number ("a woman of fifty, not older"), rule out hollow cheeks and a sagging jaw, and ask for folds that are "short and faint". Don't remove every line, or the same face drops to about thirty. Ask for the wrinkles you keep as "thin black ink lines", because the finish drops faint grey ones. Check the result against the age printed on the leaflet.
+8. **Keep the eyes open.** "Half-lowered lids" or "looking down at the viewer" comes out as closed eyes. Write "stares straight into the viewer's eyes".
 
 ## Character portrait description checklist
 
