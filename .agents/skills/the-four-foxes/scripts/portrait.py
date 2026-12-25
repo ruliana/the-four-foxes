@@ -15,8 +15,8 @@ draw    writes a 1024 x 768 raw drawing. Describe the person, the clothes, the
 finish  cuts the raw drawing to exactly three tones (ink, wash, paper) and to
         4:3 at 1600 x 1200. --crop picks a 4:3 area of the raw, in raw pixels.
 
-draw needs about 16 GB of RAM and a 16 GB download on first use, no GPU. It
-takes about 5 minutes on 4 CPU cores.
+draw needs no GPU: about 10 GB of free RAM, a 16 GB download on first use, and
+4 to 5 minutes a portrait on 4 CPU cores.
   pip install torch diffusers transformers accelerate opencv-python-headless
 """
 import argparse
@@ -42,8 +42,9 @@ STYLE = (
 )
 EDIT = (
     "Edit this black-and-white ink drawing. Keep the same person, the same face, expression and pose, "
-    "the same framing, the same background, the same bold brush-and-ink linework, solid black shadows "
-    "and flat light-grey shadow shapes. Change only this: "
+    "the same framing, the same background, the same bold brush-and-ink linework and solid black shadows, "
+    "and every flat light-grey area exactly where it is, including the grey shading on the skin. "
+    "Change only this: "
 )
 RULES = (
     " Narrow, sharp, watchful eyes. 1926 clothing. Strictly monochrome like a newspaper printing plate: "
@@ -69,11 +70,11 @@ def draw(out, description, seed, edit):
 
     # The text encoder and the image model don't fit in 16 GB together: load one, then the other.
     with torch.inference_mode():
-        pipe = Flux2KleinPipeline.from_pretrained(path, transformer=None, vae=None, torch_dtype=torch.bfloat16)
+        pipe = Flux2KleinPipeline.from_pretrained(path, transformer=None, vae=None, dtype=torch.bfloat16)
         embeds = pipe.encode_prompt(prompt)[0]
         del pipe
         gc.collect()
-        pipe = Flux2KleinPipeline.from_pretrained(path, text_encoder=None, tokenizer=None, torch_dtype=torch.bfloat16)
+        pipe = Flux2KleinPipeline.from_pretrained(path, text_encoder=None, tokenizer=None, dtype=torch.bfloat16)
         image = pipe(image=reference, prompt_embeds=embeds, width=1024, height=768, num_inference_steps=4,
                      guidance_scale=1.0, generator=torch.Generator().manual_seed(seed)).images[0]
     image.save(out)
