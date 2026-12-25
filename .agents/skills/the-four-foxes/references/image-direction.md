@@ -34,11 +34,12 @@ The siblings share a father but not a mother, so they can be of different races.
 4. Optimize for **small-print readability**: big face, clean silhouette, minimal background, no fussy props.
 5. If the first result looks good standalone but weak in the sheet, tighten the prompt toward **higher contrast, simpler shapes, fewer details, and less torso or hands**.
 6. Keep the tone serious: **never parody, never celebrity likeness, never comedy**, even when using old-screen-persona inspiration.
+7. **Set the age on purpose.** This ink style adds about ten years: every heavy stroke on a face reads as a wrinkle, and light hair reads as grey. Write the age as a number ("a woman of fifty, not older"), rule out hollow cheeks and a sagging jaw, and ask for folds that are "short and faint". Don't remove every line, or the same face drops to about thirty. Check the result against the age printed on the leaflet.
 
 ## Character portrait description checklist
 
 `portrait.py` adds the ink style, framing, light and tones. Describe only what is particular to this person, in this order:
-- who: race, sex, age, build, face shape, hair, facial hair, eyes
+- who: race, sex, age as a number (see lesson 7), build, face shape, hair, facial hair, eyes
 - clothes: period-accurate 1920s wardrobe, one or two props at most
 - expression, in visible terms (raised eyebrow, crooked half-smile)
 - background: the motif on the right
