@@ -122,7 +122,7 @@ New characters can be:
 3. Draft the character in plain language before writing Typst.
 4. Convert the concept into `name`, `nickname`, `description`, `motto`, `particulars-items`, and `play-notes`.
 5. Keep the Personal Particulars concrete and table-usable.
-6. If the sheet should include art, generate a portrait prompt optimized for the small horizontal cover slot.
+6. If the sheet should include art, draw the portrait with `scripts/portrait.py` so it matches the set (see `image-direction.md`).
 7. Compile the new sheet.
 8. Preview the PDF and check density, overflow, and readability.
 
