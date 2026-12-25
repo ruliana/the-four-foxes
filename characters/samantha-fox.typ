@@ -17,7 +17,7 @@
     floor, the tilt of a man's chin. Most of the time sober enough to see
     what others miss. Most of the time.],
   motto:       "Oh, honey. It's obvious.",
-  portrait:    none,
+  portrait:    "assets/samantha-fox.png",
 
   particulars-items: (
     [If sober and given enough time, she can find anything odd in a place or situation. It is always something relevant to the case.],

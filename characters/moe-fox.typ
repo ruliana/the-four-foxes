@@ -16,7 +16,7 @@
     that burden with the grim resolve of a man who has seen too much and sleeps
     too little.],
   motto:       "Nobody hit my brothers, except me!",
-  portrait:    "assets/moe-fox-2.png",
+  portrait:    "assets/moe-fox.png",
 
   particulars-items: (
     [He cannot win a fight unless one of his siblings is in danger.],

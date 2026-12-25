@@ -18,7 +18,7 @@
     never needed to. Her family finds her exasperating;
     everyone else, irresistible.],
   motto:       "Relax, darling. I have it under control.",
-  portrait:    none,
+  portrait:    "assets/lisa-fox.png",
 
   particulars-items: (
     [Given enough time, she can convince anyone to do whatever she wants, as long as it is not obviously life-risking.],

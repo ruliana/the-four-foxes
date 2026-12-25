@@ -17,7 +17,7 @@
     tombs on a borrowed rope, and she has never once waited for the others
     to catch up. Her family calls her "Reckless Mary".],
   motto:       "Ladies first!",
-  portrait:    none,
+  portrait:    "assets/mary-fox.png",
 
   particulars-items: (
     [She can answer any question about ancient history or artifacts, or know where to find the answer given enough time.],

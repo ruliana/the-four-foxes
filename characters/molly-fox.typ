@@ -17,7 +17,7 @@
     house with a bad reputation, and she has not had a full night's sleep
     since 1911.],
   motto:       "Nobody hits my family but me!",
-  portrait:    none,
+  portrait:    "assets/molly-fox.png",
 
   particulars-items: (
     [She cannot win a fight unless one of her siblings is in danger.],
