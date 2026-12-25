@@ -96,7 +96,7 @@ A strong name should help the player picture the character before reading the sh
 ## Allowed character relationships
 
 New characters can be:
-- an alternative version of one of the brothers
+- an alternative version of one of the Foxes
 - a sister or other family variant with completely different particulars
 - a family friend
 - an acquaintance of the Foxes
@@ -133,4 +133,5 @@ Before finishing, confirm:
 - the Personal Particulars are concrete and table-usable
 - the sheet shows both leverage and limits
 - the language is playable rather than generic
+- the wording fits a crew that mixes brothers and sisters: "siblings", "family", "the others", never "the brothers" for the whole crew
 - the result still feels like it belongs in The Four Foxes

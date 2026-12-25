@@ -12,7 +12,7 @@
   name:        "Sam Fox",
   nickname:    "Cunning Sam",
   description: [Sam is in his late 30s. He's the only real detective of the
-    four brothers. While the others charge ahead or charm their way through,
+    four. While the others charge ahead or charm their way through,
     Sam reads the room — the scuff marks, the ash on the floor, the tilt of a
     man's chin. Most of the time sober enough to see what others miss. Most of
     the time.],

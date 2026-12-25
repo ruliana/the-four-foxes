@@ -18,7 +18,7 @@
   title:       ("The House That Would", "Not Blow Down"),
   tagline:     ["Plaster, timber, brick, a gale with a grudge, and three brothers who will not open the door."],
   summary:     [A winter gale flattens two show houses in a half-built suburb and leaves every other house on the street standing. The three brothers who built them have shut themselves inside the third, the brick one. Every night something knocks and asks, very reasonably, to be let in.],
-  use-when:    [Use it for a siege, a land swindle, a family that keeps its secrets from outsiders, and weather that takes sides. The foxes are brothers too; let the two families look at each other.],
+  use-when:    [Use it for a siege, a land swindle, a family that keeps its secrets from outsiders, and weather that takes sides. The foxes are siblings too; let the two families look at each other.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Any three cards start a case. A different three, a different mystery.],
