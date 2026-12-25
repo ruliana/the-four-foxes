@@ -16,7 +16,7 @@
     through, Sam reads the room — the lipstick on a glass, the ash on the
     floor, the tilt of a man's chin. Most of the time sober enough to see
     what others miss. Most of the time.],
-  motto:       "Oh, honey. It's obvious.",
+  motto:       "Oh, honey. It’s obvious.",
   portrait:    "assets/samantha-fox.png",
 
   particulars-items: (

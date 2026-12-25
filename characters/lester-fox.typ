@@ -15,7 +15,7 @@
     _bon-vivant_, all good food and good company, and a natural with people. He moves through a room like he
     owns it and leaves like he never needed to. His brothers find him
     exasperating. Everyone else finds him irresistible.],
-  motto:       "Relax, ok? I have it under control.",
+  motto:       "Relax, my friend. I’ve got it under control.",
   portrait:    "assets/lester-fox.png",
 
   particulars-items: (

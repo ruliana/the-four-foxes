@@ -4,7 +4,7 @@ Use this reference when creating portrait prompts, location prompts, or other sh
 
 ## House style for character portraits
 
-The eight foxes are one set. Moe is the approved original; the other seven were drawn to match him with the same model, the same style reference and the same finish. `scripts/portrait.py` fixes all three, so use it for any new portrait. Prompts alone drift from one image to the next (line weight, grey wash, white or sepia paper), so don't mix in images made another way.
+The eight foxes are one set. Moe is the approved original; the other seven were drawn to match him with the same model, the same style reference and the same finish. `scripts/portrait.py` fixes all three. This is the agreed formula: use it for every new portrait. Prompts alone drift from one image to the next (line weight, grey wash, white or sepia paper), so don't mix in images made another way.
 
 The style reference is `assets/portrait-style.png`, taken from the approved later Moe portrait:
 - **stark black-and-white pulp illustration**, like a lost 1920s newspaper adventure plate

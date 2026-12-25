@@ -15,7 +15,7 @@
     felt responsible for his brothers since their father disappeared. He carries
     that burden with the grim resolve of a man who has seen too much and sleeps
     too little.],
-  motto:       "Nobody hit my brothers, except me!",
+  motto:       "Nobody hits a Fox but me!",
   portrait:    "assets/moe-fox.png",
 
   particulars-items: (
