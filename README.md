@@ -18,11 +18,12 @@ This repository is organized around **content ownership** rather than a fixed li
 
 ## What lives here
 
-The project currently supports three main kinds of material:
+The project currently supports four main kinds of material:
 
 - **characters** — playable foxes and other character leaflets
 - **game-master** — GM-facing guidance, procedure, and reference material
 - **cases** — mystery-specific scenario leaflets and reusable case content
+- **photo-cards** — one sheet of cut-out picture cards per case, for the players
 
 Around those, the repository also keeps:
 
@@ -37,12 +38,14 @@ Around those, the repository also keeps:
 ├── characters/    # playable character leaflets
 ├── game-master/   # GM-facing procedure, play guidance, and reference leaflets
 ├── cases/         # case-specific mysteries and scenario material
+├── photo-cards/   # picture cards for the players, one sheet per case
 ├── assets/        # portraits, preview images, and other artwork
 ├── fonts/         # vendored display fonts (Limelight, Special Elite) + licenses
 ├── _print.typ               # print formats, page geometry, trifold(), print instructions
 ├── _style.typ               # shared fonts, palette, helpers
 ├── _character-template.typ  # layout for character leaflets
 ├── _case-template.typ       # layout for case leaflets
+├── _photo-cards-template.typ # layout for photo card sheets
 ├── site/                    # GitHub Pages download site (HTML, CSS, fonts)
 ├── .github/workflows/       # CI: builds leaflets + site, publishes Pages and releases
 └── .agents/                 # project workflow docs, references, and helper scripts

@@ -5,6 +5,8 @@
 # PDFs per format.
 #
 # PDFs are named <leaflet>-<format>.pdf, e.g. moe-fox-a4-single-sided.pdf.
+# The photo cards are named <case>-photo-cards-<paper>.pdf and get their own ZIP
+# per paper size.
 set -euo pipefail
 
 cd "$(dirname "$0")/../../../.."
@@ -35,5 +37,13 @@ done < <(find characters game-master cases -name '*.typ' ! -name '_*' | sort)
 
 for format in "${formats[@]}"; do
   (cd "$out/pdf" && zip -q -9 "../four-foxes-$format.zip" ./*-"$format".pdf)
+done
+for paper in a4 letter; do
+  while IFS= read -r src; do
+    name="$(basename "${src%.typ}")"
+    echo "Building $name ($paper)"
+    typst compile --root . --font-path fonts --input paper="$paper" "$src" "$out/pdf/$name-$paper.pdf"
+  done < <(find photo-cards -name '*.typ' ! -name '_*' | sort)
+  (cd "$out/pdf" && zip -q -9 "../four-foxes-photo-cards-$paper.zip" ./*-photo-cards-"$paper".pdf)
 done
 echo "Site built in $out/"
