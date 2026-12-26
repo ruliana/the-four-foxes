@@ -20,7 +20,7 @@ Good sources of inspiration:
 - older references are often stronger because they shaped later ones
 
 Think in combinations like these:
-- Moe: the grumpy older brother with a bit of Moe from the Three Stooges
+- Moe: the grumpy older brother, mean and worn out, with a bit of Moe from the Three Stooges and the mood of Arthur Shelby from Peaky Blinders
 - Molly: an ice-cold aristocrat who holds Moe's role. A sister shares her brother's Particulars, not necessarily his personality
 - Larry: an all-action Indiana Jones type
 - Sam: a hard-boiled detective with a pinch of Jackie Chan when drunk
