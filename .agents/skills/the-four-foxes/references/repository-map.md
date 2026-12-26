@@ -8,6 +8,8 @@ Use this reference when you need structure, layout assumptions, or repo-wide fac
 - `_print.typ` — print formats, geometry (`panel-h`, `col-gap`, `panel-w`), `trifold()`, print/fold instructions
 - `_character-template.typ` — character trifold template (`leaflet`)
 - `_case-template.typ` — case trifold template (`case-leaflet`)
+- `_strings.typ` — every fixed word the templates print, in English (`en`) and Brazilian Portuguese (`pt`); a leaflet picks with `lang:`
+- `pt-br/` — the Brazilian Portuguese leaflets, same folders and file names as the English ones (see `translation.md`)
 - `characters/*-fox.typ` — character-specific files that import the template and override palette and content
 - `game-master/gm-leaflet.typ` — GM-facing trifold about diceless play, scene framing, stakes, and improvisation
 - `game-master/case-board.typ` — the Case Board: the GM-only board of pins and strings that grows during play until the case is solved

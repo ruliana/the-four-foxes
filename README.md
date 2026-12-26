@@ -37,10 +37,12 @@ Around those, the repository also keeps:
 ├── characters/    # playable character leaflets
 ├── game-master/   # GM-facing procedure, play guidance, and reference leaflets
 ├── cases/         # case-specific mysteries and scenario material
+├── pt-br/         # the same leaflets in Brazilian Portuguese
 ├── assets/        # portraits, preview images, and other artwork
 ├── fonts/         # vendored display fonts (Limelight, Special Elite) + licenses
 ├── _print.typ               # print formats, page geometry, trifold(), print instructions
 ├── _style.typ               # shared fonts, palette, helpers
+├── _strings.typ             # the templates' fixed text, in English and Portuguese
 ├── _character-template.typ  # layout for character leaflets
 ├── _case-template.typ       # layout for case leaflets
 ├── site/                    # GitHub Pages download site (HTML, CSS, fonts)
@@ -160,6 +162,8 @@ When adding something new, choose its folder by **what role it plays at the tabl
 - add it to **characters/** if it is a player-facing character leaflet
 - add it to **game-master/** if it teaches the GM how to run play or manage procedure
 - add it to **cases/** if it belongs to a specific mystery or scenario
+
+Every leaflet exists in English and in Brazilian Portuguese (`pt-br/`, same file names). When you change or add one, do the other too; the vocabulary is in `.agents/skills/the-four-foxes/references/translation.md`.
 
 A few house rules help keep the structure clean:
 

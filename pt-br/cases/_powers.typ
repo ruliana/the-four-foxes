@@ -1,0 +1,15 @@
+// Potências — The Four Foxes, 1926 · português do Brasil
+//
+// Tradução de cases/_powers.typ: mudou lá, mude aqui. Mesmos nomes de
+// variável, mesmas regras: uma ficha por Potência, idêntica em todos os casos
+// (o que é, o que quer, o que oferece, um boato), sem nada de um caso
+// específico.
+
+#let storm-court = ("A Corte da Tempestade", [Uma corte exilada de vento e trovão cujos príncipes perderam o corpo há séculos. Quer corpos vivos para vestir e um trono em terra firme. Oferece tempo bom e sorte em troca da promessa de um corpo. Marinheiros dizem que um príncipe já anda em terra na pele de alguém.])
+#let foreign-occult-bureau = ("O Bureau Estrangeiro do Oculto", [Uma repartição de um país não nomeado que cataloga milagres e relíquias sob selo diplomático. Quer coisas impossíveis em seus cofres, transformadas em poder de Estado. Oferece passaportes e pensões por um prodígio. Funcionários de embaixada dizem que um cofre está fechado desde a guerra.])
+#let mnemonic-market = ("O Mercado Mnemônico", [Corretores que extraem a memória das pessoas e a vendem em frascos de vidro com rolha. Quer o passado de todos à venda, como álibi, chantagem ou identidade. Oferece levar embora qualquer lembrança, sem dor, por um preço. Donos de penhor dizem que alguém comprou uma vida inteira e mora nela.])
+#let deep-choir = ("O Coro das Profundezas", [Algo imenso no fundo do mar, que dorminhocos e mergulhadores ouvem como um hino. Quer ferro, luz e mentes que sonham puxados para o escuro. Oferece sono profundo e o fim do luto. Pescadores dizem que uma cidade afogada ainda toca o sino sob a neblina.])
+#let black-reef-syndicate = ("O Consórcio do Recife Negro", [Uma organização criminosa de escriturários, banqueiros e capangas por trás de fachadas honestas. Quer toda carga passando por suas mãos e todo mundo lhe devendo. Oferece crédito, proteção ou uma passagem para longe, com condições. Estivadores dizem que o dono nunca pisou em terra.])
+#let cornerstone-lodge = ("A Loja da Pedra Angular", [Uma loja de construtores, à moda maçônica, que enterra um preço sob cada pedra angular que assenta. Quer cidades inteiras de pé sobre alicerces que são seus. Oferece uma casa que nunca vai cair, em troca do que vai embaixo dela. Velhos pedreiros dizem que em toda cidade uma pedra angular é oca, e não está vazia.])
+#let house-of-midnight = ("A Casa da Meia-Noite", [Uma casa de alta-costura que empresta vestidos, nomes e vidas melhores, com devolução à meia-noite. Quer todo bom nome da sociedade em seus livros. Oferece uma noite perfeita como alguém melhor, com pagamento adiado. Colunistas sociais dizem que um empréstimo está trinta anos atrasado.])
+#let foundling-society = ("A Sociedade dos Enjeitados", [Uma instituição de caridade que acolhe crianças perdidas e abandonadas. Quer uma geração que nunca vai voltar para casa. Oferece a qualquer criança uma cama quente e um nome novo, e a qualquer pai ou mãe, silêncio. Órfãos dizem que cada um de seus lares tem uma porta que nenhuma criança pode abrir.])
