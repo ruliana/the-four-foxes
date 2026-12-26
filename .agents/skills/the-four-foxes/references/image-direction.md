@@ -11,7 +11,7 @@ The style reference is `assets/portrait-style.png`, cut from the portrait of Moe
 - **bold brush-and-ink linework** and strong graphic shapes, with only sparse, purposeful crosshatching
 - **exactly three tones**: ink `#1a1714`, one flat wash `#cdc5b4`, paper `#f6efdf` (the leaflets' manila). No other greys, no texture, no gradients
 - **light from the upper right**, the left side of the face in shadow
-- **tight head-and-shoulders framing**, facing the viewer: eyes on the vertical centre line and 35% of the way down the frame, chin at about 70%
+- **tight head-and-shoulders framing**, facing the viewer: eyes on the vertical centre line and 35% of the way down the frame, chin at about 70%. The head may turn three-quarters, as Mary's does, if the eyes stay on the viewer
 - **1920s period clothing**, secondary to the face
 - **the same background layout**: wash wall on the left, black doorway behind the head, one motif on the right
 
@@ -37,6 +37,7 @@ The siblings share a father but not a mother, so they can be of different races.
 7. **Set the age on purpose.** This ink style adds about ten years: every heavy stroke on a face reads as a wrinkle, and light hair reads as grey. Write the age as a number ("a woman of fifty, not older"), rule out hollow cheeks and a sagging jaw, and ask for folds that are "short and faint". Don't remove every line, or the same face drops to about thirty. Ask for the wrinkles you keep as "thin black ink lines", because the finish drops faint grey ones. Check the result against the age printed on the leaflet.
 8. **Keep the eyes open.** "Half-lowered lids" or "looking down at the viewer" comes out as closed eyes. Write "stares straight into the viewer's eyes".
 9. **Wide is not fat.** "Big, heavy, built like a prizefighter" comes out fat, with no neck and a double chin. For a strong man write "lean, without any fat", "wide, square, level shoulders" and "flat chest", leave some neck showing under the jaw, and keep one clean edge along the jaw.
+10. **Sketch a new posture before you edit.** Paint it roughly on the drawing first: tilt the head, move the shoulders, add a grey sleeve and a simple hand, draw every cord from end to end. Then edit with "Redraw only her arm and her body, cleanly". Turn the shoulders far and the head turns too, so the face comes out new. To keep an approved face, put it back from the first drawing afterwards.
 
 ## Character portrait description checklist
 

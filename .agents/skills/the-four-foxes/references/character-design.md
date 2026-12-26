@@ -23,6 +23,7 @@ Think in combinations like these:
 - Moe: the grumpy older brother, mean and worn out, with a bit of Moe from the Three Stooges and the mood of Arthur Shelby from Peaky Blinders
 - Molly: an ice-cold aristocrat who holds Moe's role. A sister shares her brother's Particulars, not necessarily his personality
 - Larry: an all-action Indiana Jones type
+- Mary: a dashing explorer who holds Larry's role, sure of herself, with a broad smile over her shoulder
 - Sam: a hard-boiled detective with a pinch of Jackie Chan when drunk
 
 The goal is a character the player can quickly imagine and inhabit.
