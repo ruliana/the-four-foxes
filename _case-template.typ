@@ -38,6 +38,9 @@
   text-col:    rgb("241d19"),
   bg:          white,
 
+  // Language of the fixed text: "en" or "pt" (see _strings.typ)
+  lang:        "en",
+
   // ── Cover ─────────────────────────────────────────────────────────────────
   title:          "Case Title",
   title-size:     auto,
@@ -72,11 +75,12 @@
     text-col: text-col,
     bg: bg,
   )
-  show: page-setup.with(palette)
+  show: page-setup.with(palette, lang: lang)
+  let s = strings.at(lang).case
   let (
     hrule, deco-rule, section-head, note-item, node-item, callout, typed, stamp,
     panelled, cover-kicker, cover-title, cover-frame, agency-mark,
-  ) = kit(palette)
+  ) = kit(palette, lang: lang)
 
   // Case leaflets use a slightly tighter bullet gap than rules leaflets.
   let case-note(content) = note-item(content, gap: 0.22em)
@@ -86,7 +90,7 @@
     {
       align(center)[
         #cover-kicker()
-        #stamp([Case File], size: 10pt)
+        #stamp(s.stamp, size: 10pt)
         #v(0.7em)
         #cover-title(title, size: title-size, tracking: title-tracking)
         #v(0.5em)
@@ -107,18 +111,18 @@
         #use-when
       ]
       v(1fr)
-      callout(label: "Tone", {
+      callout(label: s.tone, {
         set text(size: 8pt)
         for t in tone { case-note(t) }
       })
     },
-    [Case Leaflet · The Four Foxes],
+    s.cover-footer,
   ))
 
   // Every pin (event, power, person, place, object) is the same card, with
   // the same fixed gap between cards. Leftover space sits below the last one.
   let card-gap = 0.8em
-  let board-hint = typed([TICK A CARD WHEN ITS PIN GOES ON THE BOARD], size: 5.6pt, tracking: 0.8pt)
+  let board-hint = typed(upper(s.board-hint), size: 5.6pt, tracking: 0.8pt)
   let cards(pairs, icon-name, size: 9.2pt) = {
     v(0.2em)
     for (name, body) in pairs {
@@ -126,6 +130,9 @@
     }
   }
   // A power card ends with the other cases it appears in.
+  for (name, _) in crossovers {
+    assert(powers.any(p => p.at(0) == name), message: "crossover line for a Power not in this case: " + name)
+  }
   let power-pairs = powers.map(((name, body)) => {
     let hit = crossovers.find(c => c.at(0) == name)
     if hit == none { (name, body) } else {
@@ -136,30 +143,30 @@
   // Page 1 · left column ─── FLAP: OTHER SEEDS · POWERS
   let panel-flap = panelled(
     {
-      section-head("Other Seeds", icon-name: "pin")
+      section-head(s.seeds, icon-name: "pin")
       seeds-intro
       v(0.2em)
       for (name, body) in seeds {
         callout(label: name, { set text(size: 8.2pt); body })
       }
-      section-head("Powers", icon-name: "power")
+      section-head(s.powers, icon-name: "power")
       board-hint
       cards(power-pairs, "power", size: 8.4pt)
     },
-    [Other Seeds · Powers],
+    s.flap-footer,
   )
 
   // Page 1 · centre column ─── BACK: PREMISE · EVENTS
   let panel-premise = panelled(
     {
       set text(size: 8.6pt)
-      section-head("Case Premise")
+      section-head(s.premise)
       premise
-      section-head("Events", icon-name: "event")
+      section-head(s.events, icon-name: "event")
       board-hint
       cards(events, "event", size: 8.4pt)
     },
-    [Premise · Events],
+    s.premise-footer,
   )
 
   // Page 2 ─── PEOPLE · PLACES · OBJECTS
@@ -167,9 +174,9 @@
     { section-head(heading, icon-name: icon-name); board-hint; cards(pairs, icon-name) },
     footer,
   )
-  let panel-people  = node-panel("People",  people,  "person", [People · Faces in the Case])
-  let panel-places  = node-panel("Places",  places,  "place",  [Places · Tones and Atmosphere])
-  let panel-objects = node-panel("Objects", objects, "object", [Objects · Relics and Evidence])
+  let panel-people  = node-panel(s.people,  people,  "person", s.people-footer)
+  let panel-places  = node-panel(s.places,  places,  "place",  s.places-footer)
+  let panel-objects = node-panel(s.objects, objects, "object", s.objects-footer)
 
   trifold(
     flap:   panel-flap,

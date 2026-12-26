@@ -30,21 +30,24 @@
   world: (),
   places: (),
   between: (),
+  lang: "en", // language of the fixed text: "en" or "pt" (see _strings.typ)
 ) = {
   let palette = make-palette(
     accent: accent, dark-accent: dark-accent, dim: dim,
     footer-dim: footer-dim, text-col: text-col,
   )
-  show: page-setup.with(palette)
+  show: page-setup.with(palette, lang: lang)
+  let s = strings.at(lang)
+  let g = s.gazetteer
   let (
     section-head, note-item, callout, typed, panelled,
     cover-kicker, cover-title, back-cover-verses, cover-frame, deco-rule, stamp,
-  ) = kit(palette)
+  ) = kit(palette, lang: lang)
 
   let place-entry(pl) = {
     section-head(pl.name, icon-name: "place")
     block(below: 0.55em, text(size: 7.6pt, fill: palette.dim, style: "italic")[
-      #pl.line In _#pl.case;_.
+      #pl.line #(g.in-case)(pl.case)
     ])
     for (label, body) in pl.facts {
       par(justify: true)[#text(fill: palette.dark-accent, weight: "bold")[#label.] #body]
@@ -57,7 +60,7 @@
       align(center)[
         #cover-kicker()
         #v(1.2em)
-        #stamp([Gazetteer])
+        #stamp(g.stamp)
         #v(0.9em)
         #cover-title(arc, max-size: 24pt, gap: 0.15em, tracking: 1pt)
         #v(0.3em)
@@ -74,26 +77,26 @@
         cover-text
       }
     },
-    [The Four Foxes Detective Agency · 1926],
+    s.agency-1926,
   ))
 
   let panel-back = panelled(
     back-cover-verses("The Four Foxes", verses),
-    [Diceless Roleplaying · 1926],
+    s.diceless,
   )
 
   let panel-flap = panelled(
     {
       set text(size: 8.4pt)
       set par(justify: true)
-      section-head("The World, " + season)
+      section-head((g.world)(season))
       for item in world { note-item(item) }
-      callout(label: "How to use it", [
+      callout(label: g.how-head, [
         #set text(size: 8pt)
-        Each case in the arc happens in one of the places inside. Read its entry before play: what the place is like this year, who runs it, its money, its law, how the foxes get there, and a few local words. Where a case leaves its place unnamed, the entry suggests a real one; use it or ignore it.
+        #g.how
       ])
     },
-    [The World · How to Use It],
+    g.flap-footer,
   )
 
   let inside(pls, extra: none, footer: "") = panelled(
@@ -106,7 +109,7 @@
   )
 
   let between-box = if between.len() > 0 {
-    callout(label: "Between the places", [
+    callout(label: g.between, [
       #set text(size: 7.8pt)
       #for b in between { note-item(b, gap: 0.15em) }
     ])
@@ -119,7 +122,7 @@
     inside: (
       inside(places.slice(0, 2), footer: places.slice(0, 2).map(p => p.name).join(" · ")),
       inside(places.slice(2, 4), footer: places.slice(2, 4).map(p => p.name).join(" · ")),
-      inside(places.slice(4), extra: between-box, footer: places.slice(4).map(p => p.name).join(" · ") + " · Travel"),
+      inside(places.slice(4), extra: between-box, footer: places.slice(4).map(p => p.name).join(" · ") + " · " + g.travel),
     ),
   )
 }

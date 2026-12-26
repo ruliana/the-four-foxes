@@ -37,6 +37,7 @@
 // _print.typ, one place for every print format.
 
 #import "_print.typ": *
+#import "_strings.typ": strings
 
 // ── Palette ───────────────────────────────────────────────────────────────────
 
@@ -64,9 +65,9 @@
 
 // ── Document defaults ─────────────────────────────────────────────────────────
 
-#let page-setup(palette, body) = {
+#let page-setup(palette, lang: "en", body) = {
   set page(..page-args, fill: palette.bg)
-  set text(font: body-font, fill: palette.text-col, size: 9.15pt, lang: "en")
+  set text(font: body-font, fill: palette.text-col, size: 9.15pt, lang: lang, region: if lang == "pt" { "BR" })
   set par(leading: 0.58em, justify: true)
   set strong(delta: 300)
   show strong: set text(fill: palette.dark-accent)
@@ -117,10 +118,30 @@
 
 // ── Helper kit ────────────────────────────────────────────────────────────────
 // Returns a dictionary of helpers bound to one palette. Destructure the ones
-// you need: `#let (hrule, section-head) = kit(palette)`.
+// you need: `#let (hrule, section-head) = kit(palette)`. `lang` picks the
+// language of the fixed text (see _strings.typ).
 
-#let kit(palette) = {
+// Translations run longer than the English the layout was drawn for. A panel
+// that overflows is scaled down until it fits, but never below `min-fit`: past
+// that the text needs cutting, so the build stops and says so.
+#let min-fit = 0.88
+#let fit-panel(content, name) = layout(size => {
+  // Natural height of the content on a panel 1/f times as wide.
+  let height-at(f) = measure(width: size.width / f, content).height
+  let f = 1.0
+  while height-at(f) * f > size.height - 1.5mm {
+    f -= 0.01
+    assert(f >= min-fit, message: "panel too long, shorten its text: " + repr(name))
+  }
+  if f == 1.0 { content } else {
+    scale(f * 100%, origin: top + left, reflow: true,
+      block(width: size.width / f, height: size.height / f, content))
+  }
+})
+
+#let kit(palette, lang: "en") = {
   let p = palette
+  let s = strings.at(lang)
 
   let hrule(color: p.accent, length: 100%, weight: 0.65pt) = {
     line(length: length, stroke: weight + color)
@@ -266,7 +287,8 @@
     v(1.3em)
     block(width: 100%, height: 1fr, breakable: false, {
       layout(size => {
-        let h = calc.max(size.height, min-height)
+        // The height is infinite while fit-panel measures the panel.
+        let h = if size.height.pt() == float.inf { min-height } else { calc.max(size.height, min-height) }
         block(width: 100%, height: h, stroke: 0.8pt + p.accent, radius: 1.5pt,
           inset: (x: 0.75em, top: 1.2em, bottom: 0.4em), {
             if hint != none { text(size: 7.2pt, fill: p.dim, style: "italic", hint) }
@@ -287,7 +309,7 @@
   // Relies on the outer grid row being a fixed height (panel-h).
   let panelled(main-content, footer-text) = grid(
     rows: (1fr, auto),
-    main-content,
+    if lang == "en" { main-content } else { fit-panel(main-content, footer-text) },
     {
       deco-rule()
       v(0.3em)
@@ -303,9 +325,9 @@
     v(0.4em)
     agency-mark(size: 8mm)
     v(0.25em)
-    typed([THE FOUR FOXES DETECTIVE AGENCY], size: 6.6pt, fill: p.dark-accent, tracking: 1.6pt)
+    typed(upper(s.agency), size: 6.6pt, fill: p.dark-accent, tracking: 1.6pt)
     v(0.1em)
-    typed([EST. 1923], size: 5.8pt, tracking: 1.6pt)
+    typed(upper(s.established), size: 5.8pt, tracking: 1.6pt)
     v(0.2em)
     deco-rule(length: 72%)
     v(0.55em)
@@ -348,7 +370,7 @@
       #v(0.5em)
       #text(font: deco-font, size: 15pt, fill: p.dark-accent, tracking: 1.4pt)[#upper(heading)]
       #v(0.1em)
-      #typed([DETECTIVE AGENCY · 1923–1951], size: 6.6pt, tracking: 1.8pt)
+      #typed(upper(s.agency-years), size: 6.6pt, tracking: 1.8pt)
       #v(0.45em)
       #deco-rule(length: 58%)
       #v(0.7em)

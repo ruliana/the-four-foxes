@@ -80,6 +80,14 @@ a:focus-visible, .button:focus-visible {
   padding: clamp(1rem, 4vw, 3rem) clamp(.75rem, 4vw, 3rem) 0;
 }
 
+/* The same page in the other language. */
+.door__lang {
+  max-width: 64rem;
+  margin: 0 auto .6rem;
+  font: .95rem/1.4 var(--typed);
+  text-align: right;
+}
+
 .door__frame {
   position: relative;
   max-width: 64rem;
