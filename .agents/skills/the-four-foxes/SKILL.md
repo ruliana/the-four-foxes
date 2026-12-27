@@ -46,6 +46,7 @@ This skill now routes specialized work into smaller reference documents. Read th
 - `game-master/case-in-play.typ` — A Case in Play: a worked example of the Case Board, seed to Solve
 - `cases/*.typ` — case data passed to `case-leaflet`
 - `photo-cards/*.typ` — the players' picture cards, one sheet per case, built with `_photo-cards-template.typ`
+- `pt-br/` — the same leaflets in Brazilian Portuguese; `_strings.typ` holds the templates' fixed text in both languages
 - `assets/` — generated portraits and other sheet-ready images
 - `references/` — this skill's guidance documents
 - `scripts/compile-all.sh` — compile all leaflets (skips `_*.typ` partials)
@@ -75,6 +76,10 @@ Read:
 - `references/character-design.md`
 - `references/repository-map.md`
 - `references/typst-layout-and-qa.md` if you will edit Typst or compile
+
+### For any change to leaflet or site text, or for translating
+Read:
+- `references/translation.md`
 
 ### For character portraits or location image prompts
 Read:
@@ -108,5 +113,6 @@ Read:
 - [Rules leaflets](references/rules-leaflets.md)
 - [Character design](references/character-design.md)
 - [Image direction](references/image-direction.md)
+- [Translation (Brazilian Portuguese)](references/translation.md)
 - [Typst layout and QA](references/typst-layout-and-qa.md)
 - [Troubleshooting](references/troubleshooting.md)

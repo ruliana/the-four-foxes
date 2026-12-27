@@ -18,6 +18,9 @@
   text-col:    rgb("241d19"),
   motto-col:   rgb("2d231d"),
 
+  // Language of the fixed text: "en" or "pt" (see _strings.typ)
+  lang:        "en",
+
   // ── Character data ────────────────────────────────────────────────────────
   name:        "Character",
   nickname:    "Nickname",
@@ -40,11 +43,13 @@
     text-col: text-col,
     motto-col: motto-col,
   )
-  show: page-setup.with(palette)
+  show: page-setup.with(palette, lang: lang)
+  let s = strings.at(lang)
+  let c = s.character
   let (
     hrule, deco-rule, section-head, note-item, rule-item, numbered-item, callout,
     icon-row, typed, write-area, panelled, cover-kicker, cover-title, back-cover-verses, cover-frame,
-  ) = kit(palette)
+  ) = kit(palette, lang: lang)
 
   // ── Panel definitions ─────────────────────────────────────────────────────
 
@@ -65,13 +70,13 @@
           if portrait != none {
             align(center + horizon, image(portrait, height: 100%))
           } else {
-            align(center + horizon, typed([PRESS PLATE], size: 7pt))
+            align(center + horizon, typed(upper(c.press-plate), size: 7pt))
           }
         })
         v(4.4mm, weak: true)
         pad(x: 1mm, grid(
           columns: (1fr, auto),
-          typed([FILE PHOTO · #upper(name)], size: 5.8pt, fill: dark-accent),
+          typed(upper[#c.file-photo · #name], size: 5.8pt, fill: dark-accent),
           typed([1926], size: 5.8pt, fill: dark-accent),
         ))
       })
@@ -92,126 +97,80 @@
         #description
       ]
     },
-    [The Four Foxes Detective Agency],
+    s.agency,
   ))
 
   // Page 1 · centre column ─── BACK
   let panel-back = panelled(
-    back-cover-verses("The Four Foxes", (
-      [_...is a private detective agency_\
-        _that ran from 1923 through 1951._],
-      [_Four siblings, children of a renowned_\
-        _explorer, ran the agency during_\
-        _its whole existence._],
-      [_Every case was an extraordinary one._],
-    )),
-    [Diceless Roleplaying · 1926],
+    back-cover-verses("The Four Foxes", c.verses),
+    s.diceless,
   )
 
   // Page 1 · left column ─── FLAP: Player/Character + Playing Diceless
   let panel-rules-playing = panelled(
     {
       set text(size: 8.75pt)
-      section-head("Player and Character")
-      [When the rules say *you*, they mean *the player* deciding for the
-      character. The player chooses and asks questions; the character may know,
-      notice, or understand things the player doesn't.]
-      v(0.25em)
-      [When that matters, ask the GM: "what would my character know here?",
-      "what do they notice?", "does my character think this is a bad idea?"
-      The GM answers honestly from the character's skills, instincts, and
-      experience.]
+      section-head(c.player-head)
+      c.player.join(v(0.25em))
 
-      section-head("Playing Diceless")
-      [There are no dice or hidden target numbers. Say what your character does
-      and ask what they think, notice, or expect. A trained brawler asks "do I
-      think we can handle him?" An investigator asks "what stands out to me?"
-      Then choose what to risk.]
-      v(0.25em)
-      [The tension is not whether the attempt counts — it is what it costs, how
-      long it takes, and what damage it invites if you keep pushing.]
+      section-head(c.diceless-head)
+      c.diceless.join(v(0.25em))
 
-      section-head("The Four Costs")
-      icon-row("time", "Time", [The clock runs. Others act first; a lead goes cold.])
-      icon-row("exposure", "Exposure", [You are seen, remembered, or talked about.])
-      icon-row("position", "Position", [You lose ground: cornered, separated, disarmed.])
-      icon-row("damage", "Damage", [A quirk or perk that changes how you play.])
+      section-head(c.costs-head)
+      for (icon-name, (title, text)) in c.costs { icon-row(icon-name, title, text) }
 
-      section-head("The Story Is the Clock")
-      [No rounds, durations, or healing rates: time is read from the story.
-      A broken arm lasts through scenes close together and is gone if the next
-      scene is a year later. The GM says how long a thing takes as part of its
-      cost.]
+      section-head(c.clock-head)
+      c.clock
     },
-    [Player Rules · Diceless Play · Costs],
+    c.flap-footer,
   )
 
   // Page 2 · left column ─── HOW TO PLAY + QUICK REFERENCE
   let panel-play-guide = panelled(
     {
-      section-head("How to Play This Fox")
-      [Useful angles to lean on — *not* marching orders. Follow them when they help; ignore them when the moment asks for something stranger.]
+      section-head(c.play-head)
+      c.play-intro
       v(0.3em)
       for item in play-notes { note-item(item) }
 
       v(0.4em)
-      callout(label: "Quick Reference", {
+      callout(label: c.quick-head, {
         set text(size: 8.5pt)
-        rule-item[Ask what your character would know, notice, or expect before you commit.]
-        rule-item[If a listed Personal Particular applies, it holds. A *cannot* is never forced: find another route, another outcome, or another fox who can.]
-        rule-item[The real risk is usually *time, exposure, position,* or *damage*. Ask which one you're about to pay.]
-        rule-item[Danger is signaled before it turns disastrous. Pay attention, then decide whether to keep pushing.]
-        rule-item[Damage becomes quirks or perks. It fades with story time and care; if ignored, it deepens and starts shaping your choices.]
+        for item in c.quick { rule-item(item) }
       })
-      write-area("Case notes", hint: [Names, leads, and what you owe whom.])
+      write-area(c.notes-head, hint: c.notes-hint)
     },
-    [Play Advice · Quick Reference],
+    c.play-footer,
   )
 
   // Page 2 · centre column ─── PERSONAL PARTICULARS + QUIRKS & PERKS
   let panel-particulars = panelled(
     {
-      section-head("Personal Particulars")
+      section-head(c.particulars-head)
       for (i, item) in particulars-items.enumerate() { numbered-item(i + 1, item) }
-      write-area("Quirks & Perks · in pencil", hint: [Write each damage you take. Rub it out when it fades.])
+      write-area(c.damage-area, hint: c.damage-hint)
     },
-    [Your Particulars · Your Damage],
+    c.particulars-footer,
   )
 
   // Page 2 · right column ─── RULES: Personal Particulars + Damage
   let panel-rules-system = panelled(
     {
       set text(size: 8.75pt)
-      section-head("Personal Particulars")
-      [You have no attributes or dice. Everything beyond an average human is on
-      your list: exceptional capabilities, hard limits, and the conditions that
-      change what your fox can do.]
-      callout(label: "Absolute", {
+      section-head(c.particulars-head)
+      c.particulars
+      callout(label: c.absolute-head, {
         set text(size: 8.6pt)
-        [If a Particular applies, it holds. If one says you *cannot*, nobody can
-        force it — not you, not the GM, not at any price.]
+        c.absolute
       })
-      [No danger kills suddenly — the GM always signals how things are going.
-      *Pay close attention.*]
+      c.no-sudden-death
 
-      section-head("Damage")
-      [Damage can be physical or psychological. *Fear is mind damage.* Each
-      time you take damage, add a *quirk* — a limp, a weak grip, dizziness, a
-      fixation, a compulsion — or a *perk*: damage that also opens something
-      strange, like a whisper that is sometimes true.]
+      section-head(c.damage-head)
+      c.damage.join(v(0.2em))
       v(0.2em)
-      [Damage is not a number, and there is no limit to how much you can
-      carry. Some passes within the scene — a daze, a fright. The rest fades
-      with story time and care. Ignore it and keep pushing, and it snowballs:
-      the limp gets worse, the whisper louder.]
-      v(0.2em)
-      [Nothing takes your fox out of the case without warning. That only
-      happens if you keep pushing after the GM has said it is the price.]
-      v(0.2em)
-      rule-item[Let damage reshape how you act and what you dare.]
-      rule-item[Choose damage that fits the fiction; repeated pressure can deepen the same wound instead of adding a neat new one.]
+      for item in c.damage-rules { rule-item(item) }
     },
-    [Player Rules · Particulars · Damage],
+    c.rules-footer,
   )
 
   // ── Render ────────────────────────────────────────────────────────────────
