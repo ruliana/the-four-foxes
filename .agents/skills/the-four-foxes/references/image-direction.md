@@ -105,6 +105,24 @@ For location prompts, specify:
 5. Keep the composition readable at leaflet scale or handout scale.
 6. Add an explicit avoid-list against clutter, tiny props, soft modern rendering, and text.
 
+## Photo cards for a case
+
+What gets a card and what a picture may show is in `case-design.md`, "Photo cards". The drawings go through `portrait.py` like the portraits:
+
+1. Describe only what can be seen, in two or three sentences. Leave out names, backstory and anything the card text keeps open.
+2. Draw with the subject that fits: `portrait.py draw raw.png "A square stone cellar, ..." --subject place`. The subjects are `person`, `place`, `object`, and `hand` for a small thing held in a hand, which shows its size.
+3. Check the drawing against the case text, item by item, at full size. Most first tries that fail do so in the details below.
+4. Finish it to 1600x1200, save it at 1200x900 in `assets/photo-cards/<case>/`, and compile the sheet for A4 and Letter. Each must stay one page.
+
+What goes wrong, and what helps:
+- **Counts.** "Exactly five cots in one row: one, two, three, four, five" works better than "five cots". Count fingers, stripes and windows in every drawing.
+- **Writing** comes out garbled. Ask for blank signs and labels, or for one short word or number in quotes. Wipe the rest by hand and set needed words in a real font.
+- **Badges** appear on every cap. Paint them out.
+- **White margins** appear around some places. Ask for a drawing that "runs to all four edges of the picture, without any white margin", or crop.
+- **Modern things** creep in: zipped suitcases, telephones, desk lamps. Name the 1920s version ("a leather suitcase with two straps and buckles").
+- **Crowds and animals far away** get extra legs or grow into each other. Zoom in on them, or leave them out.
+- **Colour** shows up for brass, gold and red eyes. The finish turns it grey, so judge the finished picture.
+
 ## Final checks for art direction
 
 Before finishing, confirm:

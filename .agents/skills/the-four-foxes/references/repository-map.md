@@ -16,6 +16,9 @@ Use this reference when you need structure, layout assumptions, or repo-wide fac
 - `game-master/case-in-play.typ` — A Case in Play: one full Pell Street case on the board, beat by beat, seed to Solve
 - `cases/*.typ` — case data (palette, cover text, seeds, premise, people/places/objects) passed to `case-leaflet`
 - `cases/_powers.typ` — the shared Power cards; cases list their Powers by name from here (skipped by the build because of the `_`)
+- `_photo-cards-template.typ` — photo card sheet template (`photo-cards`); paper is `--input paper=a4|letter`, not a trifold format
+- `photo-cards/<case>-photo-cards.typ` — a case's 15 player cards: names and picture files. Names must match the case leaflet
+- `assets/photo-cards/<case>/` — the pictures on those cards, 1200 x 900
 - `assets/` — the foxes' portraits (`<name>-fox.png`), their shared style reference (`portrait-style.png`), and other sheet-ready images
 - output PDFs are compiled next to each leaflet source file but are git-ignored; CI builds and publishes them
 - character sheets use a single `particulars-items` list under the heading **Personal Particulars**

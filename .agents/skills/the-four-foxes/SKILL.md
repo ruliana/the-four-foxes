@@ -45,6 +45,7 @@ This skill now routes specialized work into smaller reference documents. Read th
 - `game-master/case-board.typ` — the Case Board: pins, strings, how a case grows and gets solved
 - `game-master/case-in-play.typ` — A Case in Play: a worked example of the Case Board, seed to Solve
 - `cases/*.typ` — case data passed to `case-leaflet`
+- `photo-cards/*.typ` — the players' picture cards, one sheet per case, built with `_photo-cards-template.typ`
 - `pt-br/` — the same leaflets in Brazilian Portuguese; `_strings.typ` holds the templates' fixed text in both languages
 - `assets/` — generated portraits and other sheet-ready images
 - `references/` — this skill's guidance documents

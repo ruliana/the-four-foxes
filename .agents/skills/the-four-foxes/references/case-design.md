@@ -76,6 +76,17 @@ About 50–70 words per card. A card never maps connections to other cards; the 
 
 Avoid the "four nouns, then three adjectives" formula ("Narrow, public, and perfect for…"). If a card would still work after swapping its case's setting words, it is too generic.
 
+## Photo cards
+
+Every case has a sheet of 15 photo cards for the players (`photo-cards/<case>-photo-cards.typ`): its 5 people, 5 places and 5 objects, each a picture and a name. The GM hands one over when the players first hear of that thing. Events and Powers get no card.
+
+- When a person, place or object is added, renamed or visibly changed, update its card too.
+- A picture never shows what the card text leaves open or what only a search reveals: a man whose face nobody agrees on is drawn from behind, a hidden door is left out.
+- A picture shows at least one detail the text gives players to ask about: the missing earring, the cracked jars.
+- Never add a prop the text doesn't have; players will read it as a clue. To show the size of something small, put it in a hand.
+
+How to draw them is in `image-direction.md`.
+
 ## Default jobs of case content
 
 Case material in this project should usually provide:
