@@ -18,7 +18,7 @@
   title:       ("Trovão sobre", "a Pell Street"),
   tagline:     ["Seda de lanterna, pistolas de tong, tambores de casamento e uma velha tempestade exigindo uma noiva."],
   summary:     [Um cortejo de casamento na Pell Street topa com um tiroteio, e um trovão estala no céu limpo. Quando as lanternas são reacesas, a noiva sumiu. À meia-noite, metade do bairro está atrás dela, e nem todos que a querem de volta a querem viva e solteira.],
-  use-when:    [Use para ruas lotadas, perseguições nos telhados, bravatas cômicas e um pavor antigo e paciente por baixo do barulho. Bom primeiro caso: a encrenca começa em público, e as raposas já podem estar no meio da multidão.],
+  use-when:    [Use para ruas lotadas, perseguições nos telhados, bravatas cômicas e um pavor antigo e paciente por baixo do barulho. Bom primeiro caso: a encrenca começa em público, e os Fox já podem estar no meio da multidão.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Três fichas começam um caso. Escolha outras três, e o mesmo bairro dá outro mistério.],

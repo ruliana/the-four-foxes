@@ -23,7 +23,7 @@
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Três fichas começam um caso. Escolha outras três, e a mesma ilha esconde outra presa.],
   seeds: (
-    ("Semente do Torneio", [O Boxeador Veterano + A Arena do Penhasco + O Convite Esmaltado. Uma competição, uma missão oculta e hóspedes percebendo aos poucos que a casa tem outros usos. Uma raposa talvez precise lutar.]),
+    ("Semente do Torneio", [O Boxeador Veterano + A Arena do Penhasco + O Convite Esmaltado. Uma competição, uma missão oculta e hóspedes percebendo aos poucos que a casa tem outros usos. Um Fox talvez precise lutar.]),
     ("Semente da Espionagem", [A Cantora da Casa + A Sala do Telégrafo + O Livro das Contas de Seda. Sinais, senhas e passos silenciosos por uma casa que finge ser apenas luxuosa. Ninguém é quem o convite diz.]),
     ("Semente do Submundo", [O Piloto do Porto + O Cadáver na Casa de Barcos + A Bengala do Dragão. Um caso mais sujo, de rotas de contrabando, lanchas de suprimento e dívidas cobradas sob o luar tropical.]),
   ),

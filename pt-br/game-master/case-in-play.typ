@@ -68,7 +68,7 @@
       #set text(size: 8.4pt)
       #set par(leading: 0.5em, justify: true)
       Um caso de _Trovão sobre a Pell Street_, jogado da semente à solução no
-      Quadro do Caso. Doze lances, cada um com uma pista que as raposas
+      Quadro do Caso. Doze lances, cada um com uma pista que os Fox
       seguem, o que ela põe no quadro e a regra por trás.
 
       #v(0.45em)
@@ -114,7 +114,7 @@
     note-item[*Larry:* conhece história antiga e coisas velhas.]
 
     section-head("Como ler um lance")
-    numbered-item("#", stack(spacing: 0.62em, [O que as raposas fazem, na história.], board[O que vai para o quadro.], why[A regra por trás.]), gap: 0.5em)
+    numbered-item("#", stack(spacing: 0.62em, [O que os Fox fazem, na história.], board[O que vai para o quadro.], why[A regra por trás.]), gap: 0.5em)
     [Os fios se leem _alfinete — rótulo → alfinete_. *Ponta solta* é um alfinete sem fios. Os limites: dois fios por alfinete (três só quando fizer sentido) e nunca mais de duas pontas soltas.]
 
     section-head("A semente")
@@ -130,7 +130,7 @@
   {
     set text(size: 8.4pt)
     section-head("Investigar", icon-name: "pin")
-    beat(1, [As raposas chegam ao Salão de Casamentos. Um tio torce as mãos: o Tesoureiro do Tong, Lew Kwan, pagou o banquete inteiro.],
+    beat(1, [Os Fox chegam ao Salão de Casamentos. Um tio torce as mãos: o Tesoureiro do Tong, Lew Kwan, pagou o banquete inteiro.],
       [Alfinete: Lew Kwan, sem fios.],
       [É a primeira vez que ouvem falar dele. Pontas soltas: o Selo e Lew Kwan, duas. O limite.])
     beat(2, [Sam revista o salão. No altar da família, um círculo de laca limpa onde ficava algo pequeno e redondo.],
@@ -139,7 +139,7 @@
     beat(3, [Lester passa uma hora com o tio e pergunta sobre Lew Kwan. O tio deixa escapar: Kwan pagou a família da noiva, não só o bufê.],
       [Lew Kwan — pagou um dote pela → Noiva.],
       [Perguntar a alguém sobre um alfinete é investigá-lo. O tio não importa para ninguém, então nunca entra no quadro.])
-    beat(4, [As raposas discutem o que um tong quer com uma noiva. Sinos de bombeiros tocam a duas ruas dali, e a chuva cheira a raízes queimadas.],
+    beat(4, [Os Fox discutem o que um tong quer com uma noiva. Sinos de bombeiros tocam a duas ruas dali, e a chuva cheira a raízes queimadas.],
       [Revide: alfinete na Loja de Ervas Incendiada. Solto.],
       [A cena empacou. Um alfinete, nenhum fio, e os sinos dão o sinal.])
     beat(5, [Moe volta ao Salão de Casamentos para olhar de novo.],
@@ -173,7 +173,7 @@
       [O Magistrado é novo, e o quadro está no limite: ele entra com fio. Lew Kwan está cheio.])
     beat(9, [A chave gira na porta preta. Jarros rachados, pequenas marcas de mãos queimadas e, num jarro de raízes secas, o selo. Sam quer revistar o porão de novo.],
       [O Selo de Jade — está escondido no → Porão da Herbalista.],
-      [O porão já deu tudo, e o mestre diz: não há mais nada para achar aqui. A noiva esteve ali e se foi; as raposas têm o selo.])
+      [O porão já deu tudo, e o mestre diz: não há mais nada para achar aqui. A noiva esteve ali e se foi; os Fox têm o selo.])
     snapshot("O quadro depois do lance 9", ([A Noiva — fugiu do → Salão de Casamentos.], [O Selo de Jade — foi levado do → Salão de Casamentos.], [Lew Kwan — pagou um dote pela → Noiva.], [A Chave — abre a porta preta do → Porão da Herbalista.], [Lew Kwan — arranjou o casamento para → o Magistrado.], [O Selo de Jade — está escondido no → Porão da Herbalista.],), [a Loja de Ervas Incendiada, Algo sobre a Central.])
   },
   [Definir · Lances 6–9],
@@ -184,7 +184,7 @@
   {
     set text(size: 8.4pt)
     section-head("Solucionar", icon-name: "string")
-    beat(10, [Sair do porão custa uma hora às raposas. Do outro lado da galeria, homens de túnicas dois séculos fora de moda observam, e cheiram a fumaça.],
+    beat(10, [Sair do porão custa uma hora aos Fox. Do outro lado da galeria, homens de túnicas dois séculos fora de moda observam, e cheiram a fumaça.],
       [Revide: o Magistrado — incendiou → a Loja de Ervas.],
       [Um custo foi pago. Um fio, nenhum alfinete, e os observadores dão o sinal.])
     beat(11, [Os jogadores acusam Lew Kwan: ele vendeu a noiva e queimou a loja pelo seguro. Errado. Um trovão ribomba no céu limpo.],
@@ -198,7 +198,7 @@
       Os jogadores apontam o Magistrado, a serviço da Corte da Tempestade: comprou a noiva para concluir um casamento sob trovões e tomar o corpo dela, e queimou a loja para fazê-la sair. Bate com a verdade. A reviravolta era _a verdade por trás da verdade._
     ])
     section-head("Encerrar")
-    [Antes do amanhecer, as raposas sobem ao telhado da central com o selo no bolso de Larry. Essa cena é jogo, não exemplo.]
+    [Antes do amanhecer, os Fox sobem ao telhado da central com o selo no bolso de Larry. Essa cena é jogo, não exemplo.]
     snapshot("O quadro final", ([A Noiva — fugiu do → Salão de Casamentos.], [O Selo de Jade — foi levado do → Salão de Casamentos.], [Lew Kwan — pagou um dote pela → Noiva.], [A Chave — abre a porta preta do → Porão da Herbalista.], [Lew Kwan — arranjou o casamento para → o Magistrado.], [O Selo de Jade — está escondido no → Porão da Herbalista.], [O Magistrado — incendiou → a Loja de Ervas.], [A Corte da Tempestade — espera no → Rito da Tempestade no Telhado.],), [nenhuma.])
   },
   [Solucionar · Encerrar · Lances 10–12],

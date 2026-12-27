@@ -84,14 +84,14 @@
     section-head("Os princípios")
     set text(size: 8.7pt)
     numbered-item(1, [*Sem dados, a sorte não amortece nada.* Consequência sem aviso parece injusta. Dar sinais e dizer o que está em jogo não é opcional.], gap: 0.12em)
-    numbered-item(2, [*Dê sinais de tudo.* Pistas dos sentidos, avisos diretos, um vago mal-estar. Nada de emboscadas de verdade. As raposas que sentem o perigo ficam sabendo primeiro.], gap: 0.12em)
+    numbered-item(2, [*Dê sinais de tudo.* Pistas dos sentidos, avisos diretos, um vago mal-estar. Nada de emboscadas de verdade. Os Fox que sentem o perigo ficam sabendo primeiro.], gap: 0.12em)
     numbered-item(3, [*Sim ao objetivo, nunca a um "não consegue".* Particularidades são absolutas. Diga o custo do outro caminho e deixe o jogador decidir.], gap: 0.12em)
     numbered-item(4, [*O bom dilema é feio.* O menor de dois males é a decisão mais interessante. Ponha em jogo algo que force uma escolha de verdade.], gap: 0.12em)
     numbered-item(5, [*Controle a percepção, não as decisões.* O que os personagens veem, ouvem e sabem é território seu. O que os jogadores decidem, não.], gap: 0.12em)
     numbered-item(6, [*Combine Particularidades como peças de quebra-cabeça.* Crie a cena; deixe os jogadores surpreenderem você com a solução.], gap: 0.12em)
     numbered-item(7, [*Todo custo abre uma nova complicação.* A pressão cresce até a tensão central se resolver. A história vira bola de neve.], gap: 0.12em)
     numbered-item(8, [*A história é o relógio.* Quanto as coisas demoram e quanto o dano dura vem da ficção, não de uma tabela.], gap: 0.12em)
-    numbered-item(9, [*O oculto encontra as raposas.* Você não o apresenta: ele chega. Os NPCs se espantam. As raposas, não.], gap: 0.12em)
+    numbered-item(9, [*O oculto encontra os Fox.* Você não o apresenta: ele chega. Os NPCs se espantam. Os Fox, não.], gap: 0.12em)
     numbered-item(10, [*Todo o resto é sugestão.* Particularidades e sinais de perigo valem sempre. Fora isso, a única regra é a diversão.], gap: 0.12em)
   },
   [Referência do mestre · The Four Foxes],
@@ -113,7 +113,7 @@
     v(0.32em)
     [Não existem emboscadas de verdade. Se algo aparece na história, tem um motivo. Tudo é a arma de Tchékhov: coloque de propósito, faça disparar.]
     v(0.32em)
-    [Uma raposa com uma Particularidade que sente o perigo recebe o aviso primeiro: antes de qualquer sinal chegar aos outros, e com onde está e quão ruim é. Os demais recebem o sinal quando ele se torna perceptível: tarde o bastante para custar algo, nunca tarde demais para escolher.]
+    [Um Fox com uma Particularidade que sente o perigo recebe o aviso primeiro: antes de qualquer sinal chegar aos outros, e com onde está e quão ruim é. Os demais recebem o sinal quando ele se torna perceptível: tarde o bastante para custar algo, nunca tarde demais para escolher.]
 
     section-head("Percepção e dano na mente")
     [Você controla o que os personagens veem, ouvem e sabem, não o que os jogadores decidem. Mantenha as duas coisas separadas.]
@@ -133,7 +133,7 @@
 #let panel-moves = panelled(
   {
     section-head("Sim ao objetivo")
-    [Diga sim ao que o jogador quer, nunca ao que uma Particularidade proíbe. Um *"não consegue"* é absoluto: uma raposa que não consegue vencer uma luta nunca vence. Mas sempre há outro jeito de chegar ao objetivo: outro caminho, outra raposa, um resultado pior. Diga quanto vai custar antes de o jogador se comprometer, e então deixe que ele decida.]
+    [Diga sim ao que o jogador quer, nunca ao que uma Particularidade proíbe. Um *"não consegue"* é absoluto: um Fox que não consegue vencer uma luta nunca vence. Mas sempre há outro jeito de chegar ao objetivo: outro caminho, outro Fox, um resultado pior. Diga quanto vai custar antes de o jogador se comprometer, e então deixe que ele decida.]
     v(0.32em)
     [Falhar sabendo do risco é jogar bem. Quando todos na mesa sabem que a tentativa vai acabar mal, essa expectativa faz parte da diversão. O jogador escolheu conhecendo o preço.]
 
@@ -170,7 +170,7 @@
     v(0.32em)
     [Como ao combinar mecânicas num jogo de quebra-cabeça, a interação cria possibilidades. Você desenha o espaço; os jogadores surpreendem você com o jeito de atravessá-lo.]
     v(0.32em)
-    [Holofote é natural e bem-vindo. Algumas cenas são de uma raposa só. Outras são de todas. As duas coisas são boas. Toda Particularidade deve ter seu momento ao longo da sessão.]
+    [Holofote é natural e bem-vindo. Algumas cenas são de um Fox só. Outras são de todos. As duas coisas são boas. Toda Particularidade deve ter seu momento ao longo da sessão.]
 
     section-head("Como montar cenas")
     [Toda cena precisa de uma coisa em jogo. Deixe-a visível antes que alguém aja: uma decisão que não pode esperar, um relógio correndo, uma consequência já em movimento.]

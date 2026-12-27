@@ -18,7 +18,7 @@
   title:       ("A Casa que o Vento", "Não Derrubou"),
   tagline:     ["Gesso, madeira, tijolo, um vendaval rancoroso e três irmãos que não abrem a porta."],
   summary:     [Um vendaval de inverno arrasa duas casas-modelo num loteamento pela metade e deixa de pé todas as outras da rua. Os três irmãos que as construíram se trancaram na terceira, a de tijolo. Toda noite, algo bate à porta e pede, com muita sensatez, para entrar.],
-  use-when:    [Use para um cerco, um golpe imobiliário, uma família que não conta seus segredos a gente de fora e um clima que toma partido. As raposas também são uma família de irmãos; deixe as duas se olharem.],
+  use-when:    [Use para um cerco, um golpe imobiliário, uma família que não conta seus segredos a gente de fora e um clima que toma partido. Os Fox também são uma família de irmãos; deixe as duas famílias se olharem.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Quaisquer três fichas começam um caso. Outras três, outro mistério.],
