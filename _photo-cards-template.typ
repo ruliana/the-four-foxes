@@ -54,7 +54,7 @@
       h(1.4mm)
       // Long names shrink to stay on one line.
       context {
-        let room = picture-w - 5mm
+        let room = picture-w - 7mm
         label(8pt * calc.min(1, room / measure(label(8pt)).width))
       }
     }))
