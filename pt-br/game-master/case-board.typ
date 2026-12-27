@@ -59,13 +59,13 @@
       #set par(leading: 0.5em, justify: true)
       Todo caso cresce num quadro que só o mestre vê: pessoas, lugares,
       objetos, eventos e potências, presos com alfinetes e ligados por fios.
-      Começa com três alfinetes. Cresce cada vez que as raposas investigam.
+      Começa com três alfinetes. Cresce cada vez que os Fox investigam.
 
       #v(0.45em)
 
       Ninguém sabe a resposta quando o jogo começa: nem os jogadores, nem o
       mestre. Conforme os fios se acumulam, o quadro começa a apontar para
-      algum lugar. Então o mestre define a verdade em segredo, e as raposas
+      algum lugar. Então o mestre define a verdade em segredo, e os Fox
       precisam encontrá-la.
 
       #v(0.45em)
@@ -100,10 +100,10 @@
     numbered-item(1, [*Semear.* Ponha três alfinetes: uma semente de um folheto de caso, ou sua. Ligue dois deles com um fio; o terceiro é a primeira ponta solta: um alfinete sem fios. Conte tudo aos jogadores.], gap: 0.1em)
 
     v(0.1em)
-    numbered-item(2, [*Investigar.* As raposas seguem pistas na história. Aquilo de que ouvem falar vira alfinete. Aquilo que investigam rende um fio. Veja dentro.], gap: 0.1em)
+    numbered-item(2, [*Investigar.* Os Fox seguem pistas na história. Aquilo de que ouvem falar vira alfinete. Aquilo que investigam rende um fio. Veja dentro.], gap: 0.1em)
 
     v(0.1em)
-    numbered-item(3, [*Revidar.* Quando as raposas pagam um custo ou a cena empaca, o caso anda sem elas: acrescente um alfinete ou um fio, nunca os dois. Eventos funcionam melhor: um roubo, uma morte, um aviso. Sempre dê sinais: ameaça que ninguém nota não é ameaça.], gap: 0.1em)
+    numbered-item(3, [*Revidar.* Quando os Fox pagam um custo ou a cena empaca, o caso anda sem eles: acrescente um alfinete ou um fio, nunca os dois. Eventos funcionam melhor: um roubo, uma morte, um aviso. Sempre dê sinais: ameaça que ninguém nota não é ameaça.], gap: 0.1em)
 
     v(0.1em)
     numbered-item(4, [*Definir.* Quando você puder dizer um quem, um quê e um porquê que combinem com todos os fios já contados, defina a verdade em segredo, ou a reviravolta por trás dela. Daí em diante, os novos fios levam até ela.], gap: 0.1em)
@@ -112,7 +112,7 @@
     numbered-item(5, [*Solucionar.* Quando os jogadores dizem quem, o quê e por quê, e isso bate com a verdade, o caso está solucionado. Acusação errada é um custo: o verdadeiro culpado faz uma jogada.], gap: 0.1em)
 
     v(0.1em)
-    numbered-item(6, [*Encerrar.* As raposas agem sobre a verdade: confrontam, expõem, impedem.], gap: 0.1em)
+    numbered-item(6, [*Encerrar.* Os Fox agem sobre a verdade: confrontam, expõem, impedem.], gap: 0.1em)
 
     section-head("Fios são fatos")
     [Dê a cada fio um rótulo que diga como dois alfinetes se ligam: _contratou_, _teme_, _é dono de_, _testemunhou_, _se esconde de_. Use rótulos verdadeiros, mas parciais: _testemunhou_ deixa espaço para uma reviravolta; _apunhalou_, não.]
@@ -158,7 +158,7 @@
     note-item[*Ouviram durante uma investigação?* Entra solto do mesmo jeito, a não ser que um fio combine com a história.]
 
     section-head("Quando passar um fio", icon-name: "string")
-    note-item[*Quando as raposas investigam um alfinete* (vão até lá, examinam ou perguntam a alguém), conte a elas um fio: como aquele alfinete se liga a outro, ou como dois outros se ligam.]
+    note-item[*Quando os Fox investigam um alfinete* (vão até lá, examinam ou perguntam a alguém), conte a eles um fio: como aquele alfinete se liga a outro, ou como dois outros se ligam.]
     note-item[*Alfinete com dois fios está cheio,* a não ser que um terceiro faça sentido. Investigar um alfinete cheio põe algo novo no quadro, solto.]
     note-item[*Cada jeito de olhar rende uma pista, ou nada.* Uma busca, uma pergunta, uma Particularidade: no máximo um alfinete ou um fio. Um método sem nada em que trabalhar não acha nada, como saber de coisas antigas onde nada é antigo.]
     note-item[*Quando um alfinete já deu tudo,* diga com todas as letras: não há mais nada para achar aqui, por mais que procurem. A decisão é sua, não uma conta de fios. Isso mantém o caso andando.]
@@ -184,10 +184,10 @@
     section-head("Exemplo", icon-name: "pin")
     set text(size: 8.4pt)
     beat(1, [*Semente:* Viktor Slade, o Píer 17 e o Arrombamento.], [Viktor — foi visto em → Píer 17. O Arrombamento está solto.], [Três alfinetes, dois ligados, tudo contado aos jogadores.])
-    beat(2, [As raposas perguntam a um estivador sobre o arrombamento. Ele viu Viktor assistindo a tudo do píer, e uma mulher, Rose Kwan, fez as mesmas perguntas ontem.], [Viktor — testemunhou → o Arrombamento. Alfinete: Rose Kwan, sem fios.], [Perguntar sobre um alfinete é investigá-lo: um fio. Ouvem falar de Rose pela primeira vez: um alfinete.])
+    beat(2, [Os Fox perguntam a um estivador sobre o arrombamento. Ele viu Viktor assistindo a tudo do píer, e uma mulher, Rose Kwan, fez as mesmas perguntas ontem.], [Viktor — testemunhou → o Arrombamento. Alfinete: Rose Kwan, sem fios.], [Perguntar sobre um alfinete é investigá-lo: um fio. Ouvem falar de Rose pela primeira vez: um alfinete.])
     beat(3, [Sam revista o Píer 17. Atrás da porta de um galpão, um contrato de aluguel em nome de Rose Kwan.], [Rose Kwan — aluga um galpão em → Píer 17.], [Uma Particularidade rende um fio. Rose não está mais solta.])
-    beat(4, [As raposas discutem na chuva. Fumaça sobe do porto.], [Revide: alfinete no Incêndio do Armazém. Solto.], [Um alfinete, nenhum fio, e a fumaça dá o sinal.])
-    beat(5, [Elas revistam o quarto de Viktor. Ele está cheio, então acham algo novo: uma cautela de penhor.], [Alfinete: a Cautela de Penhor, sem fios.], [Viktor já tem dois fios. Agora há duas pontas soltas: o próximo alfinete já entra com fio.])
+    beat(4, [Os Fox discutem na chuva. Fumaça sobe do porto.], [Revide: alfinete no Incêndio do Armazém. Solto.], [Um alfinete, nenhum fio, e a fumaça dá o sinal.])
+    beat(5, [Eles revistam o quarto de Viktor. Ele está cheio, então acham algo novo: uma cautela de penhor.], [Alfinete: a Cautela de Penhor, sem fios.], [Viktor já tem dois fios. Agora há duas pontas soltas: o próximo alfinete já entra com fio.])
 
     section-head("Reviravoltas")
     [Os fios dizem o que é verdade, nunca toda a verdade. É nessa brecha que moram as reviravoltas. Uma reviravolta precisa combinar com cada fio que os jogadores ouviram.]

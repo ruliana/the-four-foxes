@@ -62,7 +62,7 @@
         cost.],
       flap-footer:  [Player Rules · Diceless Play · Costs],
 
-      play-head:    "How to Play This Fox",
+      play-head:    name => "How to Play This Fox",
       play-intro:   [Useful angles to lean on — *not* marching orders. Follow them when they help; ignore them when the moment asks for something stranger.],
       quick-head:   "Quick Reference",
       quick: (
@@ -158,9 +158,9 @@
         [_...é uma agência de detetives_\
           _que funcionou de 1923 a 1951._],
         [_Quatro irmãos de sobrenome Fox,_\
-          _“raposa” em inglês, filhos de um_\
-          _explorador famoso, cuidaram dela_\
-          _do primeiro ao último dia._],
+          _filhos de um explorador famoso,_\
+          _cuidaram dela do primeiro_\
+          _ao último dia._],
         [_Todo caso foi extraordinário._],
       ),
 
@@ -197,12 +197,12 @@
         leva como parte do custo.],
       flap-footer:  [Regras · Jogo sem dados · Custos],
 
-      play-head:    "Como jogar com esta raposa",
+      play-head:    name => "Como jogar com " + name,
       play-intro:   [Bons pontos de apoio, *não* ordens. Siga quando ajudarem; ignore quando o momento pedir algo mais estranho.],
       quick-head:   "Consulta rápida",
       quick: (
         [Antes de agir, pergunte o que seu personagem sabe, nota ou espera.],
-        [Se uma Particularidade se aplica, ela vale. Um *não consegue* nunca é forçado: ache outro caminho, outro resultado ou outra raposa que consiga.],
+        [Se uma Particularidade se aplica, ela vale. Um *não consegue* nunca é forçado: ache outro caminho, outro resultado ou outro Fox que consiga.],
         [O risco de verdade costuma ser *tempo, exposição, posição* ou *dano*. Pergunte qual deles você está prestes a pagar.],
         [O perigo dá sinais antes de virar desastre. Preste atenção e então decida se vai insistir.],
         [O dano vira sequela ou dom. Some com o tempo da história e com cuidados; ignorado, piora e começa a pesar nas suas escolhas.],
@@ -218,7 +218,7 @@
 
       particulars: [Você não tem atributos nem dados. Tudo o que passa de uma pessoa comum
         está na sua lista: capacidades excepcionais, limites rígidos e as
-        condições que mudam o que sua raposa consegue fazer.],
+        condições que mudam o que seu Fox consegue fazer.],
       absolute-head: "Absoluto",
       absolute: [Se uma Particularidade se aplica, ela vale. Se ela diz que você *não
         consegue*, ninguém pode forçar: nem você, nem o mestre, por preço nenhum.],
@@ -234,7 +234,7 @@
         Parte dele passa na própria cena: um atordoamento, um susto. O resto some
         com o tempo da história e com cuidados. Ignore e insista, e vira bola de
         neve: você manca mais, o sussurro fala mais alto.],
-        [Nada tira sua raposa do caso sem aviso. Isso só acontece se você
+        [Nada tira seu Fox do caso sem aviso. Isso só acontece se você
         insistir depois que o mestre disser que esse é o preço.],
       ),
       damage-rules: (
@@ -270,7 +270,7 @@
       in-case:     title => [Em _#title;_.],
       world:       season => "O mundo, " + season,
       how-head:    "Como usar",
-      how: [Cada caso do arco acontece em um dos lugares aqui dentro. Leia o verbete antes de jogar: como é o lugar neste ano, quem manda, o dinheiro, a lei, como as raposas chegam lá e algumas palavras locais. Quando o caso não diz o nome do lugar, o verbete sugere um real; use ou ignore.],
+      how: [Cada caso do arco acontece em um dos lugares aqui dentro. Leia o verbete antes de jogar: como é o lugar neste ano, quem manda, o dinheiro, a lei, como os Fox chegam lá e algumas palavras locais. Quando o caso não diz o nome do lugar, o verbete sugere um real; use ou ignore.],
       flap-footer: [O mundo · Como usar],
       between:     "Entre os lugares",
       travel:      "Viagens",

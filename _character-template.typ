@@ -128,7 +128,7 @@
   // Page 2 · left column ─── HOW TO PLAY + QUICK REFERENCE
   let panel-play-guide = panelled(
     {
-      section-head(c.play-head)
+      section-head((c.play-head)(name))
       c.play-intro
       v(0.3em)
       for item in play-notes { note-item(item) }

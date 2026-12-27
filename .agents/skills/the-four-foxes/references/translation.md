@@ -29,7 +29,7 @@ Everything else is translated: the foxes' epithets (Moe Rabugento), card names t
 
 | English | Portuguese |
 |---|---|
-| the foxes, your fox | as raposas, sua raposa |
+| the foxes, your fox | os Fox, seu Fox (never "raposa": Fox is the family name) |
 | siblings | irmãos |
 | GM / player | mestre / jogador |
 | diceless | sem dados |

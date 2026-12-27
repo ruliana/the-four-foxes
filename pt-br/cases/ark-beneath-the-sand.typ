@@ -23,7 +23,7 @@
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Três fichas começam um caso. Escolha outras três, e a mesma relíquia dá outro mistério.],
   seeds: (
-    ("Semente da Expedição", [A Arqueóloga + A Cidade do Deserto + A Arca Selada. Escavações rivais, agentes estrangeiros e uma corrida até uma câmara enterrada, com as raposas longe de casa e sem ninguém a quem pedir ajuda.]),
+    ("Semente da Expedição", [A Arqueóloga + A Cidade do Deserto + A Arca Selada. Escavações rivais, agentes estrangeiros e uma corrida até uma câmara enterrada, com os Fox longe de casa e sem ninguém a quem pedir ajuda.]),
     ("Semente da Noite", [A Dona do Café + O Roubo no Museu + O Medalhão de Bronze. Uma noite febril: colecionadores, ladrões e uma relíquia trocando de mãos até o amanhecer. O deserto fica só no boato, e o perigo são as pessoas que acreditam nele.]),
     ("Semente da Biblioteca", [A Sala da Universidade + Os Fragmentos do Mapa do Deserto + A Ponteira de Cristal. Um caso lento de traduções forjadas e páginas perdidas, em que a revelação chega numa biblioteca muito antes de alguém pisar na areia.]),
   ),
@@ -59,7 +59,7 @@
   places: (
     ("A Sala da Universidade", [No fim de um corredor escuro do quarto andar: pó de livro, chuva na janela, estátuas lascadas, caixotes que ninguém abre há anos. A porta está entreaberta e o aquecedor estala. Alguém revistou a mesa a fundo, e não notou o fundo falso da última gaveta.]),
     ("O Café do Pátio", [Toldo de pano, café amargo, fumaça de carteado, ventiladores de teto. É onde os estrangeiros da cidade do deserto compram o que não podem pedir às claras. A conversa morre uma mesa cedo demais quando entra um estranho. O pianista toca sempre as mesmas três músicas, e troca a ordem quando chega alguém importante.]),
-    ("A Cidade do Deserto", [Paredes brancas, toldos, moscas, gritos de feira e telhados próximos o bastante para saltar de um a outro. Ao meio-dia, o calor faz todo mundo parecer meio irreal. Todo guia do mercado se oferece para levar as raposas à escavação, e cada um dá o nome de um lugar diferente.]),
+    ("A Cidade do Deserto", [Paredes brancas, toldos, moscas, gritos de feira e telhados próximos o bastante para saltar de um a outro. Ao meio-dia, o calor faz todo mundo parecer meio irreal. Todo guia do mercado se oferece para levar os Fox à escavação, e cada um dá o nome de um lugar diferente.]),
     ("A Câmara Enterrada", [Pedra pintada e ar parado, o teto sustentado por três mil anos e algumas escoras novas de cedro. As paredes estão cobertas de avisos em quatro escritas, algumas bem mais recentes que as outras. A areia do chão está intacta, exceto por uma única linha de pegadas, entrando.]),
     ("O Aeródromo do Deserto", [Uma faixa de areia batida, um hangar de lona, tambores de combustível e um avião de carga que soa frágil demais para voar. Guardas com dois uniformes diferentes vigiam mais uns aos outros do que o portão. A biruta aponta para a escavação, sopre o vento para onde soprar.]),
   ),

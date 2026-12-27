@@ -23,7 +23,7 @@
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Quaisquer três fichas começam um caso. Outras três, outro mistério.],
   seeds: (
-    ("Semente da Caçada", [O Caçador de Cópias + A Galeria Bleak + O Cartão de Identidade de Celuloide. Fugitivos na chuva e um caçador no encalço. Mais cedo ou mais tarde, as raposas terão de decidir de que lado a agência está.]),
+    ("Semente da Caçada", [O Caçador de Cópias + A Galeria Bleak + O Cartão de Identidade de Celuloide. Fugitivos na chuva e um caçador no encalço. Mais cedo ou mais tarde, os Fox terão de decidir de que lado a agência está.]),
     ("Semente da Memória", [A Corista em Fuga + O Estúdio Fotográfico + O Cilindro de Memória em Cera. Um caso triste de passados roubados e amor inventado, em que a infância de alguém foi comprada em leilão e outra pessoa a quer de volta.]),
     ("Semente do Trabalho", [O Apagão no Laboratório + O Porão dos Dínamos + A Bateria Cardíaca de Rádio. Segredo industrial e trabalhadores descartáveis. A questão não é quem fugiu, e sim se coisas fabricadas têm o direito de recusar.]),
   ),
@@ -60,7 +60,7 @@
     ("A Galeria Bleak", [Uma galeria comercial de teto de vidro, com quatro quarteirões, que os estrangeiros chamam de Bleak, "desolada": letreiros elétricos, bancas fechadas, ladrilhos molhados, passos que ecoam duas vezes. Depois da meia-noite, é dos solitários, dos insones e de homens que vendem coisas caídas de caminhões. Todos aqui viram os fugitivos. Ninguém vai contar à polícia.]),
     ("O Estúdio Fotográfico", [Terceiro andar, em cima de uma casa de penhor: fundos pintados, lâmpadas quentes, esponjas de pó de arroz, bandejas de químicos. Uma parede tem centenas de retratos de estranhos, cada um com data e preço. Alguns rostos aparecem duas vezes, com anos de distância, em roupas diferentes, e não envelheceram.]),
     ("O Porão dos Dínamos", [Embaixo do laboratório: tijolo suado, geradores zumbindo, cabos grossos como um pulso. Um gosto de metal pousa na língua antes de as luzes piscarem. Cinco catres em fila, com correias de couro, e cada um tem um nome riscado na parte de baixo da armação.]),
-    ("O Arquivo Municipal", [Gavetas de aço, panos contra o pó, abajures verdes e papel bastante para enterrar uma vida duas vezes. O funcionário é prestativo e muito lento. Registros de família, óbitos, casamentos, patentes. As pastas que as raposas querem foram retiradas na semana passada, com um nome que não está em nenhuma lista de pessoal.]),
+    ("O Arquivo Municipal", [Gavetas de aço, panos contra o pó, abajures verdes e papel bastante para enterrar uma vida duas vezes. O funcionário é prestativo e muito lento. Registros de família, óbitos, casamentos, patentes. As pastas que os Fox querem foram retiradas na semana passada, com um nome que não está em nenhuma lista de pessoal.]),
     ("O Telhado do Hotel da Chuva", [Caixas-d'água, telhas de ardósia, a armação de um letreiro elétrico morto e os fios do bonde zumbindo logo além da mureta. Alto, escorregadio, e sem saída a não ser para baixo. Alguém anda dormindo aqui: um cobertor, uma lata vazia de pêssegos e um desenho infantil de um cachorro.]),
   ),
   objects: (
