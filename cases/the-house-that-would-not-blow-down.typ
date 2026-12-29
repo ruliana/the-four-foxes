@@ -18,7 +18,7 @@
   title:       ("The House That Would", "Not Blow Down"),
   tagline:     ["Plaster, timber, brick, a gale with a grudge, and three brothers who will not open the door."],
   summary:     [A winter gale flattens two show houses in a half-built suburb and leaves every other house on the street standing. The three brothers who built them have shut themselves inside the third, the brick one. Every night something knocks and asks, very reasonably, to be let in.],
-  use-when:    [Use it for a siege, a land swindle, a family that keeps its secrets from outsiders, and weather that takes sides. The foxes are siblings too; let the two families look at each other.],
+  use-when:    [Use it for a siege, a land swindle, a family that keeps its secrets from outsiders, and weather that takes sides. The foxes are siblings too; let the two families look at each other. A good first case: it opens on one clear question, and most of it happens on one street.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Any three cards start a case. A different three, a different mystery.],
@@ -52,7 +52,7 @@
   people: (
     ("The Eldest Brother", [Walter Pruett, bricklayer, forearms scarred white by lime burns, hands as steady as a level. He talks through the letterbox, slowly, choosing every word, and has not crossed his own threshold in nine days. Protecting his brothers and the house, in that order, looks like all he wants. Whatever he keeps in the cellar, he goes down to check on it every hour.]),
     ("The Middle Brother", [The salesmen at the pavilion call Harold Pruett "the Professor": tweed suit and clip-on pince-nez on a building site, plans under one arm, never a speck of mud. All he appears to want is for the bank to take him seriously; he quotes interest rates to people who did not ask. He owes money all over the county, and on one note his brother's signature is not his brother's.]),
-    ("The Youngest Brother", [Eddie Pruett, plasterer, whistles under his breath every waking minute and stops only when the wind picks up. He sits hunched forward, ready to run. He tells anyone, unasked, that the gale was nobody's fault. He seems to want to finish a fourth house, on the corner lot, before spring, and will not say who it is for.]),
+    ("The Youngest Brother", [Eddie Pruett, plasterer, whistles under his breath every waking minute and stops only when the wind picks up. He sits hunched forward, ready to run. He tells anyone, unasked, that the gale was nobody's fault. He seems to want to finish a fourth house, on the corner lot, before spring. When people ask who it is for, he whistles louder.]),
     ("The Wrecking Contractor", [Conrad Vauss keeps asking which of the three brothers is the eldest. A big, soft-spoken man in a fur collar, always carrying a little brass fireside bellows, which he puffs at his cigar to keep it lit. He clears ruined lots for the insurers. What he seems to want is one more look at the brick house, standing, before it comes down.]),
     ("The Matron", [Mrs. Agatha Lindqvist is afraid of wind, and shows it: she flinches at a door slamming, a curtain lifting. She smells of harsh carbolic soap and violet breath cachous. Matron at St. Hubert's for thirty years, she raised the Pruett boys and calls them "my three." She seems to want to be forgiven by one of them. The parish ladies say there was a different matron before the fire.]),
   ),

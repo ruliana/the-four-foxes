@@ -18,7 +18,7 @@
   title:       ("A Casa que o Vento", "Não Derrubou"),
   tagline:     ["Gesso, madeira, tijolo, um vendaval rancoroso e três irmãos que não abrem a porta."],
   summary:     [Um vendaval de inverno arrasa duas casas-modelo num loteamento pela metade e deixa de pé todas as outras da rua. Os três irmãos que as construíram se trancaram na terceira, a de tijolo. Toda noite, algo bate à porta e pede, com muita sensatez, para entrar.],
-  use-when:    [Use para um cerco, um golpe imobiliário, uma família que não conta seus segredos a gente de fora e um clima que toma partido. Os Fox também são uma família de irmãos; deixe as duas famílias se olharem.],
+  use-when:    [Use para um cerco, um golpe imobiliário, uma família que não conta seus segredos a gente de fora e um clima que toma partido. Os Fox também são uma família de irmãos; deixe as duas famílias se olharem. Bom primeiro caso: abre com uma pergunta clara, e quase tudo acontece numa rua só.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Quaisquer três fichas começam um caso. Outras três, outro mistério.],
@@ -52,7 +52,7 @@
   people: (
     ("O Irmão Mais Velho", [Walter Pruett, pedreiro, antebraços marcados de branco por queimaduras de cal, mãos firmes como um nível. Fala pela fresta do correio, devagar, escolhendo cada palavra, e não cruza a própria soleira há nove dias. Proteger os irmãos e a casa, nessa ordem, parece ser tudo o que quer. O que quer que guarde no porão, ele desce para conferir de hora em hora.]),
     ("O Irmão do Meio", [Os vendedores do pavilhão chamam Harold Pruett de "Professor": terno de tweed e pincenê num canteiro de obras, plantas debaixo do braço, nunca um pingo de lama. Só parece querer que o banco o leve a sério; cita taxas de juros a quem não perguntou. Deve dinheiro no condado inteiro, e numa das promissórias a assinatura do irmão não é do irmão.]),
-    ("O Irmão Mais Novo", [Eddie Pruett, gesseiro, assobia baixinho cada minuto em que está acordado e só para quando o vento aumenta. Senta curvado para a frente, pronto para correr. Diz a todos, sem que perguntem, que o vendaval não foi culpa de ninguém. Parece querer terminar uma quarta casa, no lote da esquina, antes da primavera, e não diz para quem.]),
+    ("O Irmão Mais Novo", [Eddie Pruett, gesseiro, assobia baixinho cada minuto em que está acordado e só para quando o vento aumenta. Senta curvado para a frente, pronto para correr. Diz a todos, sem que perguntem, que o vendaval não foi culpa de ninguém. Parece querer terminar uma quarta casa, no lote da esquina, antes da primavera. Quando perguntam para quem é, assobia mais alto.]),
     ("O Empreiteiro de Demolição", [Conrad Vauss vive perguntando qual dos três irmãos é o mais velho. Um homem grande, de fala mansa e gola de pele, sempre com um pequeno fole de lareira em latão, que sopra no charuto para mantê-lo aceso. Limpa lotes arruinados para as seguradoras. Parece querer mais uma olhada na casa de tijolo, de pé, antes que ela caia.]),
     ("A Diretora", [Mrs. Agatha Lindqvist tem medo de vento, e dá para ver: estremece com uma porta que bate, uma cortina que sobe. Cheira a sabão fenicado e pastilha de violeta. Diretora do St. Hubert há trinta anos, criou os Pruett e os chama de "meus três". Parece querer o perdão de um deles. As senhoras da paróquia dizem que a diretora era outra antes do incêndio.]),
   ),

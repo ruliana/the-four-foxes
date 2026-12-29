@@ -16,16 +16,16 @@
 
   // ── Cover ────────────────────────────────────────────────────────────────
   title:       ("Thunder Over", "Pell Street"),
-  tagline:     ["Lantern silk, tong pistols, wedding drums, and an old storm demanding a bride."],
+  tagline:     ["Lantern silk, tong pistols, wedding drums, and thunder out of a clear sky."],
   summary:     [A wedding procession on Pell Street walks into gunfire, and thunder cracks out of a clear sky. When the lanterns are lit again, the bride is gone. By midnight half the quarter is looking for her, and not everyone who wants her found wants her alive and unmarried.],
-  use-when:    [Use it for crowded streets, rooftop chases, comic bravado, and an old, patient dread under the noise. A good first case: the trouble starts in public, and the foxes can already be standing in the crowd.],
+  use-when:    [Use it for crowded streets, rooftop chases, comic bravado, and a storm that keeps odd hours. The trouble starts in public, and the foxes can already be standing in the crowd.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Three cards start a case. Pick a different three and the same quarter gives a different mystery.],
   seeds: (
-    ("Wedding Seed", [The Runaway Bride + Mott Street Wedding Hall + The Jade Marriage Seal. A kidnapping played as a chase across rooftops and tunnels. Find the bride before a ceremony that must not be finished.]),
+    ("Wedding Seed", [The Runaway Bride + Mott Street Wedding Hall + The Jade Marriage Seal. A disappearance played as a chase across rooftops and tunnels. Find the bride before everyone else who is looking for her.]),
     ("Tong Seed", [The Tong Treasurer + The Funeral Gunfight + The Storm Bottle. An underworld case of debts and leverage, where a dead man's funeral hides a trade. Nobody wants the police; everybody wants a witness.]),
-    ("Occult Seed", [The Herbalist Cellar + The Magistrate in Exile + The Black-Lacquer Spectacles. A slow case of sealed doors, old scripts, and a court that should have died centuries ago.]),
+    ("Occult Seed", [The Herbalist Cellar + The Magistrate in Exile + The Black-Lacquer Spectacles. A slow case of sealed doors, old scripts, and a visitor whose manners are centuries out of date.]),
   ),
   crossovers: (
     ("The Storm Court", [Born here; also in _The Engine Beneath the Black Tide_ and _The Tournament at Black Reef_, and in _The Long Winter_.]),
@@ -37,7 +37,7 @@
   premise: [On the wettest night of the spring, a wedding procession turns onto Pell Street in New York's Chinatown and walks into pistol fire. By morning the quarter is shut tight: guards from the tongs, the quarter's sworn brotherhoods, on every doorstep, police wagons circling, shutters down. The old men in the tea houses say this has happened before, a long time ago, in another country, and that that bride was never found.],
   tone: (
     [Rain on lacquered brick, firecracker smoke, wet paper lanterns, and telephone wires that hum just before lightning lands.],
-    [Comedy and gunplay in the street; something very old and very patient behind the shutters.],
+    [Comedy and gunplay in the street; behind the shutters, people who have seen this before and keep their voices down.],
   ),
   events: (
     ("The Wedding Procession Shattered", [Drums and cymbals, then shots from an upstairs window and a thunderclap with no cloud above it. When the lanterns are relit, the bride's chair is empty and its curtains are scorched.]),
@@ -50,11 +50,11 @@
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (
-    ("The Runaway Bride", [Chu Mei Lin, nineteen, in red wedding silk torn off at the knee for running. One pearl earring; the other is gone. She talks fast, lies badly, and looks up every time thunder speaks. She wants to be out of the city tonight. She will not say who she was marrying, or why she agreed.]),
-    ("The Tong Treasurer", [Lew Kwan, a narrow man in a grey English suit, carrying a furled umbrella he never opens. Polite in four languages, warm in none. He wants tonight's losses written off by morning and the police gone from the street. He will not say what the wedding cost, or who paid for it.]),
-    ("The Magistrate in Exile", [An old man in a cloud-embroidered robe no tailor has cut in two hundred years. Skin like yellowed paper, long clean nails, dark spectacles he never removes. His English is courteous and very old-fashioned. He wants the bride returned to him, unharmed. He will not say how old he is.]),
-    ("The Herbalist Widow", [Mrs. Ng, sixty, grey hair pinned hard, ink on her cuffs and camphor on her hands. She weighs roots on a brass scale and listens more than she talks. She wants the police and the tongs out of her shop. She knows what the old men in the tea houses mean, and will not say it to strangers.]),
-    ("The Police Interpreter", [Harry Sung, round hat, city shoes, notebook always open. Born on Mott Street, paid by the precinct, trusted by neither. He translates more slowly than he understands. He wants a big arrest with his name on it. He will not say who else pays him.]),
+    ("The Runaway Bride", [Chu Mei Lin, nineteen, in red wedding silk torn off at the knee for running. One pearl earring; the other is gone. She talks fast, lies badly, and looks up every time thunder speaks. She wants to be out of the city tonight. Ask about the groom and she answers about the weather.]),
+    ("The Tong Treasurer", [Lew Kwan, a narrow man in a grey English suit, carrying a furled umbrella he never opens. Polite in four languages, warm in none. Tonight's losses written off by morning and the police gone from the street: he seems to ask no more than that. He knows the price of everything by heart, except the wedding, which he says he must look up.]),
+    ("The Magistrate in Exile", [An old man in a cloud-embroidered robe no tailor has cut in two hundred years. Skin like yellowed paper, long clean nails, dark spectacles he never removes. His English is courteous and very old-fashioned. He wants the bride returned to him, unharmed. He speaks of dead emperors the way other old men speak of former neighbours.]),
+    ("The Herbalist Widow", [Mrs. Ng, sixty, grey hair pinned hard, ink on her cuffs and camphor on her hands. She weighs roots on a brass scale and listens more than she talks. She would like the police and the tongs out of her shop. When the old men from the tea houses begin their story, she starts grinding something loud.]),
+    ("The Police Interpreter", [Harry Sung, round hat, city shoes, notebook always open. Born on Mott Street, paid by the precinct, trusted by neither. He translates more slowly than he understands. He wants a big arrest with his name on it. Those shoes cost more than the precinct pays him in a month.]),
   ),
   places: (
     ("Mott Street Wedding Hall", [A banquet room over a fish market, red banners on every wall, roast duck going cold on the platters. The guests are still here, afraid to leave and afraid to stay, while an uncle argues with a policeman in two languages. On the family altar the incense has burned down black.]),

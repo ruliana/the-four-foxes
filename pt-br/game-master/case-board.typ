@@ -117,6 +117,7 @@
     section-head("Fios são fatos")
     [Dê a cada fio um rótulo que diga como dois alfinetes se ligam: _contratou_, _teme_, _é dono de_, _testemunhou_, _se esconde de_. Use rótulos verdadeiros, mas parciais: _testemunhou_ deixa espaço para uma reviravolta; _apunhalou_, não.]
     callout(label: "A única regra rígida", [Depois que você conta um fio aos jogadores, ele é verdade e continua sendo. Os fios que você ainda não contou podem mudar. Tudo o que você inventar precisa combinar com cada fio que eles já ouviram.])
+    callout(label: "Quando alguém mente", [As pessoas mentem; os fios, nunca. Os Fox pegam uma mentira conversando, ou quando ela contradiz um fio. Não a faça convincente demais: as melhores mentiras são verdades e meias verdades.])
   },
   [Conduzir um caso · Fios são fatos],
 )

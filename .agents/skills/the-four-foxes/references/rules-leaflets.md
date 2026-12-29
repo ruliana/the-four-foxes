@@ -42,6 +42,7 @@ Terms: the graph is the **Case Board**; nodes are **pins**; connections are **st
 - **Particulars** yield a pin or a string when there is something to find; sensing the occult (Moe, Molly) pins something unnamed, named later when investigated
 - **push back**: when the foxes pay a cost or a scene stalls, add one pin or one string, never both; events work best; always telegraph it
 - **strings are facts once told**: a string is fixed once the GM narrates it; untold strings may still change; anything invented must fit every told string
+- **lies** belong to the investigation, not the mechanics: a string is never a lie, or the players could not trust the network; lies come out through roleplay or by contradicting a string; the GM never makes them too convincing, and the best are truths and half-truths
 - **settle**: no fixed trigger and no crossroads; the GM settles once they can name a who, what, why that fits every told string; later strings lead toward it
 - seed: three pins, **two strung**, one loose end, all told to the players; any pin type can seed, Powers included
 - **twists**: strings say what is true, never all that is true; a twist must fit every told string (truth behind the truth, everyone did it, nobody meant it = a chain of fair actions that made a disaster, the friend, the staged victim, the long game)

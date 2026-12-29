@@ -18,7 +18,7 @@
   title:       ("The Sugar House", "in the Pines"),
   tagline:     ["White pebbles, a sand road, a candy works in the deep woods, and a little girl who came home a stranger."],
   summary:     [Two children walk into the pines for firewood and do not come back. Three days later the girl walks out alone, plump, cheerful, and sure she has never seen her family before. Her brother is still in there somewhere. Every trail of white pebbles in the woods ends at the same sand road, and the road ends at a sugar house.],
-  use-when:    [Use it for lost children, moonshiners, a charity too good to be true, and the slow realisation that the kindest person in the case is the most frightening.],
+  use-when:    [Use it for lost children, moonshiners, a search through winter woods, and a girl who came home happy and somehow wrong.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Any three cards start a case. A different three, a different mystery.],
@@ -37,7 +37,7 @@
   premise: [Finland has banned alcohol since 1919, and in the pine forests of North Karelia sugar is worth more than rye this winter: every moonshine still in the province wants it. Hannu and Kerttu Lehto, ten and eight, the children of a ruined crofter, walked into the pines for firewood on a Tuesday. Kerttu walked out alone on Friday. The Sötvatten sugar house makes penny candy, runs a home for lost children, and has never once had a child run away.],
   tone: (
     [Pine resin and black bog water, white sand roads along the ridges, frost on the bogs, and over everything the smell of hot sugar on the wind.],
-    [A folk-tale search through the woods up front; appetite and charity behind it, and an oven that never goes out.],
+    [A folk-tale search through the woods up front; behind it, a great many people who are a little too glad to help.],
   ),
   events: (
     ("The Pebble Trails", [Every morning another farm in the parish finds a line of white quartz pebbles starting at its doorstep and running off into the pines. The rural police reached the first one before anyone else, and photographed a drag mark beside it, shaped like a full sack. Tar burners, the old families of the forest, say a trail like it once ran out of the Korpela ironworks.]),
@@ -53,7 +53,7 @@
     ("The Father", [Antti Lehto splits kindling he does not need, all day, in the yard, and keeps asking the searchers which way the wind was blowing on Tuesday. A tall man who has started to stoop, as if ducking under something. His rye froze and failed; he owes the bank. He seems to want to be forgiven, by his son first, and by his wife second.]),
     ("The Stepmother", [Helmi Lehto lies, badly, about who suggested sending the children for firewood. A sharp, pretty face gone thin, eyes red from crying or from wood smoke. She works a sugar-sack apron between her fingers when she talks. All she appears to want is to finish packing for her sister's in Viipuri before the next search party comes back.]),
     ("The Girl Who Came Back", [The searchers say Kerttu Lehto came out of the pines singing. Now she sits by the stove, pink and well fed, and smells of burnt sugar however often she is washed. She says she has never seen this house; then she calls the cat by name. She seems to want to see "Mother" once more, and does not mean Helmi. Pawnbrokers say her new coat came from a church sale in Joensuu.]),
-    ("The Sugar Mistress", [Soft white hands, nails clipped short, never a mark of work on them. Mrs. Agnes Sötvik runs the sugar house in starched grey and spectacles thick as bottle ends. She has a kind word for every child and remembers every name. Protecting her children from everyone, families included, looks like her whole aim. She will not say how long she has lived in the pines.]),
+    ("The Sugar Mistress", [Soft white hands, nails clipped short, never a mark of work on them. Mrs. Agnes Sötvik runs the sugar house in starched grey and spectacles thick as bottle ends. She has a kind word for every child and remembers every name. Protecting her children from everyone, families included, looks like her whole aim. She has lived in the pines, she says, "since the children were small."]),
     ("The Sugar Runner", [Eetu Malinen drives a canvas-backed truck and always has a bag of liquorice drops to offer round. He tells anyone, unasked, that he only hauls candy. He seems to want to be believed about what he saw on the sand road on Tuesday night. A rival gang in Viipuri says somebody is still looking for his last load.]),
   ),
   places: (

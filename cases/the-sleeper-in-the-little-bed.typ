@@ -18,14 +18,14 @@
   title:       ("The Sleeper in", "the Little Bed"),
   tagline:     ["Three bowls, a broken chair, a gold-haired stranger asleep upstairs, and not one memory in her head."],
   summary:     [A family comes home from a winter walk to find their porridge eaten, a chair broken, and a young woman with gold hair asleep in their son's bed. She remembers nothing, not even her name. By evening three families want her back, and no two of them describe the same girl.],
-  use-when:    [Use it for a snowbound dacha across the river from Harbin, a stolen identity, and polite people telling enormous lies over tea. Play it slow and close, then crack it open.],
+  use-when:    [Use it for a snowbound dacha across the river from Harbin, a missing name, and polite people telling enormous lies over tea. Play it slow and close, then crack it open.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Any three cards start a case. A different three, a different mystery.],
   seeds: (
     ("House Seed", [The Sleeper + The Ursell House Nursery + The Three Porridge Bowls. Who is she? A snowbound house mystery where every answer anyone offers is a lie that helps them.]),
     ("Claimant Seed", [The Society Mother + The Railway Hotel + The Hearing Before the Judge. Three families claim one girl: a case of wills, impostors, and a mother who may want the wrong daughter.]),
-    ("Memory Seed", [The Mnemonic Market + The Memory Parlour + The Blue Medicine Bottle. What was taken out of her head, who bought it, and what they mean to do with it.]),
+    ("Memory Seed", [The Mnemonic Market + The Memory Parlour + The Blue Medicine Bottle. Where a memory goes when it is gone, and what it is worth to somebody else.]),
   ),
   crossovers: (
     ("The Mnemonic Market", [From _The Glass Men of Bleak Arcade_; also in _The Slipper Left at Midnight_ and _The Sugar House in the Pines_.]),
@@ -37,7 +37,7 @@
   premise: [Harbin, Manchuria: a Chinese railway city of Russian exiles, where the Sungari river freezes hard enough to drive a lorry across. Ursell House stands among the summer dachas on the far bank, built on the fortune of a patent liniment, a cure-all rub. One January morning the Ursells walked out for half an hour while their porridge cooled. They came back to an open door, an empty bowl, a broken chair, and a stranger asleep in their son's bed. She woke polite, frightened, and empty. Three families have telephoned to claim her since. A judge of the district court will decide on Monday.],
   tone: (
     [Frost ferns on the windows, buckwheat porridge and a hissing samovar, coal fires, starched linen, and snow so deep the house creaks under it.],
-    [A comedy of manners up front; a girl with nothing inside her, and a market for what was taken.],
+    [A comedy of manners up front; behind it, a girl who remembers nothing and too many people who remember her.],
   ),
   events: (
     ("The Breakfast Left to Cool", [Three bowls on the table, one scraped clean; a small chair in pieces by the fire; a stranger asleep upstairs. By lunchtime the dacha bank has decided she is a burglar's girl and the burglar is still about. On the doormat, nobody has yet looked closely at the print of a woman's heeled shoe, in something dark red.]),
@@ -54,7 +54,7 @@
     ("Mr. Ursell", [For twenty years Otto Ursell has paid one bill on the first of every month and never said to whom. A huge, slow man who stoops through doorways and sits in chairs as if apologising to them; he wrestled a bear twice nightly in a Moscow circus before the war and the liniment made him rich. He seems to want to be left alone, and the girl gone, gently.]),
     ("Mrs. Ursell", [The cook says Margit Ursell has not slept since the girl came. She carries the house keys on a chatelaine chain at her waist and a folded letter in her apron pocket, which she touches like a sore tooth. She seems to want to get off the dacha bank and back to the city. Harbin pawnbrokers say she used to work for a dressmaker in Shanghai.]),
     ("The Society Mother", [Princess Natalia Volskaya, a refugee from Petrograd, dabs her eyes with a handkerchief that is always dry. She arrived at eleven in the morning in an ermine evening wrap and the last of her diamonds, and tells everyone, unasked, that her daughter was always "a difficult girl." She seems to want her daughter back, and badly wants to get even with whoever took her.]),
-    ("The Ursell Boy", [Misha Ursell, nine, smells of peppermint and wet mittens and is frightened of the girl in a way he cannot hide; he leaves any room she enters. It was his bed. He seems to want to be forgiven for something: he keeps saying the back door was not his fault. He has a new Chinese silver dollar he will not explain.]),
+    ("The Ursell Boy", [Misha Ursell, nine, smells of peppermint and wet mittens and is frightened of the girl in a way he cannot hide; he leaves any room she enters. It was his bed. He seems to want to be forgiven for something: he keeps saying the back door was not his fault. He has a new Chinese silver dollar, and puts it in his mouth when anyone looks at it.]),
   ),
   places: (
     ("The Ursell House Nursery", [Christmas paper chains still loop the ceiling, and a birthday cake is already ordered for Sunday. A small bed under the eaves, its covers turned back; a toy fort; a coal fire. One floorboard by the window creaks, and only that one. A rival liniment maker says the house was built from his plans. The window is latched from the outside, two storeys up.]),

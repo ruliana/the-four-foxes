@@ -18,14 +18,14 @@
   title:       ("A Adormecida", "na Caminha"),
   tagline:     ["Três tigelas, uma cadeira quebrada, uma estranha de cabelo dourado dormindo lá em cima, e nenhuma lembrança na cabeça dela."],
   summary:     [Uma família volta de um passeio de inverno e encontra o mingau comido, uma cadeira quebrada e uma moça de cabelo dourado dormindo na cama do filho. Ela não se lembra de nada, nem do próprio nome. Ao anoitecer, três famílias a querem de volta, e não há duas que descrevam a mesma moça.],
-  use-when:    [Use para uma datcha isolada pela neve, do outro lado do rio em Harbin, uma identidade roubada e gente educada contando mentiras enormes durante o chá. Jogue devagar e de perto, e então escancare.],
+  use-when:    [Use para uma datcha isolada pela neve, do outro lado do rio em Harbin, um nome perdido e gente educada contando mentiras enormes durante o chá. Jogue devagar e de perto, e então escancare.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Quaisquer três fichas começam um caso. Outras três, outro mistério.],
   seeds: (
     ("Semente da Casa", [A Adormecida + O Quarto do Menino na Casa Ursell + As Três Tigelas de Mingau. Quem é ela? Um mistério numa casa cercada de neve, em que toda resposta que alguém oferece é uma mentira que o ajuda.]),
     ("Semente da Reivindicação", [A Mãe da Alta Sociedade + O Hotel da Ferrovia + A Audiência com o Juiz. Três famílias reivindicam uma moça: um caso de testamentos, impostores e uma mãe que talvez queira a filha errada.]),
-    ("Semente da Memória", [O Mercado Mnemônico + O Salão da Memória + O Frasco Azul de Remédio. O que tiraram da cabeça dela, quem comprou e o que pretende fazer com isso.]),
+    ("Semente da Memória", [O Mercado Mnemônico + O Salão da Memória + O Frasco Azul de Remédio. Para onde vai uma lembrança que se perde, e quanto ela vale para outra pessoa.]),
   ),
   crossovers: (
     ("O Mercado Mnemônico", [De _Os Homens de Vidro da Galeria Bleak_; também em _O Sapatinho Deixado à Meia-Noite_ e _A Casa de Açúcar no Pinhal_.]),
@@ -37,7 +37,7 @@
   premise: [Harbin, Manchúria: uma cidade ferroviária chinesa de exilados russos, onde o rio Sungari congela a ponto de se cruzar de caminhão. A Casa Ursell fica entre as datchas de verão da outra margem, construída com a fortuna de um linimento, uma pomada que promete curar tudo. Numa manhã de janeiro, os Ursell saíram por meia hora enquanto o mingau esfriava. Voltaram para uma porta aberta, uma tigela vazia, uma cadeira quebrada e uma estranha dormindo na cama do filho. Ela acordou educada, assustada e vazia. Desde então, três famílias telefonaram para reivindicá-la. Um juiz do distrito decide na segunda-feira.],
   tone: (
     [Flores de geada nas janelas, mingau de trigo-sarraceno e um samovar chiando, fogo de carvão, linho engomado e neve tão funda que a casa range.],
-    [Uma comédia de costumes na frente; por trás, uma moça sem nada por dentro e um mercado para o que lhe tiraram.],
+    [Uma comédia de costumes na frente; por trás, uma moça que não se lembra de nada e gente demais que se lembra dela.],
   ),
   events: (
     ("O Café da Manhã que Esfriou", [Três tigelas na mesa, uma raspada; uma cadeirinha em pedaços junto ao fogo; uma estranha dormindo lá em cima. Na hora do almoço, a margem das datchas já decidiu que ela é cúmplice de um ladrão, e que o ladrão ainda anda por ali. No capacho, ninguém olhou direito ainda a marca de um sapato feminino de salto, em algo vermelho-escuro.]),
@@ -54,7 +54,7 @@
     ("Mr. Ursell", [Há vinte anos, Otto Ursell paga uma conta no dia primeiro de cada mês e nunca disse a quem. Um homem enorme e lento, que se curva para passar pelas portas e se senta como quem pede desculpas à cadeira; lutava com um urso duas vezes por noite num circo de Moscou antes de a guerra e o linimento o enriquecerem. Parece querer que o deixem em paz, e que a moça vá embora, com delicadeza.]),
     ("Mrs. Ursell", [A cozinheira diz que Margit Ursell não dorme desde que a moça chegou. Leva as chaves da casa numa corrente à cintura e, no bolso do avental, uma carta dobrada, que toca como quem cutuca um dente dolorido. Parece querer sair da margem das datchas e voltar à cidade. Donos de penhor de Harbin dizem que ela trabalhou para uma modista em Xangai.]),
     ("A Mãe da Alta Sociedade", [A princesa Natalia Volskaya, refugiada de Petrogrado, enxuga os olhos com um lenço que está sempre seco. Chegou às onze da manhã com um manto de noite de arminho e os últimos diamantes, e diz a todos, sem que perguntem, que a filha sempre foi "uma menina difícil". Parece querer a filha de volta, e quer muito acertar as contas com quem a levou.]),
-    ("O Menino Ursell", [Misha Ursell, nove anos, cheira a hortelã e luvas molhadas e tem um medo da moça que não consegue esconder; sai de qualquer cômodo em que ela entra. A cama era dele. Parece querer ser perdoado por alguma coisa: vive dizendo que a porta dos fundos não foi culpa sua. Tem um dólar de prata chinês, novo, que não explica.]),
+    ("O Menino Ursell", [Misha Ursell, nove anos, cheira a hortelã e luvas molhadas e tem um medo da moça que não consegue esconder; sai de qualquer cômodo em que ela entra. A cama era dele. Parece querer ser perdoado por alguma coisa: vive dizendo que a porta dos fundos não foi culpa sua. Tem um dólar de prata chinês, novo, que enfia na boca quando alguém olha.]),
   ),
   places: (
     ("O Quarto do Menino na Casa Ursell", [Correntes de papel do Natal ainda enfeitam o teto, e já há um bolo de aniversário encomendado para domingo. Uma cama pequena sob o beiral, com as cobertas viradas; um forte de brinquedo; um fogo de carvão. Uma tábua perto da janela range, e só aquela. Um fabricante rival de linimento diz que a casa foi construída com as plantas dele. A janela está trancada por fora, no segundo andar.]),

@@ -17,13 +17,13 @@
   // ── Capa ─────────────────────────────────────────────────────────────────
   title:       ("O Torneio", "do Recife Negro"),
   tagline:     ["Convites, lutas à beira do penhasco, livros-caixa escondidos e uma casa numa ilha onde cada hóspede está sendo julgado."],
-  summary:     [Um célebre patrono do esporte convida quarenta hóspedes para um torneio de luta em sua ilha, além das rotas dos navios. As lutas são de verdade. Também são a chantagem, o contrabando e a triagem discreta de quem pode ser comprado e quem precisa sumir. Um hóspede já está morto na casa de barcos, e a lancha de volta só sai no domingo.],
+  summary:     [Um célebre patrono do esporte convida quarenta hóspedes para um torneio de luta em sua ilha, além das rotas dos navios. As lutas são de verdade. A lista de convidados faz menos sentido quanto mais se olha para ela. Um hóspede já está morto na casa de barcos, ninguém admite tê-lo conhecido, e a lancha de volta só sai no domingo.],
   use-when:    [Use para perigo com estilo, bravura física e um círculo fechado em que todos têm um segundo motivo para estar ali.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Três fichas começam um caso. Escolha outras três, e a mesma ilha esconde outra presa.],
   seeds: (
-    ("Semente do Torneio", [O Boxeador Veterano + A Arena do Penhasco + O Convite Esmaltado. Uma competição, uma missão oculta e hóspedes percebendo aos poucos que a casa tem outros usos. Um Fox talvez precise lutar.]),
+    ("Semente do Torneio", [O Boxeador Veterano + A Arena do Penhasco + O Convite Esmaltado. Uma competição, uma missão oculta e hóspedes que nem sempre vieram pelas lutas. Um Fox talvez precise lutar.]),
     ("Semente da Espionagem", [A Cantora da Casa + A Sala do Telégrafo + O Livro das Contas de Seda. Sinais, senhas e passos silenciosos por uma casa que finge ser apenas luxuosa. Ninguém é quem o convite diz.]),
     ("Semente do Submundo", [O Piloto do Porto + O Cadáver na Casa de Barcos + A Bengala do Dragão. Um caso mais sujo, de rotas de contrabando, lanchas de suprimento e dívidas cobradas sob o luar tropical.]),
   ),
@@ -34,10 +34,10 @@
   ),
 
   // ── Premissa ─────────────────────────────────────────────────────────────
-  premise: [O Recife Negro é uma propriedade fortificada numa ilha, a duas horas da boca do porto. Toda primavera, o dono promove um torneio de luta e convida boxeadores, jogadores, oficiais, herdeiras e jornalistas. As lutas são de verdade. O verdadeiro negócio acontece em salas laterais, galpões de lanchas e galerias trancadas: chantagem, contrabando, recrutamento e a triagem de quem pode ser comprado, quebrado ou removido sem alarde.],
+  premise: [O Recife Negro é uma propriedade fortificada numa ilha, a duas horas da boca do porto. Toda primavera, o dono promove um torneio de luta e convida boxeadores, jogadores, oficiais, herdeiras e jornalistas. As lutas são de verdade. Entre uma luta e outra, hóspedes escapam para salas laterais, galpões de lanchas e galerias trancadas, e voltam mais ricos, mais pobres ou muito calados. Ninguém jamais recusa um segundo convite, e ninguém diz por quê.],
   tone: (
     [Maresia em pedra polida, paletós de seda sobre costelas roxas, gramofone em corredores úmidos e aplausos que soam como vigilância.],
-    [Hospitalidade elegante na frente; coação e logística criminosa atrás de cada cortina.],
+    [Hospitalidade elegante na frente; atrás de cada cortina, uma segunda conversa.],
   ),
   events: (
     ("A Exibição de Abertura", [Lanternas em volta do ringue, bookmakers de terno branco, champanhe. Na primeira luta, um dos homens do próprio anfitrião recebe, em voz alta, a ordem de perder. Recusa. É carregado para fora, e dizem ao público que ele escorregou.]),
@@ -50,11 +50,11 @@
 
   // ── Pessoas · Lugares · Objetos ──────────────────────────────────────────
   people: (
-    ("O Anfitrião da Ilha", [Lucien Vane: smoking impecável, cabelo laqueado, mãos corteses e a imobilidade sorridente de quem já mandou espancar gente por menos que tédio. Lembra o nome de cada hóspede e as dívidas de cada um. Quer o torneio no horário. Não diz como fez fortuna, e nunca foi fotografado.]),
-    ("O Boxeador Veterano", [Joe "Saint" Malloy, o "Santo": nariz quebrado, modos formais, abotoaduras baratas bem polidas, ombros meio erguidos até em repouso. Trinta e oito anos, e mais um ano bom pela frente. Quer o prêmio, que dá para comprar uma oficina em Newark. Não diz quem pagou sua passagem até a ilha, nem o que pediram em troca.]),
-    ("A Cantora da Casa", [Celeste Arden: vestido de cetim, piteira, uma voz macia o bastante para esconder o quanto ela percebe. Canta toda noite no pátio das orquídeas e vê cada entrada. Quer passagem para fora da ilha, para dois. Não diz para quem é a segunda.]),
-    ("O Piloto do Porto", [Manny Ortega: queimado de sol, boné baixo, palmas marcadas de corda, a cara desconfiada de quem sabe exatamente quantas lanchas armadas servem a ilha. Traz os hóspedes e leva carga de volta. Quer sair vivo do contrato. Não diz qual é a carga, mas diz quanto pesa.]),
-    ("A Mulher de Luvas Brancas", [Ingrid Sorensen: linho bem cortado, batom cuidadoso, um andar mais de quartel que de elegância. Parece a secretária do anfitrião até as portas precisarem se fechar, e dá ordens aos guardas numa língua que os hóspedes não falam. Quer que achem o documento sumido. Não diz a quem responde.]),
+    ("O Anfitrião da Ilha", [Lucien Vane: smoking impecável, cabelo laqueado, mãos corteses e a imobilidade sorridente de quem já mandou espancar gente por menos que tédio. Lembra o nome de cada hóspede e as dívidas de cada um. Quer o torneio no horário. Os hóspedes trocam quatro histórias de como ele fez fortuna, e foi ele quem começou as quatro. Ninguém jamais o fotografou.]),
+    ("O Boxeador Veterano", [Joe "Saint" Malloy, o "Santo": nariz quebrado, modos formais, abotoaduras baratas bem polidas, ombros meio erguidos até em repouso. Trinta e oito anos, e mais um ano bom pela frente. O prêmio dá para comprar uma oficina em Newark, e ele já escolheu a cor da pintura. Outra pessoa pagou sua passagem até a ilha, e ele empalidece quando lhe desejam sorte.]),
+    ("A Cantora da Casa", [Celeste Arden: vestido de cetim, piteira, uma voz macia o bastante para esconder o quanto ela percebe. Canta toda noite no pátio das orquídeas e vê cada entrada. Anda perguntando, como quem não quer nada, quanto custa sair da ilha. Sempre pergunta o preço para dois.]),
+    ("O Piloto do Porto", [Manny Ortega: queimado de sol, boné baixo, palmas marcadas de corda, a cara desconfiada de quem sabe exatamente quantas lanchas armadas servem a ilha. Traz os hóspedes e leva carga de volta. Quer sair vivo do contrato. Quando perguntam da carga, dá o peso, até o último quilo, e acende um cigarro.]),
+    ("A Mulher de Luvas Brancas", [Ingrid Sorensen: linho bem cortado, batom cuidadoso, um andar mais de quartel que de elegância. Parece a secretária do anfitrião até as portas precisarem se fechar, e dá ordens aos guardas numa língua que os hóspedes não falam. Um documento sumiu, e achá-lo sem alarde parece ser todo o seu trabalho esta semana. Escreve dois relatórios por noite, e o anfitrião recebe um.]),
   ),
   places: (
     ("A Arena do Penhasco", [Um ringue sob lona branca na beira do penhasco: brilho do mar, cordas duras de sal, plateia perto o bastante para sentir o cheiro de sangue. Bookmakers de terno branco percorrem as arquibancadas. Do outro lado do ringue, um camarote de venezianas fechadas deixa alguém ver todas as lutas sem ser visto.]),

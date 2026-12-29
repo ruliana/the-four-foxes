@@ -18,7 +18,7 @@
   title:       ("O Sapatinho Deixado", "à Meia-Noite"),
   tagline:     ["Contas de vidro, uma limusine emprestada, um salão de baile num terraço e um sapato que não serve em absolutamente ninguém."],
   summary:     [Uma moça que ninguém conhece entra num baile de Ano-Novo no terraço de um hotel, dança só com o rapaz mais rico de Istambul e foge à primeira badalada da meia-noite. Deixa um sapatinho de vidro na escada. Ele jurou se casar com aquela em quem o sapato servir. Metade da cidade está na fila para experimentá-lo, e alguém já está usando o rosto dela.],
-  use-when:    [Use para alta sociedade, salões de baile e cozinhas, uma busca frenética pela cidade e acordos que vencem na batida da hora.],
+  use-when:    [Use para alta sociedade, salões de baile e cozinhas, uma busca frenética pela cidade e gente que empalidece quando um relógio bate.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Quaisquer três fichas começam um caso. Outras três, outro mistério.],
@@ -37,7 +37,7 @@
   premise: [Istambul, a primeira véspera de Ano-Novo que a República conta pelos relógios europeus. Julian Delacorte, herdeiro das lojas Delacorte de Pera, deu um baile de máscaras no Terraço das Estrelas e fez saber que ali escolheria uma esposa. Às quinze para a meia-noite chegou uma moça que ninguém conhecia, num vestido de contas de vidro. À meia-noite, fugiu. Deixou um sapatinho de vidro na escada de serviço. A limusine branca que a trouxe foi achada ao amanhecer no cais das frutas de Eminönü, queimada, cheirando a abóbora assada.],
   tone: (
     [Champanhe e ar frio num terraço, jazz de banda de hotel, cinza de carvão e sabão numa cozinha de subsolo, e os relógios da cidade, recém-acertados pela hora europeia, todos batendo um pouco fora do tempo.],
-    [Glamour e um romance que toma a cidade na frente; por trás, um empréstimo vencendo.],
+    [Glamour e um romance que toma a cidade na frente; por trás, uma noite que várias pessoas preferem não explicar.],
   ),
   events: (
     ("A Fuga da Meia-Noite", [Oitocentos convidados a veem correr à primeira badalada das doze e aplaudem, achando que é brincadeira. Um porteiro viu uma segunda mulher descer a escada de serviço atrás dela, com um embrulho do tamanho de uma caixa de sapatos. Um rastro de contas de vidro desce sete lances e para numa porta de subsolo que devia estar trancada.]),
@@ -50,11 +50,11 @@
 
   // ── Pessoas · Lugares · Objetos ──────────────────────────────────────────
   people: (
-    ("A Criada da Copa", [Nell Ashby tem cinza entranhada nas dobras dos dedos e cheira a carvão e sabão amarelo. Senta muito ereta, como quem foi ensinada a isso. Estremece toda vez que um relógio bate. Parece querer ser perdoada, por alguém que não diz quem é, por algo que afirma não ter ficado de propósito.]),
+    ("A Criada da Copa", [Nell Ashby tem cinza entranhada nas dobras dos dedos e cheira a carvão e sabão amarelo. Senta muito ereta, como quem foi ensinada a isso. Estremece toda vez que um relógio bate. Parece querer ser perdoada por algo que afirma não ter ficado de propósito. Já começou a mesma carta uma dúzia de vezes e nunca passou da primeira palavra.]),
     ("O Motorista", [Fyodor Ratner, refugiado russo, deve o emprego a um patrão que nunca viu e que lhe paga toda sexta, há seis anos, por envelope. Baixo, rápido, bigodes aparados em ponta; as mãos estão sempre frias e sempre ocupadas, enrolando cigarros que ele nunca fuma. Parece querer que o deixem em paz. As crianças da rua dizem que o carro velho dele vale uma fortuna para alguém em Nişantaşı, o bairro rico da colina.]),
     ("A Madrasta", [As parceiras de bridge dizem que Lavinia Tremont venderia um cavalo morto ao homem que o matou. Bela, de olhos cinzentos, com um olhar que soma o preço de tudo numa sala. Leva uma caixinha esmaltada de pílulas e esconde o que há nela. Seu único objetivo visível é um bom casamento para uma das duas filhas, qualquer bom casamento, antes que o banco tome a casa.]),
     ("O Herdeiro", [Os estivadores dizem que o pai dele ia esperar um navio toda véspera de Ano-Novo. Julian Delacorte, vinte e quatro anos, está sentado na loja da família de smoking às dez da manhã, com o sapatinho de vidro no colo feito um passarinho. A cada hora descreve de novo o rosto da moça, e a cada hora ele muda. Parece querer encontrá-la mais do que tudo.]),
-    ("A Modista", [Madame Marraine está sempre medindo: uma manga, uma cintura, o pulso de um estranho, com a fita amarela que leva no pescoço. Uma mulher miúda, de preto, ereta como um alfinete de chapéu. Ao que parece, quer o fim das provas do sapatinho, já, e não diz por quê. Uma casa rival diz que seus moldes vieram de um lugar da Europa que não existe mais.]),
+    ("A Modista", [Madame Marraine está sempre medindo: uma manga, uma cintura, o pulso de um estranho, com a fita amarela que leva no pescoço. Uma mulher miúda, de preto, ereta como um alfinete de chapéu. Ao que parece, quer o fim das provas do sapatinho, já, e a cada vez dá um motivo diferente. Uma casa rival diz que seus moldes vieram de um lugar da Europa que não existe mais.]),
   ),
   places: (
     ("O Terraço das Estrelas", [O grande relógio acima do coreto não tem ponteiros, e ninguém da equipe encosta nele. Um salão de baile no topo de um hotel, bem acima do Chifre de Ouro, com um teto de vidro que desliza e se abre para as estrelas, palmeiras em vasos e uma banda de jazz que toca até as três. Quem vai é visto; as colunas sociais têm alguém em cada mesa. As moças da chapelaria dizem que ali nunca faz tanto frio quanto do lado de fora.]),

@@ -17,13 +17,13 @@
   // ── Cover ────────────────────────────────────────────────────────────────
   title:       ("The Tournament", "at Black Reef"),
   tagline:     ["Invitation cards, cliffside matches, hidden ledgers, and an island house where every guest is being judged."],
-  summary:     [A celebrated patron of sport invites forty guests to a fighting tournament on his island beyond the shipping lanes. The matches are real. So are the blackmail, the contraband, and the quiet sorting of who can be bought and who must disappear. A guest is already dead in the boathouse, and the launch home does not run until Sunday.],
+  summary:     [A celebrated patron of sport invites forty guests to a fighting tournament on his island beyond the shipping lanes. The matches are real. The guest list makes less sense the longer you look at it. One guest is already dead in the boathouse, nobody admits to having met him, and the launch home does not run until Sunday.],
   use-when:    [Use it for stylish danger, physical bravado, and a closed circle where everyone has a second reason to be there.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Three cards start a case. Pick a different three and the same island hides a different prey.],
   seeds: (
-    ("Tournament Seed", [The Veteran Boxer + The Cliffside Arena + The Enamel Invitation. A competition, a hidden mission, and guests slowly realising the house has other uses. One fox may have to fight.]),
+    ("Tournament Seed", [The Veteran Boxer + The Cliffside Arena + The Enamel Invitation. A competition, a hidden mission, and guests who did not all come for the fights. One fox may have to fight.]),
     ("Spy Seed", [The House Musician + The Wireless Room + The Ledger of Silk Accounts. Signals, code phrases, and quiet movement through a house pretending to be only luxurious. Nobody is who their invitation says.]),
     ("Underworld Seed", [The Harbor Pilot + The Boathouse Corpse + The Dragon Cane. A dirtier case of smuggling routes, supply launches, and debts collected under tropical moonlight.]),
   ),
@@ -34,10 +34,10 @@
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
-  premise: [Black Reef is a fortified island estate two hours past the harbour mouth. Each spring its owner hosts a fighting tournament and invites boxers, gamblers, officers, heiresses, and journalists. The matches are real enough. The real business happens in side rooms, launch sheds, and locked galleries: blackmail, contraband, recruitment, and the sorting of who can be bought, broken, or quietly removed.],
+  premise: [Black Reef is a fortified island estate two hours past the harbour mouth. Each spring its owner hosts a fighting tournament and invites boxers, gamblers, officers, heiresses, and journalists. The matches are real enough. Between bouts, guests slip away to side rooms, launch sheds, and locked galleries, and come back richer, poorer, or very quiet. Nobody ever turns down a second invitation, and nobody will say why.],
   tone: (
     [Sea salt on polished stone, silk jackets over bruised ribs, gramophone music down humid corridors, and applause that feels like surveillance.],
-    [Elegant hospitality up front; coercion and criminal logistics behind every curtain.],
+    [Elegant hospitality up front; behind every curtain, a second conversation.],
   ),
   events: (
     ("The Opening Exhibition", [Lanterns around the ring, bookmakers in white suits, champagne. In the first bout one of the host's own men is told, loudly, to lose. He refuses. He is carried out, and the crowd is told he slipped.]),
@@ -50,11 +50,11 @@
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (
-    ("The Island Host", [Lucien Vane: immaculate dinner jacket, lacquered hair, courteous hands, and the smiling stillness of a man who has had people beaten for less than boredom. He remembers every guest's name and every guest's debts. He wants the tournament to run on time. He will not say how he made his money, and he has never been photographed.]),
-    ("The Veteran Boxer", [Joe "Saint" Malloy: broken nose, formal manners, cheap cufflinks polished to a shine, shoulders half raised even at rest. Thirty-eight, with one good year left. He wants the prize purse, enough to buy a garage in Newark. He will not say who paid his passage to the island, or what they asked in return.]),
-    ("The House Musician", [Celeste Arden: satin gown, cigarette holder, a voice soft enough to hide how much she notices. She sings in the orchid courtyard every night and sees every entrance. She wants passage off the island for two. She will not say who the second passage is for.]),
-    ("The Harbor Pilot", [Manny Ortega: sun-browned, cap low, rope-burned palms, the wary face of a man who knows exactly how many armed launches serve the island. He brings the guests over and takes cargo back. He wants out of his contract alive. He will not say what the cargo is, but he will say what it weighs.]),
-    ("The Woman in White Gloves", [Ingrid Sorensen: tailored linen, careful lipstick, a walk more like drill than elegance. She seems to be the host's secretary until doors need closing, and gives the guards orders in a language the guests do not speak. She wants the missing document found. She will not say who she reports to.]),
+    ("The Island Host", [Lucien Vane: immaculate dinner jacket, lacquered hair, courteous hands, and the smiling stillness of a man who has had people beaten for less than boredom. He remembers every guest's name and every guest's debts. He wants the tournament to run on time. Guests trade four stories of how he made his money, and he started all four. Nobody has ever photographed him.]),
+    ("The Veteran Boxer", [Joe "Saint" Malloy: broken nose, formal manners, cheap cufflinks polished to a shine, shoulders half raised even at rest. Thirty-eight, with one good year left. The prize purse would buy a garage in Newark, and he has already picked the paint. Somebody else paid his passage to the island, and he goes pale when people wish him luck.]),
+    ("The House Musician", [Celeste Arden: satin gown, cigarette holder, a voice soft enough to hide how much she notices. She sings in the orchid courtyard every night and sees every entrance. She has been asking, lightly, what it costs to leave the island. She always asks the price for two.]),
+    ("The Harbor Pilot", [Manny Ortega: sun-browned, cap low, rope-burned palms, the wary face of a man who knows exactly how many armed launches serve the island. He brings the guests over and takes cargo back. He wants out of his contract alive. Ask about the cargo and he gives its weight, to the pound, and then lights a cigarette.]),
+    ("The Woman in White Gloves", [Ingrid Sorensen: tailored linen, careful lipstick, a walk more like drill than elegance. She seems to be the host's secretary until doors need closing, and gives the guards orders in a language the guests do not speak. A document is missing, and finding it quietly seems to be her whole job this week. She writes two reports every night, and the host is handed one.]),
   ),
   places: (
     ("The Cliffside Arena", [A ring under white canvas at the cliff edge: sea glare, ropes stiff with salt, spectators close enough to smell blood. Bookmakers work the stands in white suits. Across the ring, a shuttered private box lets someone watch every fight without being seen.]),

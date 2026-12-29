@@ -37,7 +37,7 @@
   premise: [Buffalo, janeiro. O uísque canadense atravessa o Niagara congelado de trenó, à noite, e há vinte anos a família Grady cuida do negócio nos aposentos em cima de uma funerária na Canal Street. A velha Mother Grady não sai da cama desde o Natal; suas ordens vêm pela porta do quarto. Todo domingo, a neta lhe leva a féria da semana a pé, com um chapéu cloche vermelho, justo e em forma de sino, que o bairro inteiro reconhece de longe. Ninguém mexe com ela. No domingo passado, alguém mexeu.],
   tone: (
     [Neve soprando do lago Erie, fumaça de carvão, o gelo do canal gemendo à noite, cravos numa funerária e metais de salão de baile vazando para a rua.],
-    [Bravata de gângster na frente; por trás, algo paciente e faminto usando um rosto conhecido.],
+    [Bravata de gângster na frente; por trás, coisas conhecidas que mudaram, e uma família que muda de assunto.],
   ),
   events: (
     ("A Entrega Atrasada", [Rosie Grady chegou à funerária quarenta minutos atrasada, por um caminho que ninguém da família usa. Desceu pela escada dos fundos uma hora depois, sem a bolsa, branca como papel. Lá em cima, um arranhão comprido corre por dentro da porta do quarto, na altura da mão de um homem alto, e o ambiente cheira a outro lugar.]),

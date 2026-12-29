@@ -18,7 +18,7 @@
   title:       ("A Casa de Açúcar", "no Pinhal"),
   tagline:     ["Pedrinhas brancas, uma estrada de areia, uma fábrica de doces no fundo da mata e uma menina que voltou para casa como uma estranha."],
   summary:     [Duas crianças entram no pinhal para buscar lenha e não voltam. Três dias depois, a menina sai sozinha, gordinha, alegre e certa de que nunca viu a família antes. O irmão continua lá dentro, em algum lugar. Toda trilha de pedrinhas brancas na mata acaba na mesma estrada de areia, e a estrada acaba numa casa de açúcar.],
-  use-when:    [Use para crianças perdidas, destiladores clandestinos, uma caridade boa demais para ser verdade e a percepção lenta de que a pessoa mais gentil do caso é a mais assustadora.],
+  use-when:    [Use para crianças perdidas, destiladores clandestinos, uma busca pela mata de inverno e uma menina que voltou para casa feliz e, de algum jeito, errada.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Quaisquer três fichas começam um caso. Outras três, outro mistério.],
@@ -37,7 +37,7 @@
   premise: [A Finlândia proíbe o álcool desde 1919, e nos pinhais da Carélia do Norte o açúcar vale mais que o centeio neste inverno: todo alambique clandestino da província o quer. Hannu e Kerttu Lehto, dez e oito anos, filhos de um arrendatário arruinado, entraram no pinhal para buscar lenha numa terça-feira. Kerttu saiu sozinha na sexta. A casa de açúcar Sötvatten faz balas baratas, mantém um lar para crianças perdidas e nunca, nem uma vez, teve uma criança que fugisse.],
   tone: (
     [Resina de pinho e água preta de brejo, estradas de areia branca pelas cristas, geada nos charcos e, por cima de tudo, o cheiro de açúcar quente no vento.],
-    [Uma busca de conto popular pela mata na frente; por trás, apetite e caridade, e um forno que nunca se apaga.],
+    [Uma busca de conto popular pela mata na frente; por trás, gente demais, um pouco contente demais em ajudar.],
   ),
   events: (
     ("As Trilhas de Pedrinhas", [Toda manhã, mais uma fazenda da paróquia acha uma linha de pedrinhas de quartzo branco que começa na soleira e some no pinhal. A polícia rural chegou à primeira antes de todos e fotografou, ao lado dela, uma marca de arrasto com a forma de um saco cheio. Os queimadores de alcatrão, velhas famílias da mata, dizem que uma trilha assim já saiu da siderúrgica Korpela.]),
@@ -53,7 +53,7 @@
     ("O Pai", [Antti Lehto racha lenha de que não precisa, o dia todo, no quintal, e vive perguntando às equipes de busca para onde soprava o vento na terça. Um homem alto que começou a se curvar, como quem passa por baixo de alguma coisa. O centeio dele congelou e se perdeu; ele deve ao banco. Parece querer ser perdoado, primeiro pelo filho, depois pela mulher.]),
     ("A Madrasta", [Helmi Lehto mente, mal, sobre quem sugeriu mandar as crianças buscar lenha. Um rosto bonito e afiado que emagreceu, olhos vermelhos de choro ou de fumaça. Enquanto fala, amassa entre os dedos um avental feito de saco de açúcar. Só parece querer terminar as malas para a casa da irmã, em Viipuri, antes que a próxima equipe de busca volte.]),
     ("A Menina que Voltou", [As equipes de busca dizem que Kerttu Lehto saiu do pinhal cantando. Agora fica junto ao fogão, corada e bem alimentada, e cheira a açúcar queimado por mais que a lavem. Diz que nunca viu esta casa; depois chama o gato pelo nome. Parece querer ver "Mamãe" mais uma vez, e não fala de Helmi. Donos de penhor dizem que o casaco novo dela veio de um bazar de igreja em Joensuu.]),
-    ("A Senhora do Açúcar", [Mãos brancas e macias, unhas bem curtas, nunca uma marca de trabalho. Mrs. Agnes Sötvik comanda a casa de açúcar de cinza engomado e óculos grossos como fundo de garrafa. Tem uma palavra gentil para cada criança e se lembra de todos os nomes. Proteger suas crianças de todos, famílias inclusive, parece ser tudo o que quer. Não diz há quanto tempo vive no pinhal.]),
+    ("A Senhora do Açúcar", [Mãos brancas e macias, unhas bem curtas, nunca uma marca de trabalho. Mrs. Agnes Sötvik comanda a casa de açúcar de cinza engomado e óculos grossos como fundo de garrafa. Tem uma palavra gentil para cada criança e se lembra de todos os nomes. Proteger suas crianças de todos, famílias inclusive, parece ser tudo o que quer. Vive no pinhal, diz ela, "desde que as crianças eram pequenas".]),
     ("O Transportador de Açúcar", [Eetu Malinen dirige um caminhão de lona e sempre tem um saquinho de balas de alcaçuz para oferecer. Diz a todos, sem que perguntem, que só transporta doces. Parece querer que acreditem no que ele viu na estrada de areia na noite de terça. Uma quadrilha rival em Viipuri diz que alguém ainda procura seu último carregamento.]),
   ),
   places: (

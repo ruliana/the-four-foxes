@@ -16,9 +16,9 @@
 
   // ── Capa ─────────────────────────────────────────────────────────────────
   title:       ("A Arca", "sob a Areia"),
-  tagline:     ["Poeira, escrituras, combustível de avião e uma caixa que devia ter continuado enterrada."],
+  tagline:     ["Poeira, escrituras, combustível de avião e uma caixa que não há duas pessoas que descrevam do mesmo jeito."],
   summary:     [Um medalhão de bronze é roubado de um museu de Nova York, e o professor que o catalogou desaparece dois dias depois. Dizem que os dois levam a uma câmara sob o deserto e a uma arca das escrituras lá dentro. Agentes estrangeiros com papéis diplomáticos já andam fazendo as mesmas perguntas, armados.],
-  use-when:    [Use para aventura pulp que viaja: de um museu a uma cidade do deserto, com perseguições nos telhados, escavadores rivais e pavor sagrado quando a tampa enfim se mexe.],
+  use-when:    [Use para aventura pulp que viaja: de um museu a uma cidade do deserto, com perseguições nos telhados, escavadores rivais e uma relíquia que faz gente sensata cochichar.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Três fichas começam um caso. Escolha outras três, e a mesma relíquia dá outro mistério.],
@@ -37,7 +37,7 @@
   premise: [Conta-se que há três mil anos uma arca de cedro e ouro foi enterrada no deserto para que nenhum exército voltasse a carregá-la. Na primavera de 1926, as peças aparecem todas de uma vez: um medalhão roubado, os cadernos sumidos de um professor, fragmentos de mapa vendidos numa mesa de café e uma equipe estrangeira de topógrafos cavando onde não há ruína marcada. Todos em volta falam como se tesouro e juízo fossem a mesma coisa.],
   tone: (
     [Ar tremendo de calor, ferragens de latão, ar parado de tumba e motores de avião que soam frágeis demais para voar.],
-    [Aventura na frente; sacrilégio logo atrás.],
+    [Aventura na frente; logo atrás, a sensação de ter entrado sem convite.],
   ),
   events: (
     ("O Roubo no Museu", [Durante uma palestra à noite, as luzes falham por noventa segundos. Quando voltam, um medalhão de bronze sumiu da vitrine, e no lugar há uma cópia grosseira, ainda quente da fundição.]),
@@ -50,11 +50,11 @@
 
   // ── Pessoas · Lugares · Objetos ──────────────────────────────────────────
   people: (
-    ("A Arqueóloga", [Dra. Ruth Calloway, quarenta anos, queimada de sol e nunca totalmente limpa, roupa cáqui de campo sob a beca da universidade. Dá palestras lindas e briga sujo. Quer que a câmara seja achada antes que alguém de uniforme a ache. Não diz o que houve na última expedição, nem por que voltou sozinha.]),
-    ("A Dona do Café", [Nadia Haddad tem o café mais fresco da cidade do deserto e a mesa de cartas mais quente. Cabelo escuro, mãos firmes, um revólver embaixo do caixa. Já enterrou um marido e um sócio e não tem pressa de somar um terceiro. Quer quitar suas dívidas. Não diz o que guarda na gaveta trancada atrás do balcão.]),
-    ("O Antiquário Rival", [Émile Brossard, linho creme, botas lustradas, modos perfeitos em cinco línguas. Elogia o trabalho do rival logo antes de roubá-lo. Quer o achado, o crédito e as fotografias, nessa ordem. Não diz quem paga suas expedições; ele mesmo nunca pagou nenhuma.]),
-    ("O Escavador do Deserto", [Yusuf Rahman, largo, curtido, de olhar caloroso, chefe de quarenta trabalhadores e amigo de nenhum dos estrangeiros. Lê pedra, areia e gente mais rápido que qualquer um no acampamento. Quer seus homens pagos e vivos. Não diz o que o avô lhe contou sobre o lugar onde estão cavando.]),
-    ("O Oficial Estrangeiro", [Major von Haldern, uniforme impecável, luvas no calor, uma voz calma demais para as coisas que ordena. Trata todo lugar sagrado como propriedade confiscada e toda pergunta como insolência. Quer a arca encaixotada e no ar à primeira luz. Não diz a quem responde, porque oficialmente não é a ninguém.]),
+    ("A Arqueóloga", [Dra. Ruth Calloway, quarenta anos, queimada de sol e nunca totalmente limpa, roupa cáqui de campo sob a beca da universidade. Dá palestras lindas e briga sujo. Quer que a câmara seja achada antes que alguém de uniforme a ache. Se perguntam da última expedição, da qual voltou sozinha, ela conta uma piada muito boa.]),
+    ("A Dona do Café", [Nadia Haddad tem o café mais fresco da cidade do deserto e a mesa de cartas mais quente. Cabelo escuro, mãos firmes, um revólver embaixo do caixa. Já enterrou um marido e um sócio e não tem pressa de somar um terceiro. Parece trabalhar só para quitar suas dívidas. Há uma gaveta trancada atrás do balcão, e sempre que a conversa chega nela a próxima bebida é por conta da casa.]),
+    ("O Antiquário Rival", [Émile Brossard, linho creme, botas lustradas, modos perfeitos em cinco línguas. Elogia o trabalho do rival logo antes de roubá-lo. Está atrás do achado, do crédito e das fotografias, nessa ordem. Nunca pagou uma expedição do próprio bolso, e todos os seus livros são dedicados a "um amigo".]),
+    ("O Escavador do Deserto", [Yusuf Rahman, largo, curtido, de olhar caloroso, chefe de quarenta trabalhadores e amigo de nenhum dos estrangeiros. Lê pedra, areia e gente mais rápido que qualquer um no acampamento. Quer seus homens pagos e vivos. O avô contava uma história sobre o lugar onde estão cavando, e por causa dela ele já mudou as barracas dos homens duas vezes.]),
+    ("O Oficial Estrangeiro", [Major von Haldern, uniforme impecável, luvas no calor, uma voz calma demais para as coisas que ordena. Trata todo lugar sagrado como propriedade confiscada e toda pergunta como insolência. Só fala da arca, encaixotada e no ar à primeira luz. Assina ele mesmo cada ordem e deixa em branco a linha do superior.]),
   ),
   places: (
     ("A Sala da Universidade", [No fim de um corredor escuro do quarto andar: pó de livro, chuva na janela, estátuas lascadas, caixotes que ninguém abre há anos. A porta está entreaberta e o aquecedor estala. Alguém revistou a mesa a fundo, e não notou o fundo falso da última gaveta.]),
