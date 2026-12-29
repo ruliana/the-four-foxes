@@ -16,16 +16,16 @@
 
   // ── Capa ─────────────────────────────────────────────────────────────────
   title:       ("Os Homens de Vidro", "da Galeria Bleak"),
-  tagline:     ["Trilhos de bonde molhados, memórias engarrafadas, mãos de porcelana e almas fabricadas tentando não morrer no prazo."],
-  summary:     [Cinco pessoas artificiais saíram andando do laboratório que as fez. Descobriram como suas vidas foram feitas para ser curtas, e querem mais tempo. Os jornais as chamam de loucos fugidos. A empresa que as construiu as chama de mercadoria com defeito, e contratou um homem para aposentá-las sem alarde, uma a uma.],
-  use-when:    [Use para noir encharcado de chuva em Osaka, uma caçada humana com consciência e a pergunta de quem conta como pessoa.],
+  tagline:     ["Trilhos de bonde molhados, memórias engarrafadas, mãos de porcelana e cinco sumidos que alguém pediu à polícia para não procurar."],
+  summary:     [Cinco pessoas somem numa só noite de um laboratório trancado em Osaka. Os jornais as chamam de loucos fugidos. A firma dona do laboratório as chama de propriedade roubada, e não explica a palavra. Um homem quieto de capa de chuva já está atrás delas, e olha as mãos antes dos rostos.],
+  use-when:    [Use para noir encharcado de chuva em Osaka, uma caçada humana com consciência e gente que se lembra de coisas que talvez nunca tenha vivido.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Quaisquer três fichas começam um caso. Outras três, outro mistério.],
   seeds: (
-    ("Semente da Caçada", [O Caçador de Cópias + A Galeria Bleak + O Cartão de Identidade de Celuloide. Fugitivos na chuva e um caçador no encalço. Mais cedo ou mais tarde, os Fox terão de decidir de que lado a agência está.]),
+    ("Semente da Caçada", [O Homem da Capa de Chuva + A Galeria Bleak + O Cartão de Identidade de Celuloide. Fugitivos na chuva e um caçador no encalço. Mais cedo ou mais tarde, os Fox terão de decidir de que lado a agência está.]),
     ("Semente da Memória", [A Corista em Fuga + O Estúdio Fotográfico + O Cilindro de Memória em Cera. Um caso triste de passados roubados e amor inventado, em que a infância de alguém foi comprada em leilão e outra pessoa a quer de volta.]),
-    ("Semente do Trabalho", [O Apagão no Laboratório + O Porão dos Dínamos + A Bateria Cardíaca de Rádio. Segredo industrial e trabalhadores descartáveis. A questão não é quem fugiu, e sim se coisas fabricadas têm o direito de recusar.]),
+    ("Semente do Trabalho", [O Apagão no Laboratório + O Porão dos Dínamos + A Bateria Cardíaca de Rádio. Segredo industrial e trabalhadores descartáveis. O que acontecia lá embaixo à noite, e quem assinava?]),
   ),
   crossovers: (
     ("O Mercado Mnemônico", [Nasce aqui; também em _A Arca sob a Areia_, _A Máquina sob a Maré Negra_ e em _O Longo Inverno_.]),
@@ -34,10 +34,10 @@
   ),
 
   // ── Premissa ─────────────────────────────────────────────────────────────
-  premise: [Osaka, em 1926, é a maior cidade do Japão e a que mais cresce, toda chaminés, bondes e letreiros elétricos. Atrás de uma respeitável placa de latão no centro comercial, a firma norueguesa Halvorsen Galvanic anda construindo gente: celuloide e cera, porcelana e tecido galvânico que se contrai com corrente elétrica, e memórias compradas dos pobres a um iene por ano. As cópias eram vendidas como criados, enfermeiras e motoristas, cada uma feita para durar quatro anos. Cinco fugiram. Procuram o homem que as projetou antes que seu tempo acabe, e a empresa quer achá-las primeiro.],
+  premise: [Osaka, em 1926, é a maior cidade do Japão e a que mais cresce, toda chaminés, bondes e letreiros elétricos. Atrás de uma respeitável placa de latão no centro comercial, a firma norueguesa Halvorsen Galvanic fornece criados, enfermeiras e motoristas. Os contratos duram quatro anos e nunca são renovados, e nenhum cliente sabe dizer onde a firma acha essa gente. Na semana passada faltou luz no laboratório dela e, quando a energia voltou, cinco deles tinham sumido. A firma oferece uma fortuna para tê-los de volta, e pediu à polícia que não procurasse.],
   tone: (
     [Chuva em letreiros elétricos, pó quente de projetor, perfume em cabines de elevador, faíscas de bonde sobre poças e salas claras demais.],
-    [Perseguição noir na frente; blasfêmia industrial e frágil condição de pessoa por baixo.],
+    [Perseguição noir na frente; por trás, rostos e memórias que talvez não sejam de quem os usa.],
   ),
   events: (
     ("A Fuga pelo Telhado", [Uma mulher descalça corre pelo teto de vidro da galeria, na chuva, com um homem de capa atrás. A multidão embaixo acha que é uma cena de cinema e aplaude. Ela salta um vão que ninguém deveria conseguir saltar.]),
@@ -50,11 +50,11 @@
 
   // ── Pessoas · Lugares · Objetos ──────────────────────────────────────────
   people: (
-    ("O Caçador de Cópias", [Morita Jōji: capa de chuva, chapéu mole, olhos insones e um revólver que mais limpa do que dispara. Ex-policial, hoje a soldo da empresa. Olha as mãos antes dos rostos. Quer que este seja o último serviço. Não diz como distingue uma cópia de um homem, e ultimamente deixou de ter certeza.]),
-    ("A Corista em Fuga", [Kurata Hanae, de um teatro de revista feminino: cachos presos, gola de raposa, um sorriso perfeito que cai assim que acha que ninguém está olhando. Lembra em detalhes perfeitos uma infância em Hokkaido, até um cachorro chamado Shiro. Quer um médico que não faça perguntas. Não diz onde dormiu ontem.]),
-    ("O Cirurgião de Memórias", [Dr. Ansel Varga: punhos limpos, óculos de prata, voz macia e mãos muito gentis. Chama os pacientes de clientes e o trabalho de transcrição. Quer de volta seus registros sumidos. Não diz de quem são as memórias em sua própria cabeça, e às vezes para no meio da frase, como quem confere.]),
-    ("O Engenheiro Magnata", [Erik Halvorsen: sapatos de verniz, luvas brancas dentro de casa, o calor de um anfitrião que acha que possuir é uma forma de amar. Seu nome está na placa de latão e em quarenta patentes. Quer isto encerrado antes da reunião dos acionistas. Não diz quanto tempo espera viver.]),
-    ("O Pianista do Hotel", [Felix Arno: pulsos finos, dedos de nicotina, um smoking barato. Toca toda noite no bar do Hotel da Chuva e vigia o salão pelo espelho acima das teclas. Quer que o deixem em paz com sua música. Não diz por que suas mãos nunca tremem, nem por que nunca tocou uma nota errada.]),
+    ("O Homem da Capa de Chuva", [Morita Jōji: capa de chuva, chapéu mole, olhos insones e um revólver que mais limpa do que dispara. Ex-policial, hoje a soldo da empresa. Olha as mãos antes dos rostos. Quer que este seja o último serviço. Leva no bolso uma descrição do que procura, e ultimamente deixou de ter certeza de que saberia reconhecer.]),
+    ("A Corista em Fuga", [Kurata Hanae, de um teatro de revista feminino: cachos presos, gola de raposa, um sorriso perfeito que cai assim que acha que ninguém está olhando. Lembra em detalhes perfeitos uma infância em Hokkaido, até um cachorro chamado Shiro. Precisa, segundo ela, de um médico que não faça perguntas. A chave de hotel em seu bolso não é de nenhum hotel do bairro.]),
+    ("O Cirurgião de Memórias", [Dr. Ansel Varga: punhos limpos, óculos de prata, voz macia e mãos muito gentis. Chama os pacientes de clientes e o trabalho de transcrição. Quer de volta seus registros sumidos, e oferece dinheiro demais por eles. Às vezes para no meio da frase, como quem confere de quem é a lembrança que vai usar.]),
+    ("O Engenheiro Magnata", [Erik Halvorsen: sapatos de verniz, luvas brancas dentro de casa, o calor de um anfitrião que acha que possuir é uma forma de amar. Seu nome está na placa de latão e em quarenta patentes. Isto precisa estar encerrado antes da reunião dos acionistas, diz ele, e olha o relógio como outros homens olham para um médico.]),
+    ("O Pianista do Hotel", [Felix Arno: pulsos finos, dedos de nicotina, um smoking barato. Toca toda noite no bar do Hotel da Chuva e vigia o salão pelo espelho acima das teclas. Parece querer apenas que o deixem em paz com sua música. Suas mãos nunca tremem, e os fregueses juram que nunca o ouviram tocar uma nota errada.]),
   ),
   places: (
     ("A Galeria Bleak", [Uma galeria comercial de teto de vidro, com quatro quarteirões, que os estrangeiros chamam de Bleak, "desolada": letreiros elétricos, bancas fechadas, ladrilhos molhados, passos que ecoam duas vezes. Depois da meia-noite, é dos solitários, dos insones e de homens que vendem coisas caídas de caminhões. Todos aqui viram os fugitivos. Ninguém vai contar à polícia.]),

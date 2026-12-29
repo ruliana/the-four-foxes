@@ -117,6 +117,7 @@
     section-head("Strings Are Facts")
     [Label every string with how two pins relate: _hired_, _fears_, _owns_, _witnessed_, _is hiding from_. Keep labels true but partial: _witnessed_ leaves room for a twist; _stabbed_ does not.]
     callout(label: "The one hard rule", [Once you tell the players a string, it is true and stays true. Strings you have not told yet are yours to change. Anything you invent must fit every string they have heard.])
+    callout(label: "When someone lies", [People lie; strings never do. The foxes catch a lie by talking, or when it contradicts a string. Do not make it too convincing: the best lies are truths and half-truths.])
   },
   [Running a Case · Strings Are Facts],
 )

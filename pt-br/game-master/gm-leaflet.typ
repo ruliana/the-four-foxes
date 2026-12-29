@@ -2,7 +2,7 @@
 //
 // Print formats, fold instructions and panel geometry live in ../../_print.typ.
 //
-// Page 1 — outside:  FLAP: the principles | BACK: agency mark + verses | COVER: title + philosophy
+// Page 1 — outside:  FLAP: one action, start to finish | BACK: agency mark + verses | COVER: title + philosophy
 // Page 2 — inside:   TELEGRAPHING & PERCEPTION | THE GM'S MOVES | GM TOOLS
 
 #import "../../_style.typ": *
@@ -78,23 +78,36 @@
   [RPG sem dados · 1926],
 )
 
-// Page 1 · left column ─── FLAP: THE PRINCIPLES
-#let panel-principles = panelled(
+// Page 1 · left column ─── FLAP: ONE ACTION, START TO FINISH
+// One step of the example: what is said, then the rule behind it.
+#let step(n, said, why) = numbered-item(n, stack(
+  spacing: 0.6em, said, text(size: 7.6pt, fill: dim, style: "italic")[#why],
+), gap: 0.3em)
+
+#let panel-example = panelled(
   {
-    section-head("Os princípios")
-    set text(size: 8.7pt)
-    numbered-item(1, [*Sem dados, a sorte não amortece nada.* Consequência sem aviso parece injusta. Dar sinais e dizer o que está em jogo não é opcional.], gap: 0.12em)
-    numbered-item(2, [*Dê sinais de tudo.* Pistas dos sentidos, avisos diretos, um vago mal-estar. Nada de emboscadas de verdade. Os Fox que sentem o perigo ficam sabendo primeiro.], gap: 0.12em)
-    numbered-item(3, [*Sim ao objetivo, nunca a um "não consegue".* Particularidades são absolutas. Diga o custo do outro caminho e deixe o jogador decidir.], gap: 0.12em)
-    numbered-item(4, [*O bom dilema é feio.* O menor de dois males é a decisão mais interessante. Ponha em jogo algo que force uma escolha de verdade.], gap: 0.12em)
-    numbered-item(5, [*Controle a percepção, não as decisões.* O que os personagens veem, ouvem e sabem é território seu. O que os jogadores decidem, não.], gap: 0.12em)
-    numbered-item(6, [*Combine Particularidades como peças de quebra-cabeça.* Crie a cena; deixe os jogadores surpreenderem você com a solução.], gap: 0.12em)
-    numbered-item(7, [*Todo custo abre uma nova complicação.* A pressão cresce até a tensão central se resolver. A história vira bola de neve.], gap: 0.12em)
-    numbered-item(8, [*A história é o relógio.* Quanto as coisas demoram e quanto o dano dura vem da ficção, não de uma tabela.], gap: 0.12em)
-    numbered-item(9, [*O oculto encontra os Fox.* Você não o apresenta: ele chega. Os NPCs se espantam. Os Fox, não.], gap: 0.12em)
-    numbered-item(10, [*Todo o resto é sugestão.* Particularidades e sinais de perigo valem sempre. Fora isso, a única regra é a diversão.], gap: 0.12em)
+    set text(size: 8.6pt)
+    section-head("Uma ação, do início ao fim")
+    [_Píer 17, de noite. Sam, sem beber, quer revistar um galpão. Um vigia faz a ronda._]
+    v(0.3em)
+    step(1, [*Sam:* "Eu revisto o galpão. O que devo esperar?"], [O jogador pergunta antes de arriscar.])
+    step(2, [*Mestre:* "Você vai achar o que houver lá. Leva dez minutos, e o vigia está a cinco. Se ficar, ele vê seu rosto. Ou pegue o que está na mesa e saia, sem nunca saber o que deixou para trás."], [A Particularidade de Sam se aplica, então a busca funciona. O preço é exposição, ou uma pista pior.])
+    step(3, [*Sam:* "Eu fico."], [O jogador decide, conhecendo o preço.])
+    step(4, [*Mestre:* "Atrás da porta, um contrato de aluguel em nome de Rose Kwan. Então, uma lanterna na entrada. O vigia olha bem para você e sopra o apito."], [A pista e o custo chegam juntos. O custo abre uma nova complicação.])
+    step(5, [*Mestre:* "Homens vêm correndo do portão. Fale, se esconda ou pule a janela. Sem beber, você escapa, mas muito ferido." *Sam:* "A janela." *Mestre:* "Você escapou. Seu tornozelo, não. Anote: mancando."], [Uma nova escolha, com o dano avisado antes do salto.])
+
+    section-head("Quando uma tentativa falha")
+    rule-item[*Funciona* se uma pessoa comum conseguiria, ou se uma Particularidade cobre, e o jogador aceita o preço.]
+    rule-item[*Falha* se uma Particularidade diz _não consegue_, ou se nenhuma pessoa comum conseguiria e nenhuma Particularidade cobre. Diga isso antes da decisão e ofereça outro caminho.]
+
+    callout(label: "Sempre", {
+      set text(size: 8.3pt)
+      [*O oculto encontra os Fox.* Você não o apresenta: ele chega. Os NPCs se espantam. Os Fox, não.]
+      v(0.25em)
+      [*Todo o resto é sugestão.* Particularidades e sinais de perigo valem sempre. Fora isso, a única regra é a diversão.]
+    })
   },
-  [Referência do mestre · The Four Foxes],
+  [Uma ação · Quando falha],
 )
 
 // Page 2 · left column ─── TELEGRAPHING & PERCEPTION
@@ -188,7 +201,7 @@
 // ── Render ────────────────────────────────────────────────────────────────────
 
 #trifold(
-  flap: panel-principles,
+  flap: panel-example,
   back: panel-back-cover,
   cover: panel-cover,
   inside: (panel-telegraphing, panel-moves, panel-tools),

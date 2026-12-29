@@ -16,16 +16,16 @@
 
   // ── Cover ────────────────────────────────────────────────────────────────
   title:       ("The Engine Beneath", "the Black Tide"),
-  tagline:     ["Phosphor wakes, broken hulls, brass lungs, and a vessel the newspapers cannot admit exists."],
-  summary:     [Ships come back to harbour cut open from below, and survivors talk about a steel shape moving under the fog. Somewhere offshore, a gentleman commander wages a private war from an engine of brass and grievance. Something else is down there too, older than any ship, and it is singing.],
+  tagline:     ["Phosphor wakes, broken hulls, brass lungs, and something below that chooses what it sinks."],
+  summary:     [Ships come back to harbour cut open from below, each missing one thing from its hold and nothing else. Survivors talk about a shape moving under the fog. Some say it was steel. Some say it was singing. All of them have been paid to stop talking.],
   use-when:    [Use it for sea wonder, salvage greed, and the pressing dread of going too far down.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Three cards start a case. Pick a different three and the same sea gives a different mystery.],
   seeds: (
-    ("Salvage Seed", [The Salvage Diver + The Wreck Field + The Mother-of-Pearl Chart. A hidden vessel, scientific wonder, and treasure drifting up from ruined ships. Everyone wants to go down; few want to say what they saw.]),
+    ("Salvage Seed", [The Salvage Diver + The Wreck Field + The Mother-of-Pearl Chart. Scientific wonder, salvage greed, and treasure drifting up from ruined ships. Everyone wants to go down; few want to say what they saw.]),
     ("Harbour Seed", [The Harbor Commissioner + The Harbor Laboratory + The Electrum Harpoon. A quiet case of cover-ups and patents, where every fragment the sea gives up vanishes into an official locker.]),
-    ("Mythic Seed", [The Drowned Cathedral + The Deep Choir + The Pressure Lantern. The engine becomes only one answer to what is moving under the black tide, and not the worst one.]),
+    ("Mythic Seed", [The Drowned Cathedral + The Deep Choir + The Pressure Lantern. A slow case of bells, sleepers, and divers who come up changed. Whatever moves under the black tide, it may not be a ship at all.]),
   ),
   crossovers: (
     ("The Deep Choir", [Born here; also in _Thunder Over Pell Street_ and _The Glass Men of Bleak Arcade_.]),
@@ -50,11 +50,11 @@
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (
-    ("The Exiled Commander", [Captain Elias Thorne: black coat, sea boots, clipped beard, eyes lit by grief and contempt in equal parts. He looks like a naval portrait that walked out of its frame, courteous to prisoners and merciless to shipowners. He wants every war profiteer on the sea ruined. He will not say what country he was born in, or what it did to him.]),
-    ("The Salvage Diver", [Big Tom Kearney: rubber-scarred hands, flattened nose, a permanent squint, the rolling walk of a man who trusts ropes more than decks. Twenty years under the harbour. He wants the salvage rights to the mail steamer. He will not say what he saw on his last dive, and he has not slept since.]),
-    ("The Natural Philosopher", [Professor Adeline Marsh: perfect collar, notebook tied in oilcloth, a face that brightens at danger only when it promises a specimen. She has published two papers nobody believes. She wants a sample of whatever cut those hulls. She will not say who funds her laboratory.]),
-    ("The Harbor Commissioner", [Walter Breck: broad shoulders under civilian tweed, salt in the moustache, the tired manner of a man governing something he cannot report. He wants the sea lanes open and the newspapers bored. He will not say how many wrecks the Admiralty has bought, or what he signed.]),
-    ("The Pearl Smuggler", [Sol Abernathy: cream suit gone shiny at the elbows, a pinkie ring, a smile that reads welcoming until the counting starts. He buys anything that comes up from the bottom. He wants the pearl auction to go ahead. He will not say where he gets his best pearls, which are black and always cold.]),
+    ("The Exiled Commander", [Captain Elias Thorne: black coat, sea boots, clipped beard, eyes lit by grief and contempt in equal parts. He looks like a naval portrait that walked out of its frame. He knows what every lost ship was carrying, and speaks more kindly of the crews than of the owners. He is looking for one name on the passenger lists. When anyone says the word "home," he leaves the room.]),
+    ("The Salvage Diver", [Big Tom Kearney: rubber-scarred hands, flattened nose, a permanent squint, the rolling walk of a man who trusts ropes more than decks. Twenty years under the harbour. He wants the salvage rights to the mail steamer. He has not slept since his last dive, and he keeps a lamp lit in broad daylight.]),
+    ("The Natural Philosopher", [Professor Adeline Marsh: perfect collar, notebook tied in oilcloth, a face that brightens at danger only when it promises a specimen. She has published two papers nobody believes. All she asks for is a sample of whatever cut those hulls. Her laboratory is very well equipped for someone nobody believes, and the crates arrive with their labels scraped off.]),
+    ("The Harbor Commissioner", [Walter Breck: broad shoulders under civilian tweed, salt in the moustache, the tired manner of a man governing something he cannot report. He would like the sea lanes open and the newspapers bored. The Admiralty has been buying up wrecks. His signature is on the papers, and he has lately started using a different one.]),
+    ("The Pearl Smuggler", [Sol Abernathy: cream suit gone shiny at the elbows, a pinkie ring, a smile that reads welcoming until the counting starts. He buys anything that comes up from the bottom. The pearl auction must go ahead, he tells everyone, twice. His best pearls are black and always cold, and he names a different oyster bed each time he sells one.]),
   ),
   places: (
     ("The Breakwater Observatory", [A round room at the end of the breakwater: wind-shaken glass, damp charts, a brass telescope, gulls beating at the panes. The duty officer logs every ship, storm, and light at sea. The last three nights are in his hand, and describe ships that do not exist.]),

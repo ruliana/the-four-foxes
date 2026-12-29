@@ -16,12 +16,12 @@
 
   // ── Cover ────────────────────────────────────────────────────────────────
   title:       ("The Ark Beneath", "the Sand"),
-  tagline:     ["Dust, scripture, aircraft fuel, and a box that should have stayed buried."],
+  tagline:     ["Dust, scripture, aircraft fuel, and a box that no two people describe the same way."],
   summary:     [A bronze medallion is stolen from a New York museum, and the professor who catalogued it disappears two days later. Rumour says both point to a chamber under the desert and a chest from scripture inside it. Foreign agents with diplomatic papers are already asking the same questions, with guns.],
-  use-when:    [Use it for pulp adventure that travels: from a museum to a desert city, with rooftop chases, rival diggers, and holy dread when the lid finally moves.],
+  use-when:    [Use it for pulp adventure that travels: from a museum to a desert city, with rooftop chases, rival diggers, and a relic that makes sensible people whisper.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
-  seeds-intro: [Three cards start a case. Pick a different three and the same relic gives a different mystery.],
+  seeds-intro: [Any three cards start a case. A different three, a different mystery.],
   seeds: (
     ("Expedition Seed", [The Archaeologist + The Desert City + The Sealed Ark. Rival digs, foreign agents, and a race to a buried chamber, with the foxes a long way from home and nobody to call for help.]),
     ("Night Seed", [The Café Proprietor + The Museum Heist + The Bronze Medallion. One feverish night: collectors, thieves, and a relic changing hands until dawn. The desert stays a rumour, and the danger is the people who believe it.]),
@@ -37,7 +37,7 @@
   premise: [Three thousand years ago, the story goes, a chest of cedar and gold was buried under the desert so that no army could carry it again. In the spring of 1926 the pieces surface all at once: a stolen medallion, a professor's missing notebooks, map fragments sold across a café table, and a foreign survey team digging where no ruins are marked. Everyone near it talks as if treasure and judgment were the same thing.],
   tone: (
     [Heat shimmer, brass fittings, stale tomb air, and aeroplane engines that sound too fragile to fly.],
-    [Adventure up front; sacrilege close behind it.],
+    [Adventure up front; close behind it, the feeling of having walked in somewhere uninvited.],
   ),
   events: (
     ("The Museum Heist", [During an evening lecture the lights fail for ninety seconds. When they return, a bronze medallion is gone from its case and a crude copy lies in its place, still warm from casting.]),
@@ -50,11 +50,11 @@
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (
-    ("The Archaeologist", [Dr. Ruth Calloway, forty, sunburned and never entirely clean, field khaki under a university gown. She lectures beautifully and fights dirty. She wants the chamber found before anyone in uniform finds it. She will not say what happened on her last expedition, or why she came home alone.]),
-    ("The Café Proprietor", [Nadia Haddad runs the coolest café in the desert city and its warmest card game. Dark hair, steady hands, a revolver under the till. She has buried a husband and a partner and is in no hurry to add a third. She wants her debts cleared. She will not say what she keeps in the locked drawer behind the bar.]),
-    ("The Rival Antiquarian", [Émile Brossard, cream linen, polished boots, perfect manners in five languages. He compliments a rival's work just before he steals it. He wants the find, the credit, and the photographs, in that order. He will not say who pays for his expeditions; he has never paid for one himself.]),
-    ("The Desert Excavator", [Yusuf Rahman, broad, weathered, warm-eyed, foreman of forty workmen and friend to none of the foreigners. He reads stone, sand, and people faster than anyone in camp. He wants his men paid and alive. He will not say what his grandfather told him about the place they are digging.]),
-    ("The Foreign Officer", [Major von Haldern, immaculate uniform, gloves in the heat, a voice too calm for the things he orders. He treats every holy site as seized property and every question as insolence. He wants the chest crated and flown out by first light. He will not say who he answers to, because officially nobody does.]),
+    ("The Archaeologist", [Dr. Ruth Calloway, forty, sunburned and never entirely clean, field khaki under a university gown. She lectures beautifully and fights dirty. She wants the chamber found before anyone in uniform finds it. Ask about her last expedition, from which she came home alone, and she tells a very good joke instead.]),
+    ("The Café Proprietor", [Nadia Haddad runs the coolest café in the desert city and its warmest card game. Dark hair, steady hands, a revolver under the till. She has buried a husband and a partner and is in no hurry to add a third. Clearing her debts seems to be all she works for. There is a locked drawer behind the bar, and whenever talk turns to it the next drink is free.]),
+    ("The Rival Antiquarian", [Émile Brossard, cream linen, polished boots, perfect manners in five languages. He compliments a rival's work just before he steals it. He is after the find, the credit, and the photographs, in that order. He has never paid for an expedition himself, and every one of his books is dedicated to "a friend."]),
+    ("The Desert Excavator", [Yusuf Rahman, broad, weathered, warm-eyed, foreman of forty workmen and friend to none of the foreigners. He reads stone, sand, and people faster than anyone in camp. He wants his men paid and alive. His grandfather used to tell a story about the place they are digging, and he has moved the men's tents twice because of it.]),
+    ("The Foreign Officer", [Major von Haldern, immaculate uniform, gloves in the heat, a voice too calm for the things he orders. He treats every holy site as seized property and every question as insolence. The chest, crated and flown out by first light, is all he talks about. He signs every order himself and leaves the line for his superior blank.]),
   ),
   places: (
     ("The University Office", [End of a dim fourth-floor corridor: book dust, rain on the window, chipped statuary, crates no one has opened in years. The door is ajar and the radiator ticks. Someone has searched the desk thoroughly, and missed the false bottom in the lowest drawer.]),

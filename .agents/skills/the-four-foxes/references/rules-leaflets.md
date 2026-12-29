@@ -42,6 +42,7 @@ Terms: the graph is the **Case Board**; nodes are **pins**; connections are **st
 - **Particulars** yield a pin or a string when there is something to find; sensing the occult (Moe, Molly) pins something unnamed, named later when investigated
 - **push back**: when the foxes pay a cost or a scene stalls, add one pin or one string, never both; events work best; always telegraph it
 - **strings are facts once told**: a string is fixed once the GM narrates it; untold strings may still change; anything invented must fit every told string
+- **lies** belong to the investigation, not the mechanics: a string is never a lie, or the players could not trust the network; lies come out through roleplay or by contradicting a string; the GM never makes them too convincing, and the best are truths and half-truths
 - **settle**: no fixed trigger and no crossroads; the GM settles once they can name a who, what, why that fits every told string; later strings lead toward it
 - seed: three pins, **two strung**, one loose end, all told to the players; any pin type can seed, Powers included
 - **twists**: strings say what is true, never all that is true; a twist must fit every told string (truth behind the truth, everyone did it, nobody meant it = a chain of fair actions that made a disaster, the friend, the staged victim, the long game)
@@ -54,6 +55,8 @@ Keep all leaflets consistent with these:
 
 - **Particulars are absolute.** A *cannot* is never forced, at any price. The GM says yes to the player's goal via another route, another fox, or a worse outcome — never to the forbidden act.
 - **The story is the clock.** No numeric durations or healing rates; "enough time" and damage duration come from the fiction and its pace.
+- **When an attempt fails:** only if a Particular says *cannot*, or if no ordinary person could do it and no Particular covers it. Otherwise it works at the stated price. The GM says so before the player commits.
+- **The worked action** (ask, price, choice, cost, new choice) is on the GM leaflet flap; a short one for players is in `_strings.typ` (`example`). Keep both in step with the rules.
 - **The four costs:** time (the clock runs), exposure (seen or remembered), position (ground lost), damage (quirk or perk).
 - **Perk** = damage that also opens something strange (a whisper that is sometimes true).
 - **Telegraphing** always happens; foxes with danger-sense get it first and more precisely.

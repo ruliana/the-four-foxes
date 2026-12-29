@@ -37,7 +37,7 @@
   premise: [Buffalo, January. Canadian whiskey comes across the frozen Niagara by sled at night, and for twenty years the Grady family has run it from rooms above a funeral parlour on Canal Street. Old Mother Grady has not left her bed since Christmas; her orders come through the bedroom door. Every Sunday her granddaughter walks the week's takings to her, in a red cloche hat, snug and bell-shaped, that the whole district knows on sight. Nobody bothers her. Last Sunday somebody did.],
   tone: (
     [Snow blowing in off Lake Erie, coal smoke, canal ice groaning at night, carnations in a funeral parlour, and dance-hall brass leaking into the street.],
-    [Gangland bravado up front; something patient and hungry wearing a familiar face behind it.],
+    [Gangland bravado up front; behind it, familiar things that have changed, and a family that changes the subject.],
   ),
   events: (
     ("The Late Delivery", [Rosie Grady reached the funeral parlour forty minutes late, by a route nobody in the family uses. She came down the back stairs an hour later without the satchel, white as paper. Upstairs, a long scratch runs down the inside of the bedroom door at the height of a tall man's hand, and the room smells of somewhere else.]),

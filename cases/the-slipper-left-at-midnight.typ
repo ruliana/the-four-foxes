@@ -18,7 +18,7 @@
   title:       ("The Slipper Left", "at Midnight"),
   tagline:     ["Glass beads, a borrowed limousine, a ballroom on a rooftop, and a shoe that fits nobody at all."],
   summary:     [A girl nobody knows walks into a New Year's ball on a hotel roof, dances only with the richest young man in Istanbul, and runs at the first stroke of midnight. She leaves one glass slipper on the stairs. He has sworn to marry whoever it fits. Half the city is queuing to try it on, and someone is already wearing her face.],
-  use-when:    [Use it for high society, ballrooms and kitchens, a frantic search across the city, and bargains that come due on the stroke of the hour.],
+  use-when:    [Use it for high society, ballrooms and kitchens, a frantic search across the city, and people who go pale when a clock strikes.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Any three cards start a case. A different three, a different mystery.],
@@ -37,7 +37,7 @@
   premise: [Istanbul, the first New Year's Eve the Republic keeps by European clocks. Julian Delacorte, heir to the Delacorte stores of Pera, gave a masked ball on the Starlight Roof and let it be known he would choose a wife there. At a quarter to twelve a girl nobody knew arrived in a gown of glass beads. At midnight she ran. She left one glass slipper on the service stairs. The white limousine that brought her was found at dawn on the fruit pier at Eminönü, burned out, smelling of roast pumpkin.],
   tone: (
     [Champagne and cold air on a rooftop, jazz from a hotel band, coal ash and soap in a basement kitchen, and the city's clocks, newly set to European hours, all striking a little out of time.],
-    [Glamour and a citywide romance up front; a loan coming due behind it.],
+    [Glamour and a citywide romance up front; behind it, a night that several people would rather not account for.],
   ),
   events: (
     ("The Midnight Run", [Eight hundred guests see her run at the first stroke of twelve and cheer, taking it for a game. A doorman saw a second woman go down the service stairs after her, carrying a parcel the size of a shoebox. A trail of glass beads runs down seven flights and stops at a basement door that should have been locked.]),
@@ -50,11 +50,11 @@
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (
-    ("The Scullery Girl", [Nell Ashby has ash ground into the creases of her knuckles and smells of coal and yellow soap. She sits up very straight, like someone taught to. She flinches every time a clock strikes. She seems to want to be forgiven, by someone she will not name, for something she says she did not mean to keep.]),
+    ("The Scullery Girl", [Nell Ashby has ash ground into the creases of her knuckles and smells of coal and yellow soap. She sits up very straight, like someone taught to. She flinches every time a clock strikes. She seems to want to be forgiven for something she says she did not mean to keep. She has started the same letter a dozen times and never got past the first word.]),
     ("The Chauffeur", [Fyodor Ratner, a Russian refugee, owes his job to an employer he has never met and has been paid every Friday for six years by envelope. Short, quick, whiskers trimmed to a point; his hands are always cold and always busy, rolling cigarettes he never smokes. He seems to want to be left alone. Children on his street say his old car is worth a fortune to somebody in Nişantaşı, the rich quarter on the hill.]),
     ("The Stepmother", [Her bridge partners say Lavinia Tremont could sell a dead horse to the man who shot it. Handsome, grey-eyed, a gaze that tots up what everything in a room is worth. She carries a little enamelled pill box and hides what is in it. Her one visible aim is a good match for one of her two daughters, any good match, before the bank calls in the house.]),
     ("The Heir", [Dockers say his father used to meet a ship every New Year's Eve. Julian Delacorte, twenty-four, sits in the family store in a dinner jacket at ten in the morning, the glass slipper in his lap like a bird. Every hour he describes the girl's face again, and every hour it changes. He seems to want to find her more than anything.]),
-    ("The Couturière", [Madame Marraine is always measuring: a sleeve, a waist, a stranger's wrist, with a yellow tape she carries round her neck. A tiny, upright woman in black, straight-backed as a hatpin. She wants the slipper trials stopped, it appears, at once, and will not say why. A rival house says her patterns came from somewhere in Europe that no longer exists.]),
+    ("The Couturière", [Madame Marraine is always measuring: a sleeve, a waist, a stranger's wrist, with a yellow tape she carries round her neck. A tiny, upright woman in black, straight-backed as a hatpin. She wants the slipper trials stopped, it appears, at once, and gives a different reason every time. A rival house says her patterns came from somewhere in Europe that no longer exists.]),
   ),
   places: (
     ("The Starlight Roof", [The great clock above the bandstand has no hands, and nobody on the staff will touch it. A ballroom on a hotel roof high over the Golden Horn, a glass roof that slides open to the stars, palm trees in tubs, a jazz band that plays till three. Everyone who comes is seen; the society columns have a man at every table. Coat-check girls say the cloakroom is never quite as cold as the air outside.]),

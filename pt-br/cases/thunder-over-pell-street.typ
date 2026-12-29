@@ -16,16 +16,16 @@
 
   // ── Capa ─────────────────────────────────────────────────────────────────
   title:       ("Trovão sobre", "a Pell Street"),
-  tagline:     ["Seda de lanterna, pistolas de tong, tambores de casamento e uma velha tempestade exigindo uma noiva."],
+  tagline:     ["Seda de lanterna, pistolas de tong, tambores de casamento e um trovão no céu limpo."],
   summary:     [Um cortejo de casamento na Pell Street topa com um tiroteio, e um trovão estala no céu limpo. Quando as lanternas são reacesas, a noiva sumiu. À meia-noite, metade do bairro está atrás dela, e nem todos que a querem de volta a querem viva e solteira.],
-  use-when:    [Use para ruas lotadas, perseguições nos telhados, bravatas cômicas e um pavor antigo e paciente por baixo do barulho. Bom primeiro caso: a encrenca começa em público, e os Fox já podem estar no meio da multidão.],
+  use-when:    [Use para ruas lotadas, perseguições nos telhados, bravatas cômicas e uma tempestade fora de hora. A encrenca começa em público, e os Fox já podem estar no meio da multidão.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Três fichas começam um caso. Escolha outras três, e o mesmo bairro dá outro mistério.],
   seeds: (
-    ("Semente do Casamento", [A Noiva em Fuga + O Salão de Casamentos da Mott Street + O Selo Nupcial de Jade. Um sequestro jogado como perseguição por telhados e túneis. Encontrem a noiva antes de uma cerimônia que não pode terminar.]),
+    ("Semente do Casamento", [A Noiva em Fuga + O Salão de Casamentos da Mott Street + O Selo Nupcial de Jade. Um sumiço jogado como perseguição por telhados e túneis. Encontrem a noiva antes de todos os outros que a procuram.]),
     ("Semente do Tong", [O Tesoureiro do Tong + O Tiroteio no Funeral + A Garrafa da Tempestade. Um caso do submundo, de dívidas e chantagens, em que o funeral de um morto esconde uma troca. Ninguém quer a polícia; todos querem uma testemunha.]),
-    ("Semente Oculta", [O Porão da Herbalista + O Magistrado no Exílio + Os Óculos de Laca Preta. Um caso lento de portas lacradas, escritas antigas e uma corte que devia ter morrido há séculos.]),
+    ("Semente Oculta", [O Porão da Herbalista + O Magistrado no Exílio + Os Óculos de Laca Preta. Um caso lento de portas lacradas, escritas antigas e um visitante de modos séculos fora de moda.]),
   ),
   crossovers: (
     ("A Corte da Tempestade", [Nasce aqui; também em _A Máquina sob a Maré Negra_, _O Torneio do Recife Negro_ e em _O Longo Inverno_.]),
@@ -37,7 +37,7 @@
   premise: [Na noite mais chuvosa da primavera, um cortejo de casamento entra na Pell Street, na Chinatown de Nova York, e topa com tiros de pistola. De manhã o bairro está trancado: guardas dos tongs, as irmandades juradas do bairro, em cada soleira, camburões rondando, portas de aço baixadas. Os velhos das casas de chá dizem que isso já aconteceu, há muito tempo, em outro país, e que aquela noiva nunca foi encontrada.],
   tone: (
     [Chuva em tijolo laqueado, fumaça de rojão, lanternas de papel molhadas e fios de telefone que zumbem logo antes de o raio cair.],
-    [Comédia e tiroteio na rua; algo muito velho e muito paciente atrás das portas fechadas.],
+    [Comédia e tiroteio na rua; atrás das portas fechadas, gente que já viu isso antes e fala baixo.],
   ),
   events: (
     ("O Cortejo Desfeito", [Tambores e pratos, depois tiros de uma janela no alto e uma trovoada sem nuvem nenhuma. Quando as lanternas são reacesas, a liteira da noiva está vazia, com as cortinas chamuscadas.]),
@@ -50,11 +50,11 @@
 
   // ── Pessoas · Lugares · Objetos ──────────────────────────────────────────
   people: (
-    ("A Noiva em Fuga", [Chu Mei Lin, dezenove anos, vestido de seda vermelha rasgado no joelho para correr. Um brinco de pérola; o outro sumiu. Fala rápido, mente mal e olha para cima toda vez que troveja. Quer estar fora da cidade esta noite. Não diz com quem ia se casar, nem por que aceitou.]),
-    ("O Tesoureiro do Tong", [Lew Kwan, um homem estreito de terno inglês cinza, com um guarda-chuva fechado que nunca abre. Educado em quatro línguas, caloroso em nenhuma. Quer as perdas da noite fora dos livros até de manhã e a polícia fora da rua. Não diz quanto custou o casamento, nem quem pagou.]),
-    ("O Magistrado no Exílio", [Um velho de túnica bordada de nuvens que nenhum alfaiate corta há duzentos anos. Pele de papel amarelado, unhas longas e limpas, óculos escuros que nunca tira. Seu inglês é cortês e muito antiquado. Quer a noiva devolvida a ele, ilesa. Não diz que idade tem.]),
-    ("A Viúva Herbalista", [Mrs. Ng, sessenta anos, cabelo grisalho bem preso, tinta nos punhos e cânfora nas mãos. Pesa raízes numa balança de latão e ouve mais do que fala. Quer a polícia e os tongs fora da sua loja. Sabe do que os velhos das casas de chá estão falando, e não conta a estranhos.]),
-    ("O Intérprete da Polícia", [Harry Sung, chapéu redondo, sapatos de cidade, caderneta sempre aberta. Nasceu na Mott Street, recebe da delegacia, e nenhum dos dois lados confia nele. Traduz mais devagar do que entende. Quer uma grande prisão com seu nome nela. Não diz quem mais lhe paga.]),
+    ("A Noiva em Fuga", [Chu Mei Lin, dezenove anos, vestido de seda vermelha rasgado no joelho para correr. Um brinco de pérola; o outro sumiu. Fala rápido, mente mal e olha para cima toda vez que troveja. Quer estar fora da cidade esta noite. Perguntam do noivo, e ela responde sobre o tempo.]),
+    ("O Tesoureiro do Tong", [Lew Kwan, um homem estreito de terno inglês cinza, com um guarda-chuva fechado que nunca abre. Educado em quatro línguas, caloroso em nenhuma. As perdas da noite fora dos livros até de manhã e a polícia fora da rua: parece não pedir mais do que isso. Sabe de cor o preço de tudo, menos o do casamento, que diz precisar consultar.]),
+    ("O Magistrado no Exílio", [Um velho de túnica bordada de nuvens que nenhum alfaiate corta há duzentos anos. Pele de papel amarelado, unhas longas e limpas, óculos escuros que nunca tira. Seu inglês é cortês e muito antiquado. Quer a noiva devolvida a ele, ilesa. Fala de imperadores mortos como outros velhos falam de antigos vizinhos.]),
+    ("A Viúva Herbalista", [Mrs. Ng, sessenta anos, cabelo grisalho bem preso, tinta nos punhos e cânfora nas mãos. Pesa raízes numa balança de latão e ouve mais do que fala. Gostaria da polícia e dos tongs fora da sua loja. Quando os velhos das casas de chá começam a contar sua história, ela se põe a moer alguma coisa bem barulhenta.]),
+    ("O Intérprete da Polícia", [Harry Sung, chapéu redondo, sapatos de cidade, caderneta sempre aberta. Nasceu na Mott Street, recebe da delegacia, e nenhum dos dois lados confia nele. Traduz mais devagar do que entende. Quer uma grande prisão com seu nome nela. Aqueles sapatos custam mais do que a delegacia lhe paga num mês.]),
   ),
   places: (
     ("O Salão de Casamentos da Mott Street", [Um salão de banquetes em cima de uma peixaria, faixas vermelhas em todas as paredes, pato assado esfriando nas travessas. Os convidados continuam ali, com medo de sair e com medo de ficar, enquanto um tio discute com um policial em duas línguas. No altar da família, o incenso queimou até ficar preto.]),

@@ -59,7 +59,7 @@ Each arc has a **gazetteer** leaflet, `cases/gazetteer-<arc>.typ`, built on `cas
 
 About 50–70 words per card. A card never maps connections to other cards; the board does that. Every card must carry something the GM can use:
 
-- **Person** — a name and trade; one concrete look (not a list); how they talk or move; what they want right now; one thing they will not say.
+- **Person** — a name and trade; one concrete look (not a list); how they talk or move; what they seem to want right now; one thing they hold back, shown and not announced: a habit, a dodge, a contradiction, a detail that does not fit, a rumour. Do not write "will not say", and do not give two cards in a case the same kind of ending.
 - **Place** — what usually goes on there; who is around; one strong sense; one thing to find or notice.
 - **Object** — what it is, size and material; one traceable mark (maker, inscription, owner, damage); what people say about it, as rumour.
 - **Event** — a full-sentence snapshot: who, where, what went wrong, what is left behind. No causes or chronology.
@@ -86,6 +86,10 @@ Every case has a sheet of 15 photo cards for the players (`photo-cards/<case>-ph
 - Never add a prop the text doesn't have; players will read it as a clue. To show the size of something small, put it in a hand.
 
 How to draw them is in `image-direction.md`.
+
+## Never give away the answer
+
+The tagline, summary, premise, seeds and card names state a situation and a contradiction. They never say who is behind it, what the strange thing is, or why it happens: nobody knows that when play begins, the GM included. The site repeats the tagline where players can read it. Let the cards carry evidence instead.
 
 ## Default jobs of case content
 
