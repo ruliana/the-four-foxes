@@ -54,6 +54,8 @@ Keep all leaflets consistent with these:
 
 - **Particulars are absolute.** A *cannot* is never forced, at any price. The GM says yes to the player's goal via another route, another fox, or a worse outcome — never to the forbidden act.
 - **The story is the clock.** No numeric durations or healing rates; "enough time" and damage duration come from the fiction and its pace.
+- **When an attempt fails:** only if a Particular says *cannot*, or if no ordinary person could do it and no Particular covers it. Otherwise it works at the stated price. The GM says so before the player commits.
+- **The worked action** (ask, price, choice, cost, new choice) is on the GM leaflet flap; a short one for players is in `_strings.typ` (`example`). Keep both in step with the rules.
 - **The four costs:** time (the clock runs), exposure (seen or remembered), position (ground lost), damage (quirk or perk).
 - **Perk** = damage that also opens something strange (a whisper that is sometimes true).
 - **Telegraphing** always happens; foxes with danger-sense get it first and more precisely.

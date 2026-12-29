@@ -169,6 +169,13 @@
       c.damage.join(v(0.2em))
       v(0.2em)
       for item in c.damage-rules { rule-item(item) }
+
+      section-head(c.example-head)
+      for (who, line) in c.example {
+        block(above: 0.85em, below: 0.85em)[*#who:* "#line"]
+      }
+      v(0.35em)
+      c.fails
     },
     c.rules-footer,
   )

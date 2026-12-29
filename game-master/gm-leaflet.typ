@@ -2,7 +2,7 @@
 //
 // Print formats, fold instructions and panel geometry live in ../_print.typ.
 //
-// Page 1 — outside:  FLAP: the principles | BACK: agency mark + verses | COVER: title + philosophy
+// Page 1 — outside:  FLAP: one action, start to finish | BACK: agency mark + verses | COVER: title + philosophy
 // Page 2 — inside:   TELEGRAPHING & PERCEPTION | THE GM'S MOVES | GM TOOLS
 
 #import "../_style.typ": *
@@ -78,23 +78,36 @@
   [Diceless Roleplaying · 1926],
 )
 
-// Page 1 · left column ─── FLAP: THE PRINCIPLES
-#let panel-principles = panelled(
+// Page 1 · left column ─── FLAP: ONE ACTION, START TO FINISH
+// One step of the example: what is said, then the rule behind it.
+#let step(n, said, why) = numbered-item(n, stack(
+  spacing: 0.6em, said, text(size: 7.6pt, fill: dim, style: "italic")[#why],
+), gap: 0.3em)
+
+#let panel-example = panelled(
   {
-    section-head("The Principles")
-    set text(size: 8.7pt)
-    numbered-item(1, [*No dice means no luck buffer.* Uninformed consequences feel unfair. Telegraphing and stating stakes are not optional.], gap: 0.12em)
-    numbered-item(2, [*Telegraph everything.* Sensory cues, direct warnings, vague unease. No true ambushes. Foxes who sense danger hear it first.], gap: 0.12em)
-    numbered-item(3, [*Yes to the goal, never to a cannot.* Particulars are absolute. State the cost of the other route, then let the player commit.], gap: 0.12em)
-    numbered-item(4, [*Stakes are ugly choices.* The lesser of two evils is the most interesting decision. Set stakes that force a real choice.], gap: 0.12em)
-    numbered-item(5, [*Control perception, not decisions.* What characters see, hear, and know is your territory. What players decide is not.], gap: 0.12em)
-    numbered-item(6, [*Combine Particulars like puzzle mechanics.* Design the scene; let players surprise you with how they solve it.], gap: 0.12em)
-    numbered-item(7, [*Every cost opens a new complication.* Pressure builds until the core tension resolves. The story snowballs.], gap: 0.12em)
-    numbered-item(8, [*The story is the clock.* How long things take and how long damage lasts come from the fiction, not a scale.], gap: 0.12em)
-    numbered-item(9, [*The occult finds the foxes.* You do not introduce it — it arrives. NPCs are surprised. The foxes are not.], gap: 0.12em)
-    numbered-item(10, [*Everything else is a guideline.* Particulars and telegraphing hold. Beyond them, fun is the only rule.], gap: 0.12em)
+    set text(size: 8.6pt)
+    section-head("One Action, Start to Finish")
+    [_Pier 17, after dark. Sam, sober, wants to search a shed. A watchman is on his rounds._]
+    v(0.3em)
+    step(1, [*Sam:* "I search the shed. What do I expect?"], [The player asks before risking anything.])
+    step(2, [*GM:* "You will find whatever is there. It takes ten minutes, and the watchman is five away. Stay, and he sees your face. Or grab what is on the desk and go, and never know what you missed."], [Sam's Particular applies, so the search works. The price is exposure, or a poorer clue.])
+    step(3, [*Sam:* "I stay."], [The player commits, knowing the price.])
+    step(4, [*GM:* "Behind the door, a lease in Rose Kwan's name. Then a lantern in the doorway. He looks at you for a long moment, and blows his whistle."], [The clue and the cost both land. The cost opens a new complication.])
+    step(5, [*GM:* "Men are running from the gate. Talk, hide, or take the window. Sober, you will get away, and badly hurt." *Sam:* "The window." *GM:* "You are clear. Your ankle is not. Write down a limp."], [A new choice, with the damage named before the jump.])
+
+    section-head("When an Attempt Fails")
+    rule-item[*It works* if an ordinary person could do it, or a Particular covers it, and the player accepts the price.]
+    rule-item[*It fails* if a Particular says _cannot_, or if no ordinary person could do it and no Particular covers it. Say so before they commit, and offer another route.]
+
+    callout(label: "Always", {
+      set text(size: 8.3pt)
+      [*The occult finds the foxes.* You do not introduce it; it arrives. NPCs are surprised. The foxes are not.]
+      v(0.25em)
+      [*Everything else is a guideline.* Particulars and telegraphing hold. Beyond them, fun is the only rule.]
+    })
   },
-  [Game Master Reference · The Four Foxes],
+  [One Action · When an Attempt Fails],
 )
 
 // Page 2 · left column ─── TELEGRAPHING & PERCEPTION
@@ -188,7 +201,7 @@
 // ── Render ────────────────────────────────────────────────────────────────────
 
 #trifold(
-  flap: panel-principles,
+  flap: panel-example,
   back: panel-back-cover,
   cover: panel-cover,
   inside: (panel-telegraphing, panel-moves, panel-tools),

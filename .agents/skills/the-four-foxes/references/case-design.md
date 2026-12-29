@@ -87,6 +87,10 @@ Every case has a sheet of 15 photo cards for the players (`photo-cards/<case>-ph
 
 How to draw them is in `image-direction.md`.
 
+## Never give away the answer
+
+The tagline, summary, premise, seeds and card names state a situation and a contradiction. They never say who is behind it, what the strange thing is, or why it happens: nobody knows that when play begins, the GM included. The site repeats the tagline where players can read it. Let the cards carry evidence instead.
+
 ## Default jobs of case content
 
 Case material in this project should usually provide:

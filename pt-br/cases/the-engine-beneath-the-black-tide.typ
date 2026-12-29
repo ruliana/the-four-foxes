@@ -16,16 +16,16 @@
 
   // ── Capa ─────────────────────────────────────────────────────────────────
   title:       ("A Máquina", "sob a Maré Negra"),
-  tagline:     ["Esteiras de fósforo, cascos partidos, pulmões de latão e uma embarcação que os jornais não podem admitir que existe."],
-  summary:     [Navios voltam ao porto rasgados por baixo, e sobreviventes falam de uma forma de aço se movendo sob a neblina. Em algum ponto ao largo, um comandante cavalheiro trava uma guerra particular a bordo de uma máquina de latão e rancor. Há outra coisa lá embaixo também, mais velha que qualquer navio, e ela está cantando.],
+  tagline:     ["Esteiras de fósforo, cascos partidos, pulmões de latão e algo lá embaixo que escolhe o que afunda."],
+  summary:     [Navios voltam ao porto rasgados por baixo, e de cada um sumiu uma única coisa do porão. Sobreviventes falam de uma forma se movendo sob a neblina. Uns dizem que era de aço. Outros dizem que cantava. Todos foram pagos para parar de falar.],
   use-when:    [Use para maravilhas do mar, ganância de salvamento e o pavor crescente de descer fundo demais.],
 
   // ── Aba: outras sementes ─────────────────────────────────────────────────
   seeds-intro: [Três fichas começam um caso. Escolha outras três, e o mesmo mar dá outro mistério.],
   seeds: (
-    ("Semente do Salvamento", [O Mergulhador de Salvamento + O Campo de Destroços + A Carta de Madrepérola. Uma embarcação oculta, maravilhas científicas e tesouros subindo de navios arruinados. Todos querem descer; poucos querem dizer o que viram.]),
+    ("Semente do Salvamento", [O Mergulhador de Salvamento + O Campo de Destroços + A Carta de Madrepérola. Maravilhas científicas, ganância de salvamento e tesouros subindo de navios arruinados. Todos querem descer; poucos querem dizer o que viram.]),
     ("Semente do Porto", [O Comissário do Porto + O Laboratório do Porto + O Arpão de Eletro. Um caso discreto de acobertamentos e patentes, em que cada fragmento que o mar devolve some num armário oficial.]),
-    ("Semente Mítica", [A Catedral Submersa + O Coro das Profundezas + A Lanterna de Pressão. A máquina passa a ser só uma das respostas para o que se move sob a maré negra, e não a pior.]),
+    ("Semente Mítica", [A Catedral Submersa + O Coro das Profundezas + A Lanterna de Pressão. Um caso lento de sinos, adormecidos e mergulhadores que voltam mudados. O que se move sob a maré negra talvez nem seja um navio.]),
   ),
   crossovers: (
     ("O Coro das Profundezas", [Nasce aqui; também em _Trovão sobre a Pell Street_ e _Os Homens de Vidro da Galeria Bleak_.]),
@@ -50,7 +50,7 @@
 
   // ── Pessoas · Lugares · Objetos ──────────────────────────────────────────
   people: (
-    ("O Comandante Exilado", [Capitão Elias Thorne: casaco preto, botas de mar, barba aparada, olhos acesos de luto e desprezo em partes iguais. Parece um retrato naval que saiu da moldura, cortês com prisioneiros e impiedoso com armadores. Quer arruinar todos os que lucram com a guerra no mar. Não diz em que país nasceu, nem o que esse país lhe fez.]),
+    ("O Comandante Exilado", [Capitão Elias Thorne: casaco preto, botas de mar, barba aparada, olhos acesos de luto e desprezo em partes iguais. Parece um retrato naval que saiu da moldura. Sabe o que cada navio perdido levava, e fala com mais carinho das tripulações que dos donos. Quer um nome das listas de passageiros. Não diz em que país nasceu, nem o que esse país lhe fez.]),
     ("O Mergulhador de Salvamento", [Big Tom Kearney: mãos marcadas de borracha, nariz achatado, olhos sempre apertados, o andar balançado de quem confia mais em cordas que em conveses. Vinte anos no fundo do porto. Quer os direitos de salvamento do vapor postal. Não diz o que viu no último mergulho, e desde então não dorme.]),
     ("A Filósofa Natural", [Professora Adeline Marsh, cientista à moda antiga: colarinho perfeito, caderno embrulhado em oleado, um rosto que só se ilumina com o perigo quando ele promete um espécime. Publicou dois artigos em que ninguém acredita. Quer uma amostra do que cortou aqueles cascos. Não diz quem financia seu laboratório.]),
     ("O Comissário do Porto", [Walter Breck: ombros largos sob o tweed civil, sal no bigode, o jeito cansado de quem administra algo que não pode relatar. Quer as rotas abertas e os jornais entediados. Não diz quantos destroços o Almirantado comprou, nem o que ele assinou.]),

@@ -16,16 +16,16 @@
 
   // ── Cover ────────────────────────────────────────────────────────────────
   title:       ("The Glass Men", "of Bleak Arcade"),
-  tagline:     ["Wet tram rails, bottled memories, porcelain hands, and manufactured souls trying not to die on schedule."],
-  summary:     [Five artificial people have walked out of the laboratory that made them. They have learned how short their lives were meant to be, and they want more time. The newspapers call them escaped lunatics. The company that built them calls them defective property, and has hired a man to retire them quietly, one by one.],
-  use-when:    [Use it for rain-soaked noir in Osaka, a manhunt with a conscience, and the question of who counts as a person.],
+  tagline:     ["Wet tram rails, bottled memories, porcelain hands, and five missing people the police were asked not to look for."],
+  summary:     [Five people vanish in one night from a locked laboratory in Osaka. The newspapers call them escaped lunatics. The firm that runs the laboratory calls them stolen property, and will not explain the word. A quiet man in a raincoat is already looking for them, and he looks at hands before faces.],
+  use-when:    [Use it for rain-soaked noir in Osaka, a manhunt with a conscience, and people who remember things that may never have happened to them.],
 
   // ── Flap: other seeds ───────────────────────────────────────────────────────────
   seeds-intro: [Any three cards start a case. A different three, a different mystery.],
   seeds: (
-    ("Manhunt Seed", [The Copy Hunter + Bleak Arcade + The Celluloid Identity Card. Fugitives in the rain and a hunter on their heels. Sooner or later the foxes must decide whose side the agency is on.]),
+    ("Manhunt Seed", [The Man in the Raincoat + Bleak Arcade + The Celluloid Identity Card. Fugitives in the rain and a hunter on their heels. Sooner or later the foxes must decide whose side the agency is on.]),
     ("Memory Seed", [The Runaway Chorus Girl + The Photographic Studio + The Wax Memory Cylinder. A sad case of stolen pasts and invented love, where someone's childhood was bought at auction and someone else wants it back.]),
-    ("Labour Seed", [The Laboratory Blackout + The Dynamo Basement + The Radium Heart Battery. Industrial secrecy and disposable workers. The question is not who escaped, but whether made things are allowed to refuse.]),
+    ("Labour Seed", [The Laboratory Blackout + The Dynamo Basement + The Radium Heart Battery. Industrial secrecy and disposable workers. What went on down there at night, and who signed for it?]),
   ),
   crossovers: (
     ("The Mnemonic Market", [Born here; also in _The Ark Beneath the Sand_ and _The Engine Beneath the Black Tide_, and in _The Long Winter_.]),
@@ -34,10 +34,10 @@
   ),
 
   // ── Premise ──────────────────────────────────────────────────────────────
-  premise: [Osaka in 1926 is the biggest and fastest-growing city in Japan, all smokestacks, trams, and electric signs. Behind a respectable brass plate in its business district, the Norwegian firm Halvorsen Galvanic has been building people: celluloid plastic and wax, porcelain and galvanic tissue that twitches with electric current, and memories bought from the poor at a yen a year. The copies were sold as servants, nurses, and chauffeurs, each made to last four years. Five have run. They are looking for the man who designed them before their time is up, and the company wants them found first.],
+  premise: [Osaka in 1926 is the biggest and fastest-growing city in Japan, all smokestacks, trams, and electric signs. Behind a respectable brass plate in its business district, the Norwegian firm Halvorsen Galvanic hires out servants, nurses, and chauffeurs. The contracts run four years and are never renewed, and no client can say where the firm finds its people. Last week the power failed in its laboratory, and when the lights came back five of them were gone. The firm is offering a fortune for their return, and has asked the police not to look.],
   tone: (
     [Rain on electric signs, hot projector dust, perfume in lift cages, tram sparks over puddles, and rooms lit too brightly.],
-    [Noir pursuit up front; industrial blasphemy and fragile personhood underneath.],
+    [Noir pursuit up front; behind it, faces and memories that may not belong to the people wearing them.],
   ),
   events: (
     ("The Rooftop Flight", [A barefoot woman runs across the arcade's glass roof in the rain, a man in a raincoat behind her. The crowd below thinks it is a stunt for the moving pictures and applauds. She clears a gap nobody should clear.]),
@@ -50,7 +50,7 @@
 
   // ── People · Places · Objects ────────────────────────────────────────────
   people: (
-    ("The Copy Hunter", [Morita Jōji: raincoat, soft hat, sleepless eyes, and a revolver he cleans more than he fires. Ex-police, now on a company retainer. He looks at hands before faces. He wants this to be his last job. He will not say how he tells a copy from a man, and lately he has stopped being sure.]),
+    ("The Man in the Raincoat", [Morita Jōji: raincoat, soft hat, sleepless eyes, and a revolver he cleans more than he fires. Ex-police, now on a company retainer. He looks at hands before faces. He wants this to be his last job. He will not say what he is looking for, and lately he has stopped being sure he would know it.]),
     ("The Runaway Chorus Girl", [Kurata Hanae, of a girls' revue: pinned curls, fox-fur collar, a perfect smile that drops the moment she thinks nobody is looking. She remembers a childhood in Hokkaido in perfect detail, down to a dog called Shiro. She wants a doctor who will not ask questions. She will not say where she slept last night.]),
     ("The Memory Surgeon", [Dr. Ansel Varga: clean cuffs, silver spectacles, a soft voice and very gentle hands. He calls his patients clients and his work transcription. He wants his missing records back. He will not say whose memories are in his own head, and sometimes he pauses mid-sentence as if checking.]),
     ("The Tycoon Engineer", [Erik Halvorsen: patent-leather shoes, white gloves indoors, the warmth of a host who believes owning a thing is a kind of love. His name is on the brass plate and on forty patents. He wants this closed before the shareholders meet. He will not say how long he expects to live.]),

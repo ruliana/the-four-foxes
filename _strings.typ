@@ -106,6 +106,16 @@
         [Let damage reshape how you act and what you dare.],
         [Choose damage that fits the fiction; repeated pressure can deepen the same wound instead of adding a neat new one.],
       ),
+      example-head: "One Action",
+      example: (
+        ("You", [Can I reach the next balcony?]),
+        ("GM",  [Yes, anyone could. But the men below will see you. Or wait until they pass, and lose whoever you are chasing.]),
+        ("You", [I go now.]),
+        ("GM",  [You are across. A shout from the street: they know your face now.]),
+      ),
+      fails: [*An attempt fails* only when a Particular says you cannot, or when no
+        ordinary person could do it and none of your Particulars covers it. The GM
+        tells you before you commit.],
       rules-footer: [Player Rules · Particulars · Damage],
     ),
 
@@ -241,6 +251,16 @@
         [Deixe o dano mudar como você age e o que ousa fazer.],
         [Escolha um dano que combine com a cena; a pressão repetida pode piorar a mesma ferida em vez de abrir outra.],
       ),
+      example-head: "Uma ação",
+      example: (
+        ("Você",   [Consigo chegar à próxima sacada?]),
+        ("Mestre", [Sim, qualquer um conseguiria. Mas os homens lá embaixo vão ver você. Ou espere que passem, e perca quem está perseguindo.]),
+        ("Você",   [Vou agora.]),
+        ("Mestre", [Você chegou. Um grito na rua: agora conhecem seu rosto.]),
+      ),
+      fails: [*Uma tentativa só falha* quando uma Particularidade diz que você não
+        consegue, ou quando nenhuma pessoa comum conseguiria e nenhuma
+        Particularidade sua cobre. O mestre avisa antes de você decidir.],
       rules-footer: [Regras · Particularidades · Dano],
     ),
 

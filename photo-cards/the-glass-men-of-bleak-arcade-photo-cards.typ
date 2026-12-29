@@ -8,7 +8,7 @@
   title:       "The Glass Men of Bleak Arcade",
   pictures:    "/assets/photo-cards/the-glass-men-of-bleak-arcade",
   people: (
-    ("The Copy Hunter", "the-copy-hunter.png"),
+    ("The Man in the Raincoat", "the-copy-hunter.png"),
     ("The Runaway Chorus Girl", "the-runaway-chorus-girl.png"),
     ("The Memory Surgeon", "the-memory-surgeon.png"),
     ("The Tycoon Engineer", "the-tycoon-engineer.png"),
